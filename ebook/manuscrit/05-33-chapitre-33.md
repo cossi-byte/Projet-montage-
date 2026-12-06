@@ -32,6 +32,10 @@ Ces 5 g comprennent **tout le sel** de la journée : celui que l'on ajoute en cu
 | **Sauces industrielles** (soja, ketchup, moutarde, mayonnaise) | Élevé à très élevé | Une cuillère à soupe de sauce soja apporte plus de 2 g de sel |
 | **Plats préparés, restauration rapide, cuisine de rue** | Souvent élevé | Demandez moins de sel quand c'est possible |
 
+::: illustration
+Infographie : le budget sel d'une journée et la part prise par quelques sources courantes.
+:::
+
 > **🔬 Ce que dit la science : et le glutamate ? ●●○**
 >
 > Le **glutamate monosodique**, présent dans de nombreux cubes et assaisonnements, est un exhausteur de goût. Il contient du sodium, mais environ trois fois moins que le sel de table à poids égal. Les comités d'experts internationaux de la sécurité des aliments le considèrent comme sûr aux doses habituelles. Le « syndrome du restaurant chinois » qu'on lui attribue n'a pas été confirmé dans les études contrôlées. Le problème principal des cubes n'est donc pas le glutamate, mais **la quantité de sel** qu'ils contiennent.

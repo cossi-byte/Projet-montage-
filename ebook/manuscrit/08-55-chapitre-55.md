@@ -39,6 +39,10 @@ Le **tableau des valeurs nutritionnelles** indique la composition du produit, pr
 
 **L'exemple d'un paquet de céréales du petit-déjeuner.** Sur la face avant : « riche en vitamines », « source de fibres », « céréales complètes ». Au dos : sucres, 28 g pour 100 g. Le produit contient donc plus d'un quart de sucre. Une portion de 40 g en apporte plus de 11 g, soit plus de deux morceaux, avant même d'ajouter du lait sucré.
 
+::: illustration
+Infographie : une étiquette de céréales commentée.
+:::
+
 ## 3. Les allégations : se méfier des promesses
 
 Les mentions qui figurent sur la face avant des emballages sont souvent les plus trompeuses.

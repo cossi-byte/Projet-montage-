@@ -12,6 +12,10 @@ Une habitude se construit en trois temps, qui se répètent :
 
 À force de répétition, le cerveau associe le déclencheur à la routine, qui se déclenche ensuite **automatiquement**, presque sans effort ni réflexion. C'est ce qui rend les habitudes si difficiles à changer, mais c'est aussi ce qui rend les nouvelles habitudes si précieuses une fois installées : elles ne demandent plus de volonté.
 
+::: illustration
+Infographie : la boucle de l'habitude, avant et après la stratégie « si… alors… ».
+:::
+
 ## Combien de temps faut-il ?
 
 On entend souvent qu'il faut 21 jours pour prendre une habitude. Ce chiffre ne repose sur aucune étude solide.

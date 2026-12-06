@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 366" width="760" height="366">
+<style>text{font-family:Inter,"DejaVu Sans",sans-serif}</style>
+<rect width="760" height="366" fill="#FAF6F0"/>
+<path d="M41.0,62 L726,62" stroke="#CFC6B6" stroke-width="18" stroke-linecap="round"/>
+<path d="M51.0,62 L716,62" stroke="#FFFFFF" stroke-width="2.5" stroke-dasharray="12 10"/>
+<path d="M730,64 L730,16" stroke="#22302A" stroke-width="3" stroke-linecap="round"/>
+<path d="M731,18 L756,26 L731,36 Z" fill="#B24E39"/>
+<circle cx="101.0" cy="62" r="30" fill="#3D6A8C" stroke="#FAF6F0" stroke-width="4"/>
+<text x="101.0" y="58.0" font-size="9.5" font-weight="700" text-anchor="middle" fill="#FFFFFF" letter-spacing="1">SEMAINE</text>
+<text x="101.0" y="78.0" font-size="20" font-weight="800" text-anchor="middle" fill="#FFFFFF">1</text>
+<rect x="18.0" y="104.0" width="166.0" height="248.0" rx="10" fill="#FFFFFF" stroke="#E6DCCB" stroke-width="1.5"/>
+<text x="101.0" y="134.0" font-size="17" font-weight="800" text-anchor="middle" fill="#3D6A8C">Observer</text>
+<text x="101.0" y="154.0" font-size="17" font-weight="800" text-anchor="middle" fill="#3D6A8C">et s’hydrater</text>
+<text x="101.0" y="176.0" font-size="13" font-weight="600" text-anchor="middle" fill="#5F6762">Jours 1 à 7</text>
+<circle cx="40.0" cy="205" r="9" fill="#3D6A8C" fill-opacity="0.18"/>
+<path d="M35.0,205 l4,4 l7,-8" stroke="#3D6A8C" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="56.0" y="210.0" font-size="13.2" font-weight="500" text-anchor="start" fill="#22302A">Journal</text><text x="56.0" y="226.5" font-size="13.2" font-weight="500" text-anchor="start" fill="#22302A">alimentaire</text>
+<circle cx="40.0" cy="249" r="9" fill="#3D6A8C" fill-opacity="0.18"/>
+<path d="M35.0,249 l4,4 l7,-8" stroke="#3D6A8C" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="56.0" y="254.0" font-size="13.2" font-weight="500" text-anchor="start" fill="#22302A">Mes chiffres</text><text x="56.0" y="270.5" font-size="13.2" font-weight="500" text-anchor="start" fill="#22302A">santé</text>
+<circle cx="40.0" cy="293" r="9" fill="#3D6A8C" fill-opacity="0.18"/>
+<path d="M35.0,293 l4,4 l7,-8" stroke="#3D6A8C" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="56.0" y="298.0" font-size="13.2" font-weight="500" text-anchor="start" fill="#22302A">L’eau comme</text><text x="56.0" y="314.5" font-size="13.2" font-weight="500" text-anchor="start" fill="#22302A">boisson</text>
+<circle cx="279.0" cy="62" r="30" fill="#5E9C7A" stroke="#FAF6F0" stroke-width="4"/>
+<text x="279.0" y="58.0" font-size="9.5" font-weight="700" text-anchor="middle" fill="#FFFFFF" letter-spacing="1">SEMAINE</text>
+<text x="279.0" y="78.0" font-size="20" font-weight="800" text-anchor="middle" fill="#FFFFFF">2</text>
+<rect x="196.0" y="104.0" width="166.0" height="248.0" rx="10" fill="#FFFFFF" stroke="#E6DCCB" stroke-width="1.5"/>
+<text x="279.0" y="134.0" font-size="17" font-weight="800" text-anchor="middle" fill="#5E9C7A">Ajouter</text>
+<text x="279.0" y="156.0" font-size="13" font-weight="600" text-anchor="middle" fill="#5F6762">Jours 8 à 14</text>
+<circle cx="218.0" cy="205" r="9" fill="#5E9C7A" fill-opacity="0.18"/>
+<path d="M213.0,205 l4,4 l7,-8" stroke="#5E9C7A" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="234.0" y="210.0" font-size="13.2" font-weight="500" text-anchor="start" fill="#22302A">Deux fruits</text><text x="234.0" y="226.5" font-size="13.2" font-weight="500" text-anchor="start" fill="#22302A">entiers</text>
+<circle cx="218.0" cy="249" r="9" fill="#5E9C7A" fill-opacity="0.18"/>
+<path d="M213.0,249 l4,4 l7,-8" stroke="#5E9C7A" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="234.0" y="254.0" font-size="13.2" font-weight="500" text-anchor="start" fill="#22302A">Des légumineuses</text>
+<circle cx="218.0" cy="293" r="9" fill="#5E9C7A" fill-opacity="0.18"/>
+<path d="M213.0,293 l4,4 l7,-8" stroke="#5E9C7A" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="234.0" y="298.0" font-size="13.2" font-weight="500" text-anchor="start" fill="#22302A">Des céréales</text><text x="234.0" y="314.5" font-size="13.2" font-weight="500" text-anchor="start" fill="#22302A">complètes</text>
+<circle cx="457.0" cy="62" r="30" fill="#E07A5F" stroke="#FAF6F0" stroke-width="4"/>
+<text x="457.0" y="58.0" font-size="9.5" font-weight="700" text-anchor="middle" fill="#FFFFFF" letter-spacing="1">SEMAINE</text>
+<text x="457.0" y="78.0" font-size="20" font-weight="800" text-anchor="middle" fill="#FFFFFF">3</text>
+<rect x="374.0" y="104.0" width="166.0" height="248.0" rx="10" fill="#FFFFFF" stroke="#E6DCCB" stroke-width="1.5"/>
+<text x="457.0" y="134.0" font-size="17" font-weight="800" text-anchor="middle" fill="#E07A5F">Réduire</text>
+<text x="457.0" y="156.0" font-size="13" font-weight="600" text-anchor="middle" fill="#5F6762">Jours 15 à 21</text>
+<circle cx="396.0" cy="205" r="9" fill="#E07A5F" fill-opacity="0.18"/>
+<path d="M391.0,205 l4,4 l7,-8" stroke="#E07A5F" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="412.0" y="210.0" font-size="13.2" font-weight="500" text-anchor="start" fill="#22302A">Le demi-cube</text>
+<circle cx="396.0" cy="249" r="9" fill="#E07A5F" fill-opacity="0.18"/>
+<path d="M391.0,249 l4,4 l7,-8" stroke="#E07A5F" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="412.0" y="254.0" font-size="13.2" font-weight="500" text-anchor="start" fill="#22302A">Une journée sans</text><text x="412.0" y="270.5" font-size="13.2" font-weight="500" text-anchor="start" fill="#22302A">soda</text>
+<circle cx="396.0" cy="293" r="9" fill="#E07A5F" fill-opacity="0.18"/>
+<path d="M391.0,293 l4,4 l7,-8" stroke="#E07A5F" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="412.0" y="298.0" font-size="13.2" font-weight="500" text-anchor="start" fill="#22302A">Moins de friture</text>
+<circle cx="635.0" cy="62" r="30" fill="#2D6250" stroke="#FAF6F0" stroke-width="4"/>
+<text x="635.0" y="58.0" font-size="9.5" font-weight="700" text-anchor="middle" fill="#FFFFFF" letter-spacing="1">SEMAINE</text>
+<text x="635.0" y="78.0" font-size="20" font-weight="800" text-anchor="middle" fill="#FFFFFF">4</text>
+<rect x="552.0" y="104.0" width="166.0" height="248.0" rx="10" fill="#FFFFFF" stroke="#E6DCCB" stroke-width="1.5"/>
+<text x="635.0" y="134.0" font-size="17" font-weight="800" text-anchor="middle" fill="#2D6250">Organiser</text>
+<text x="635.0" y="154.0" font-size="17" font-weight="800" text-anchor="middle" fill="#2D6250">et ancrer</text>
+<text x="635.0" y="176.0" font-size="13" font-weight="600" text-anchor="middle" fill="#5F6762">Jours 22 à 30</text>
+<circle cx="574.0" cy="205" r="9" fill="#2D6250" fill-opacity="0.18"/>
+<path d="M569.0,205 l4,4 l7,-8" stroke="#2D6250" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="590.0" y="210.0" font-size="13.2" font-weight="500" text-anchor="start" fill="#22302A">Le planning des</text><text x="590.0" y="226.5" font-size="13.2" font-weight="500" text-anchor="start" fill="#22302A">repas</text>
+<circle cx="574.0" cy="249" r="9" fill="#2D6250" fill-opacity="0.18"/>
+<path d="M569.0,249 l4,4 l7,-8" stroke="#2D6250" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="590.0" y="254.0" font-size="13.2" font-weight="500" text-anchor="start" fill="#22302A">Préparer ses</text><text x="590.0" y="270.5" font-size="13.2" font-weight="500" text-anchor="start" fill="#22302A">bases</text>
+<circle cx="574.0" cy="293" r="9" fill="#2D6250" fill-opacity="0.18"/>
+<path d="M569.0,293 l4,4 l7,-8" stroke="#2D6250" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="590.0" y="298.0" font-size="13.2" font-weight="500" text-anchor="start" fill="#22302A">Bouger 30</text><text x="590.0" y="314.5" font-size="13.2" font-weight="500" text-anchor="start" fill="#22302A">minutes</text>
+</svg>

@@ -2,6 +2,10 @@
 
 > Les principes d'une alimentation protectrice valent pour toute la vie. Mais les besoins changent : ils sont particulièrement élevés pendant la grossesse, l'allaitement, la petite enfance et l'adolescence, et ils évoluent à nouveau avec l'âge. Ce chapitre présente les repères essentiels pour chaque étape. Il ne remplace pas le suivi par un professionnel de santé, sage-femme, médecin ou agent de santé.
 
+::: illustration
+Infographie : les repères essentiels à chaque âge de la vie.
+:::
+
 ## La grossesse
 
 Ce que mange la future mère pendant la grossesse influence la santé du bébé, à la naissance et parfois bien au-delà, ainsi que sa propre santé.

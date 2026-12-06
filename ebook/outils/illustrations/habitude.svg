@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 450" width="760" height="450">
+<style>text{font-family:Inter,"DejaVu Sans",sans-serif}</style>
+<defs><marker id="hb-f" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#5F6762"/></marker></defs>
+<rect width="760" height="450" fill="#FAF6F0"/>
+<text x="190.0" y="28.0" font-size="16" font-weight="700" text-anchor="middle" fill="#2D6250">Une habitude installée</text>
+<path d="M236.0,152.3 A92,92 0 0 1 282.0,232.0" stroke="#5F6762" stroke-width="2.5" fill="none" marker-end="url(#hb-f)"/>
+<path d="M236.0,311.7 A92,92 0 0 1 144.0,311.7" stroke="#5F6762" stroke-width="2.5" fill="none" marker-end="url(#hb-f)"/>
+<path d="M98.0,232.0 A92,92 0 0 1 144.0,152.3" stroke="#5F6762" stroke-width="2.5" fill="none" marker-end="url(#hb-f)"/>
+<circle cx="190.0" cy="140.0" r="36" fill="#3D6A8C"/>
+<path d="M176.0,148.0 C176.0,122.0 204.0,122.0 204.0,148.0 L208.0,153.0 L172.0,153.0 Z" fill="#FFFFFF"/><circle cx="190.0" cy="158.0" r="4" fill="#FFFFFF"/><circle cx="190.0" cy="123.0" r="3" fill="#FFFFFF"/>
+<text x="190.0" y="74.0" font-size="14.5" font-weight="700" text-anchor="middle" fill="#3D6A8C">Déclencheur</text>
+<text x="190.0" y="92.0" font-size="13" font-weight="400" text-anchor="middle" fill="#5F6762" font-style="italic">rentrer du travail fatigué</text>
+<circle cx="269.7" cy="278.0" r="36" fill="#E07A5F"/>
+<path d="M254.67433714816838,278.0 A15,15 0 0 1 281.6743371481684,269.0" stroke="#FFFFFF" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M284.6743371481684,278.0 A15,15 0 0 1 257.6743371481684,287.0" stroke="#FFFFFF" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M274.6743371481684,263.0 L284.6743371481684,268.0 L278.6743371481684,277.0 Z" fill="#FFFFFF"/><path d="M264.6743371481684,293.0 L254.67433714816838,288.0 L260.6743371481684,279.0 Z" fill="#FFFFFF"/>
+<text x="269.7" y="340.0" font-size="14.5" font-weight="700" text-anchor="middle" fill="#E07A5F">Routine</text>
+<text x="269.7" y="358.0" font-size="13" font-weight="400" text-anchor="middle" fill="#5F6762" font-style="italic">soda et biscuits</text><text x="269.7" y="375.2" font-size="13" font-weight="400" text-anchor="middle" fill="#5F6762" font-style="italic">à la boutique</text>
+<circle cx="110.3" cy="278.0" r="36" fill="#5E9C7A"/>
+<polygon points="110.3,261.0 114.4,272.3 126.5,272.7 117.0,280.2 120.3,291.8 110.3,285.0 100.3,291.8 103.7,280.2 94.2,272.7 106.2,272.3" fill="#FFFFFF"/>
+<text x="110.3" y="340.0" font-size="14.5" font-weight="700" text-anchor="middle" fill="#5E9C7A">Récompense</text>
+<text x="110.3" y="358.0" font-size="13" font-weight="400" text-anchor="middle" fill="#5F6762" font-style="italic">le plaisir du sucre,</text><text x="110.3" y="375.2" font-size="13" font-weight="400" text-anchor="middle" fill="#5F6762" font-style="italic">la détente</text>
+<text x="190.0" y="228.0" font-size="13" font-weight="600" text-anchor="middle" fill="#22302A">répétée, elle devient</text><text x="190.0" y="245.2" font-size="13" font-weight="600" text-anchor="middle" fill="#22302A">automatique</text>
+<line x1="380" y1="20" x2="380" y2="388" stroke="#E6DCCB" stroke-width="1.5"/>
+<text x="570.0" y="28.0" font-size="16" font-weight="700" text-anchor="middle" fill="#2D6250">Une nouvelle habitude : « si… alors… »</text>
+<path d="M616.0,152.3 A92,92 0 0 1 662.0,232.0" stroke="#5F6762" stroke-width="2.5" fill="none" marker-end="url(#hb-f)"/>
+<path d="M616.0,311.7 A92,92 0 0 1 524.0,311.7" stroke="#5F6762" stroke-width="2.5" fill="none" marker-end="url(#hb-f)"/>
+<path d="M478.0,232.0 A92,92 0 0 1 524.0,152.3" stroke="#5F6762" stroke-width="2.5" fill="none" marker-end="url(#hb-f)"/>
+<circle cx="570.0" cy="140.0" r="36" fill="#3D6A8C"/>
+<path d="M556.0,148.0 C556.0,122.0 584.0,122.0 584.0,148.0 L588.0,153.0 L552.0,153.0 Z" fill="#FFFFFF"/><circle cx="570.0" cy="158.0" r="4" fill="#FFFFFF"/><circle cx="570.0" cy="123.0" r="3" fill="#FFFFFF"/>
+<text x="570.0" y="74.0" font-size="14.5" font-weight="700" text-anchor="middle" fill="#3D6A8C">Déclencheur</text>
+<text x="570.0" y="92.0" font-size="13" font-weight="400" text-anchor="middle" fill="#5F6762" font-style="italic">si j’ai faim à 16 h au bureau…</text>
+<circle cx="649.7" cy="278.0" r="36" fill="#E07A5F"/>
+<path d="M634.6743371481683,278.0 A15,15 0 0 1 661.6743371481683,269.0" stroke="#FFFFFF" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M664.6743371481683,278.0 A15,15 0 0 1 637.6743371481683,287.0" stroke="#FFFFFF" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M654.6743371481683,263.0 L664.6743371481683,268.0 L658.6743371481683,277.0 Z" fill="#FFFFFF"/><path d="M644.6743371481683,293.0 L634.6743371481683,288.0 L640.6743371481683,279.0 Z" fill="#FFFFFF"/>
+<text x="649.7" y="340.0" font-size="14.5" font-weight="700" text-anchor="middle" fill="#E07A5F">Routine</text>
+<text x="649.7" y="358.0" font-size="13" font-weight="400" text-anchor="middle" fill="#5F6762" font-style="italic">…alors la banane et</text><text x="649.7" y="375.2" font-size="13" font-weight="400" text-anchor="middle" fill="#5F6762" font-style="italic">les arachides apportées</text>
+<circle cx="490.3" cy="278.0" r="36" fill="#5E9C7A"/>
+<polygon points="490.3,261.0 494.4,272.3 506.5,272.7 497.0,280.2 500.3,291.8 490.3,285.0 480.3,291.8 483.7,280.2 474.2,272.7 486.2,272.3" fill="#FFFFFF"/>
+<text x="490.3" y="340.0" font-size="14.5" font-weight="700" text-anchor="middle" fill="#5E9C7A">Récompense</text>
+<text x="490.3" y="358.0" font-size="13" font-weight="400" text-anchor="middle" fill="#5F6762" font-style="italic">faim calmée, fierté</text><text x="490.3" y="375.2" font-size="13" font-weight="400" text-anchor="middle" fill="#5F6762" font-style="italic">de cocher la case</text>
+<text x="570.0" y="228.0" font-size="13" font-weight="600" text-anchor="middle" fill="#22302A">66 jours en moyenne</text><text x="570.0" y="245.2" font-size="13" font-weight="600" text-anchor="middle" fill="#22302A">pour l’automatiser</text>
+<rect x="18" y="404" width="724" height="34" rx="8" fill="#E4EFE8"/>
+<text x="380.0" y="427.0" font-size="13.5" font-weight="600" text-anchor="middle" fill="#2D6250">Commencez petit et pardonnez-vous les oublis : ils n’empêchent pas l’habitude de se former.</text>
+</svg>

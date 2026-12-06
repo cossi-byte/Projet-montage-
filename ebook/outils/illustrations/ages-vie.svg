@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 290" width="800" height="290">
+<style>text{font-family:Inter,"DejaVu Sans",sans-serif}</style>
+<rect width="800" height="290" fill="#FAF6F0"/>
+<line x1="70" y1="60" x2="730" y2="60" stroke="#E6DCCB" stroke-width="6" stroke-linecap="round"/>
+<circle cx="70" cy="60" r="36" fill="#2D6250" stroke="#FAF6F0" stroke-width="5"/>
+<path d="M70,73 C54,62 53,50 61,47 C66,45 70,50 70,53 C70,50 74,45 79,47 C87,50 86,62 70,73 Z" stroke="#FFFFFF" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="70.0" y="131.0" font-size="14.5" font-weight="700" text-anchor="middle" fill="#2D6250">Grossesse</text>
+<rect x="8.0" y="154.0" width="124.0" height="108.5" rx="8" fill="#FFFFFF" stroke="#E6DCCB" stroke-width="1.5"/>
+<text x="70.0" y="196.0" font-size="12.8" font-weight="400" text-anchor="middle" fill="#22302A">Acide folique,</text><text x="70.0" y="212.5" font-size="12.8" font-weight="400" text-anchor="middle" fill="#22302A">fer, iode,</text><text x="70.0" y="229.0" font-size="12.8" font-weight="400" text-anchor="middle" fill="#22302A">calcium</text>
+<circle cx="202" cy="60" r="36" fill="#5E9C7A" stroke="#FAF6F0" stroke-width="5"/>
+<path d="M202,44 C207,53 214,59 214,66 C214,73 208,76 202,76 C196,76 190,73 190,66 C190,59 197,53 202,44 Z" stroke="#FFFFFF" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="202.0" y="131.0" font-size="14.5" font-weight="700" text-anchor="middle" fill="#5E9C7A">Allaitement</text>
+<rect x="140.0" y="154.0" width="124.0" height="108.5" rx="8" fill="#FFFFFF" stroke="#E6DCCB" stroke-width="1.5"/>
+<text x="202.0" y="196.0" font-size="12.8" font-weight="400" text-anchor="middle" fill="#22302A">Repas réguliers,</text><text x="202.0" y="212.5" font-size="12.8" font-weight="400" text-anchor="middle" fill="#22302A">boire selon sa</text><text x="202.0" y="229.0" font-size="12.8" font-weight="400" text-anchor="middle" fill="#22302A">soif, sel iodé</text>
+<circle cx="334" cy="60" r="36" fill="#3D6A8C" stroke="#FAF6F0" stroke-width="5"/>
+<circle cx="334" cy="62" r="14" stroke="#FFFFFF" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M332,48 q6,-6 8,1" stroke="#FFFFFF" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="329" cy="60" r="1.6" fill="#FFFFFF"/><circle cx="339" cy="60" r="1.6" fill="#FFFFFF"/><path d="M329,67 q5,4 10,0" stroke="#FFFFFF" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="334.0" y="131.0" font-size="14.5" font-weight="700" text-anchor="middle" fill="#3D6A8C">De 0 à 6 mois</text>
+<rect x="272.0" y="154.0" width="124.0" height="108.5" rx="8" fill="#FFFFFF" stroke="#E6DCCB" stroke-width="1.5"/>
+<text x="334.0" y="196.0" font-size="12.8" font-weight="400" text-anchor="middle" fill="#22302A">Lait maternel</text><text x="334.0" y="212.5" font-size="12.8" font-weight="400" text-anchor="middle" fill="#22302A">seul, sans eau</text><text x="334.0" y="229.0" font-size="12.8" font-weight="400" text-anchor="middle" fill="#22302A">ni tisane</text>
+<circle cx="466" cy="60" r="36" fill="#7FA8C6" stroke="#FAF6F0" stroke-width="5"/>
+<path d="M450,60 L482,60 C482,72 474,76 466,76 C458,76 450,72 450,60 Z" stroke="#FFFFFF" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M472,56 L482,43" stroke="#FFFFFF" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="466.0" y="122.0" font-size="14.5" font-weight="700" text-anchor="middle" fill="#7FA8C6">De 6 mois</text>
+<text x="466.0" y="140.0" font-size="14.5" font-weight="700" text-anchor="middle" fill="#7FA8C6">à 2 ans</text>
+<rect x="404.0" y="154.0" width="124.0" height="108.5" rx="8" fill="#FFFFFF" stroke="#E6DCCB" stroke-width="1.5"/>
+<text x="466.0" y="179.5" font-size="12.8" font-weight="400" text-anchor="middle" fill="#22302A">Bouillies</text><text x="466.0" y="196.0" font-size="12.8" font-weight="400" text-anchor="middle" fill="#22302A">épaisses,</text><text x="466.0" y="212.5" font-size="12.8" font-weight="400" text-anchor="middle" fill="#22302A">aliments variés,</text><text x="466.0" y="229.0" font-size="12.8" font-weight="400" text-anchor="middle" fill="#22302A">allaitement</text><text x="466.0" y="245.5" font-size="12.8" font-weight="400" text-anchor="middle" fill="#22302A">poursuivi</text>
+<circle cx="598" cy="60" r="36" fill="#E07A5F" stroke="#FAF6F0" stroke-width="5"/>
+<path d="M598,54 C594,48 582,49 583,62 C584,74 593,78 598,75 C603,78 612,74 613,62 C614,49 602,48 598,54 Z" stroke="#FFFFFF" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M598,54 C598,49 600,45 604,43" stroke="#FFFFFF" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="598.0" y="122.0" font-size="14.5" font-weight="700" text-anchor="middle" fill="#E07A5F">Enfants et</text>
+<text x="598.0" y="140.0" font-size="14.5" font-weight="700" text-anchor="middle" fill="#E07A5F">adolescents</text>
+<rect x="536.0" y="154.0" width="124.0" height="108.5" rx="8" fill="#FFFFFF" stroke="#E6DCCB" stroke-width="1.5"/>
+<text x="598.0" y="187.8" font-size="12.8" font-weight="400" text-anchor="middle" fill="#22302A">Petit-déjeuner,</text><text x="598.0" y="204.3" font-size="12.8" font-weight="400" text-anchor="middle" fill="#22302A">eau, une heure</text><text x="598.0" y="220.8" font-size="12.8" font-weight="400" text-anchor="middle" fill="#22302A">d’activité</text><text x="598.0" y="237.3" font-size="12.8" font-weight="400" text-anchor="middle" fill="#22302A">par jour</text>
+<circle cx="730" cy="60" r="36" fill="#B24E39" stroke="#FAF6F0" stroke-width="5"/>
+<path d="M732,78 L732,52 C732,42 718,42 718,52" stroke="#FFFFFF" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="730.0" y="122.0" font-size="14.5" font-weight="700" text-anchor="middle" fill="#B24E39">Personnes</text>
+<text x="730.0" y="140.0" font-size="14.5" font-weight="700" text-anchor="middle" fill="#B24E39">âgées</text>
+<rect x="668.0" y="154.0" width="124.0" height="108.5" rx="8" fill="#FFFFFF" stroke="#E6DCCB" stroke-width="1.5"/>
+<text x="730.0" y="187.8" font-size="12.8" font-weight="400" text-anchor="middle" fill="#22302A">Protéines à</text><text x="730.0" y="204.3" font-size="12.8" font-weight="400" text-anchor="middle" fill="#22302A">chaque repas,</text><text x="730.0" y="220.8" font-size="12.8" font-weight="400" text-anchor="middle" fill="#22302A">boire sans</text><text x="730.0" y="237.3" font-size="12.8" font-weight="400" text-anchor="middle" fill="#22302A">attendre la soif</text>
+</svg>

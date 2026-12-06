@@ -32,11 +32,27 @@ FORMATS = {
 
 # Emplacements « ::: illustration » remplacés par une infographie (fichier, rang dans le fichier).
 INFOGRAPHIES = {
+    ("01-02-chapitre-02", 1): ("corps-chiffres", "Quelques ordres de grandeur sur le fonctionnement du corps humain."),
+    ("01-03-chapitre-03", 1): ("digestion", "Le voyage d’un repas, de la bouche à l’élimination, en sept étapes."),
+    ("01-04-chapitre-04", 1): ("nutriments", "Les grandes familles de nutriments, leur rôle principal et quelques sources."),
     ("01-06-chapitre-06", 1): ("assiette", "L’Assiette qui protège : la moitié de légumes, un quart de féculents, un quart de protéines, de l’eau comme boisson, un fruit et une huile en quantité mesurée."),
     ("01-06-chapitre-06", 2): ("plat-unique", "La version « plat unique » : la sauce aux feuilles occupe la moitié du bol, la pâte et le poisson un quart chacun."),
+    ("01-06-chapitre-06", 3): ("portions-main", "Les repères de la main pour estimer ses portions, sans balance."),
     ("02-10-chapitre-10", 1): ("grain", "Les trois parties d’un grain de céréale et ce que le raffinage lui retire."),
     ("02-12-chapitre-12", 1): ("graisses", "Composition approximative des principales matières grasses (valeurs du tableau ci-dessus)."),
+    ("04-24-chapitre-24", 1): ("chiffres-sante", "Les repères pour interpréter ses chiffres de santé chez l’adulte. Seul un professionnel de santé peut poser un diagnostic."),
+    ("05-33-chapitre-33", 1): ("sel", "Moins de 5 g de sel par jour, tout compris : ce que représentent quelques sources courantes."),
+    ("05-35-chapitre-35", 1): ("sucre-boissons", "Le sucre des boissons courantes, en morceaux de 5 g, comparé au repère idéal pour toute une journée."),
+    ("08-53-chapitre-53", 1): ("habitude", "La boucle de l’habitude : un déclencheur, une routine, une récompense."),
+    ("08-55-chapitre-55", 1): ("etiquette", "Lire une étiquette : l’exemple fictif d’un paquet de céréales du petit-déjeuner."),
+    ("08-57-chapitre-57", 1): ("ages-vie", "Les repères essentiels à chaque âge de la vie."),
+    ("08-59-chapitre-59", 1): ("programme-30-jours", "Le programme de 30 jours : observer, ajouter, réduire, puis organiser, jusqu’au bilan final du jour 30."),
+    ("09-03-annexe-b", 1): ("portions-main", "Les cinq repères de la main."),
 }
+
+
+def chemin_image(nom, cible):
+    return os.path.join(ILLUS, nom + ".svg") if cible == "pdf" else os.path.join(BUILD, "images", nom + ".png")
 
 ENCADRES = [("🔬", "science"), ("✕", "mythe"), ("🍳", "pratique"), ("💰", "budget"), ("⚠", "precaution"),
             ("🌍", "monde"), ("🔎", "detecteur")]
@@ -77,8 +93,7 @@ def preparer_markdown(base, texte, cible):
         if cle not in INFOGRAPHIES:
             return ""
         nom, legende = INFOGRAPHIES[cle]
-        chemin = os.path.join(ILLUS, nom + ".svg") if cible == "pdf" else os.path.join(BUILD, "images", nom + ".png")
-        return f"![{legende}]({chemin})\n"
+        return f"![{legende}]({chemin_image(nom, cible)})\n"
     texte = re.sub(r"^::: illustration\n.*?\n:::\n", illus, texte, flags=re.M | re.S)
 
     if t == "chapitre":
@@ -89,7 +104,11 @@ def preparer_markdown(base, texte, cible):
         titre, sous = m.group(1), m.group(2)
         reste = texte[m.end():]
         reste = decaler_titres(reste, 1, 2)
-        texte = (f"::: page-partie\n# {titre}\n\n::: sous-titre-partie\n{sous}\n:::\n:::\n" + reste)
+        # Pictogramme : au-dessus du titre dans le PDF ; sous le titre dans l'EPUB, où le bloc doit commencer
+        # par le titre pour que pandoc découpe le fichier et crée l'entrée de la table des matières.
+        picto = f"![]({chemin_image(f'partie-{int(base[:2])}', cible)}){{.picto-partie}}\n\n"
+        avant, apres = (picto, "") if cible == "pdf" else ("", picto)
+        texte = (f"::: page-partie\n{avant}# {titre}\n\n{apres}::: sous-titre-partie\n{sous}\n:::\n:::\n" + reste)
     elif base.startswith("00-01"):
         # Page de titre : bloc avant le premier séparateur
         avant, apres = texte.split("\n---\n", 1)
@@ -346,11 +365,11 @@ def metadonnees_pdf(pdf_path, titres=None):
         pdf.docinfo["/Title"] = f"{TITRE} — {SOUS_TITRE}"
         pdf.docinfo["/Author"] = AUTEURE
         pdf.docinfo["/Subject"] = "Prévention des maladies chroniques par l’alimentation"
-        pdf.docinfo["/Keywords"] = "nutrition, prévention, santé, alimentation, Afrique de l’Ouest, Bénin, Togo, recettes"
+        pdf.docinfo["/Keywords"] = "nutrition, prévention, santé, alimentation, maladies chroniques, recettes, guide pratique"
         with pdf.open_metadata() as meta:
             meta["dc:title"] = TITRE
             meta["dc:creator"] = [AUTEURE]
-            meta["dc:language"] = ["fr-FR"]
+            meta["dc:language"] = ["fr"]
         pdf.Root.PageMode = pikepdf.Name.UseOutlines
         pdf.save(tmp, object_stream_mode=pikepdf.ObjectStreamMode.generate, compress_streams=True, recompress_flate=True)
     os.replace(tmp, pdf_path)
@@ -418,11 +437,11 @@ title:
 creator:
 - role: author
   text: "{AUTEURE}"
-lang: fr-FR
+lang: fr
 date: "2026-12"
 rights: "© 2026 {AUTEURE}. Tous droits réservés."
 subject: "Santé, nutrition, prévention"
-description: "Un guide pratique et rigoureux pour réduire ses risques de maladies chroniques (diabète, hypertension, maladies cardiovasculaires) grâce à une alimentation simple, locale et abordable, avec une attention particulière au Bénin, au Togo et à l’Afrique de l’Ouest. 59 chapitres, 37 recettes et un programme de 30 jours."
+description: "Un guide pratique et rigoureux pour réduire ses risques de maladies chroniques (diabète, hypertension, maladies cardiovasculaires) grâce à une alimentation simple, locale et abordable. Fondé sur les recommandations scientifiques internationales : 59 chapitres, 37 recettes, des infographies et un programme de 30 jours."
 toc-title: "Table des matières"
 ---
 """)

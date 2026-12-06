@@ -62,6 +62,10 @@ L'**IMC** se calcule en divisant le poids (en kg) par la taille (en mètres) au 
 >
 > L'IMC est un outil simple et utile pour suivre une population, mais il a des limites pour juger une personne. Il ne distingue pas le muscle de la graisse : un sportif musclé peut avoir un IMC de « surpoids » en étant en excellente santé. Il ne dit rien de la **répartition** de la graisse. À IMC égal, une personne qui a un gros ventre présente un risque plus élevé qu'une personne dont les rondeurs se situent sur les hanches et les cuisses. C'est pourquoi le **tour de taille** est un complément indispensable. Chez l'enfant et l'adolescent, on n'utilise pas ces seuils, mais des courbes de croissance selon l'âge et le sexe.
 
+::: illustration
+Infographie : les repères de tension, de glycémie, de tour de taille et d'IMC sous forme de jauges.
+:::
+
 ### 5. Le bilan lipidique (cholestérol et triglycérides)
 
 Une prise de sang, idéalement à jeun, mesure :

@@ -2,18 +2,18 @@
 
 *Le guide pratique pour réduire vos risques de maladies chroniques grâce à une alimentation simple, locale et abordable.*
 
-Ebook de prévention par l'alimentation, avec une attention particulière au Bénin, au Togo et à l'Afrique de l'Ouest. Le plan validé se trouve dans [`00-plan-editorial.md`](00-plan-editorial.md).
+Ebook de prévention par l'alimentation. La présentation (couverture, charte graphique, métadonnées de vente) est neutre, sans symbole ni référence à un pays, pour une diffusion internationale ; les exemples du texte s'appuient sur les cuisines d'Afrique de l'Ouest et d'Europe. Le plan validé se trouve dans [`00-plan-editorial.md`](00-plan-editorial.md).
 
 ## Le livre terminé
 
 | Fichier | Usage |
 |---|---|
-| [`livre/L-Assiette-qui-protege-A4.pdf`](livre/L-Assiette-qui-protege-A4.pdf) | Version imprimable (A4, 308 pages) : impression à domicile, fiches de l'annexe C sur une page chacune |
-| [`livre/L-Assiette-qui-protege-A5.pdf`](livre/L-Assiette-qui-protege-A5.pdf) | Version pour lecture sur écran et smartphone (A5, 465 pages) |
+| [`livre/L-Assiette-qui-protege-A4.pdf`](livre/L-Assiette-qui-protege-A4.pdf) | Version imprimable (A4, 315 pages) : impression à domicile, fiches de l'annexe C sur une page chacune |
+| [`livre/L-Assiette-qui-protege-A5.pdf`](livre/L-Assiette-qui-protege-A5.pdf) | Version pour lecture sur écran et smartphone (A5, 473 pages) |
 | [`livre/L-Assiette-qui-protege.epub`](livre/L-Assiette-qui-protege.epub) | Liseuses et applications de lecture (EPUB 3, validé par epubcheck) |
 | [`livre/L-Assiette-qui-protege-couverture.png`](livre/L-Assiette-qui-protege-couverture.png) | Couverture 1600 × 2560 pixels, pour les plateformes de vente |
 
-Les PDF comportent une table des matières cliquable avec numéros de page, des signets de navigation (parties, chapitres, sections) et un balisage d'accessibilité.
+Les PDF comportent une table des matières cliquable avec numéros de page, des signets de navigation (parties, chapitres, sections) et un balisage d'accessibilité. Le livre contient 15 infographies (corps humain, digestion, nutriments, assiette, portions avec la main, chiffres de santé, sel, sucre des boissons, habitudes, étiquettes, âges de la vie, programme de 30 jours…) et un pictogramme par partie.
 
 **Contenu :** pages liminaires, introduction, 8 parties et 59 chapitres, 37 recettes, menus sur 7 jours, programme de 30 jours, conclusion, 4 annexes (repères nutritionnels de 40 aliments, guide des portions, 5 fiches imprimables, ressources), glossaire d'environ 65 termes, bibliographie de 127 références. Environ 117 000 mots.
 
@@ -23,8 +23,8 @@ Les PDF comportent une table des matières cliquable avec numéros de page, des 
 |---|---|
 | `manuscrit/` | Un fichier Markdown par élément du livre, dans l'ordre de lecture : `00-xx` pages liminaires, `0P-00` ouverture de la partie P, `0P-CC` chapitre CC, `09-xx` conclusion et annexes |
 | `livre/` | Fichiers finaux (PDF, EPUB, couverture) |
-| `outils/` | Construction du livre : script, feuilles de style, couverture, infographies |
-| `illustrations-a-realiser.md` | Infographies réalisées et briefs des illustrations à commander |
+| `outils/` | Construction du livre : script, feuilles de style, couverture ; `outils/illustrations/` : infographies (`generer.py`, `dessins.py`) |
+| `illustrations-a-realiser.md` | Charte graphique, liste des infographies, pistes pour une édition illustrée |
 
 ## Reconstruire le livre
 
@@ -57,7 +57,7 @@ Prérequis : pandoc 3, Node.js avec Playwright (Chromium), poppler (`pdftotext`)
 | Partie 7 — Cuisiner | Chapitres 47 à 52 (37 recettes, menus) | ✅ | ≈ 13 500 |
 | Partie 8 — Durer | Chapitres 53 à 59 (programme de 30 jours) | ✅ | ≈ 9 600 |
 | Fin d'ouvrage | Conclusion, annexes A à D, glossaire, bibliographie, à propos | ✅ | ≈ 11 600 |
-| Mise en page | PDF A4 et A5, EPUB, couverture, 4 infographies | ✅ | |
+| Mise en page | PDF A4 et A5, EPUB, couverture, 15 infographies, 8 pictogrammes de partie | ✅ | |
 
 ## À compléter par l'auteure avant publication
 

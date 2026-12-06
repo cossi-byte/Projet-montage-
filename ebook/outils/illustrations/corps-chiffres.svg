@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 560" width="760" height="560">
+<style>text{font-family:Inter,"DejaVu Sans",sans-serif}</style>
+<rect width="760" height="560" fill="#FAF6F0"/>
+<circle cx="380" cy="58" r="40" fill="#B5D0BF" stroke="#B5D0BF" stroke-width="6"/><rect x="366" y="90" width="28" height="24" rx="6" fill="#B5D0BF" stroke="#B5D0BF" stroke-width="6"/><rect x="318" y="108" width="124" height="214" rx="36" fill="#B5D0BF" stroke="#B5D0BF" stroke-width="6"/><rect x="290" y="114" width="30" height="186" rx="15" transform="rotate(7 301 126)" fill="#B5D0BF" stroke="#B5D0BF" stroke-width="6"/><rect x="440" y="114" width="30" height="186" rx="15" transform="rotate(-7 459 126)" fill="#B5D0BF" stroke="#B5D0BF" stroke-width="6"/><rect x="328" y="286" width="48" height="246" rx="24" fill="#B5D0BF" stroke="#B5D0BF" stroke-width="6"/><rect x="384" y="286" width="48" height="246" rx="24" fill="#B5D0BF" stroke="#B5D0BF" stroke-width="6"/><circle cx="380" cy="58" r="40" fill="#E6F0EA"/><rect x="366" y="90" width="28" height="24" rx="6" fill="#E6F0EA"/><rect x="318" y="108" width="124" height="214" rx="36" fill="#E6F0EA"/><rect x="290" y="114" width="30" height="186" rx="15" transform="rotate(7 301 126)" fill="#E6F0EA"/><rect x="440" y="114" width="30" height="186" rx="15" transform="rotate(-7 459 126)" fill="#E6F0EA"/><rect x="328" y="286" width="48" height="246" rx="24" fill="#E6F0EA"/><rect x="384" y="286" width="48" height="246" rx="24" fill="#E6F0EA"/>
+<ellipse cx="380" cy="52" rx="27" ry="19" fill="#F3C4B6"/>
+<path d="M360,54 q5,-8 10,0 t10,0 t10,0 t10,0 M366,44 q6,-6 12,0 t12,0" stroke="#D88E7C" stroke-width="2" fill="none"/>
+<path d="M400,182 C388,172 384,156 394,150 C400,146 406,150 408,156 C410,150 416,146 422,150 C432,156 428,172 400,182 Z" fill="#E07A5F"/>
+<ellipse cx="356" cy="238" rx="11" ry="17" fill="#B9604E"/>
+<ellipse cx="404" cy="238" rx="11" ry="17" fill="#B9604E"/>
+<path d="M346,268 h68 q12,0 12,11 t-12,11 h-68 q-12,0 -12,11 t12,11 h68" stroke="#E0A07A" stroke-width="14" fill="none" stroke-linecap="round"/>
+<path d="M346,268 h68 q12,0 12,11 t-12,11 h-68 q-12,0 -12,11 t12,11 h68" stroke="#F6CBAA" stroke-width="9" fill="none" stroke-linecap="round"/>
+<circle cx="284" cy="238" r="13" fill="#D9442E"/><circle cx="284" cy="238" r="6" fill="#EF7A63"/>
+<circle cx="458" cy="144" r="7.5" fill="#A9CDB8" stroke="#2D6250" stroke-width="1.5"/><circle cx="458" cy="144" r="2.4" fill="#2D6250"/>
+<circle cx="470" cy="138" r="7.5" fill="#A9CDB8" stroke="#2D6250" stroke-width="1.5"/><circle cx="470" cy="138" r="2.4" fill="#2D6250"/>
+<circle cx="468" cy="153" r="7.5" fill="#A9CDB8" stroke="#2D6250" stroke-width="1.5"/><circle cx="468" cy="153" r="2.4" fill="#2D6250"/>
+<circle cx="455" cy="156" r="7.5" fill="#A9CDB8" stroke="#2D6250" stroke-width="1.5"/><circle cx="455" cy="156" r="2.4" fill="#2D6250"/>
+<path d="M354,404 C360,416 370,424 370,434 C370,444 362,450 354,450 C346,450 338,444 338,434 C338,424 348,416 354,404 Z" fill="#7FA8C6"/><path d="M346,432 q0,8 7,11" stroke="#FFFFFF" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+<rect x="14.0" y="18.0" width="234.0" height="100.0" rx="12" fill="#FFFFFF" stroke="#E6DCCB" stroke-width="1.5"/>
+<text x="32.0" y="56.0" font-size="25" font-weight="800" text-anchor="start" fill="#2D6250">20 %</text>
+<text x="32.0" y="82.0" font-size="14.5" font-weight="400" text-anchor="start" fill="#5F6762">de l’énergie consommée</text><text x="32.0" y="101.1" font-size="14.5" font-weight="400" text-anchor="start" fill="#5F6762">par le cerveau au repos</text>
+<polyline points="248,68 262,68 353,52" fill="none" stroke="#22302A" stroke-width="1.3" stroke-opacity="0.6"/>
+<circle cx="353" cy="52" r="4" fill="#22302A"/>
+<rect x="14.0" y="148.0" width="234.0" height="100.0" rx="12" fill="#FFFFFF" stroke="#E6DCCB" stroke-width="1.5"/>
+<text x="32.0" y="186.0" font-size="25" font-weight="800" text-anchor="start" fill="#B24E39">120 jours</text>
+<text x="32.0" y="212.0" font-size="14.5" font-weight="400" text-anchor="start" fill="#5F6762">durée de vie d’un</text><text x="32.0" y="231.1" font-size="14.5" font-weight="400" text-anchor="start" fill="#5F6762">globule rouge</text>
+<polyline points="248,198 262,198 271,238" fill="none" stroke="#22302A" stroke-width="1.3" stroke-opacity="0.6"/>
+<circle cx="271" cy="238" r="4" fill="#22302A"/>
+<rect x="14.0" y="278.0" width="234.0" height="100.0" rx="12" fill="#FFFFFF" stroke="#E6DCCB" stroke-width="1.5"/>
+<text x="32.0" y="316.0" font-size="25" font-weight="800" text-anchor="start" fill="#2D6250">180 litres</text>
+<text x="32.0" y="342.0" font-size="14.5" font-weight="400" text-anchor="start" fill="#5F6762">de plasma filtrés par</text><text x="32.0" y="361.1" font-size="14.5" font-weight="400" text-anchor="start" fill="#5F6762">les reins chaque jour</text>
+<polyline points="248,328 262,328 345,238" fill="none" stroke="#22302A" stroke-width="1.3" stroke-opacity="0.6"/>
+<circle cx="345" cy="238" r="4" fill="#22302A"/>
+<rect x="14.0" y="408.0" width="234.0" height="100.0" rx="12" fill="#FFFFFF" stroke="#E6DCCB" stroke-width="1.5"/>
+<text x="32.0" y="446.0" font-size="25" font-weight="800" text-anchor="start" fill="#3D6A8C">50 à 60 %</text>
+<text x="32.0" y="472.0" font-size="14.5" font-weight="400" text-anchor="start" fill="#5F6762">du poids du corps</text><text x="32.0" y="491.1" font-size="14.5" font-weight="400" text-anchor="start" fill="#5F6762">est constitué d’eau</text>
+<polyline points="248,458 262,458 338,428" fill="none" stroke="#22302A" stroke-width="1.3" stroke-opacity="0.6"/>
+<circle cx="338" cy="428" r="4" fill="#22302A"/>
+<rect x="512.0" y="18.0" width="234.0" height="100.0" rx="12" fill="#FFFFFF" stroke="#E6DCCB" stroke-width="1.5"/>
+<text x="530.0" y="56.0" font-size="25" font-weight="800" text-anchor="start" fill="#B24E39">330 milliards</text>
+<text x="530.0" y="82.0" font-size="14.5" font-weight="400" text-anchor="start" fill="#5F6762">de cellules remplacées</text><text x="530.0" y="101.1" font-size="14.5" font-weight="400" text-anchor="start" fill="#5F6762">chaque jour</text>
+<polyline points="512,68 498,68 468,138" fill="none" stroke="#22302A" stroke-width="1.3" stroke-opacity="0.6"/>
+<circle cx="468" cy="138" r="4" fill="#22302A"/>
+<rect x="512.0" y="148.0" width="234.0" height="100.0" rx="12" fill="#FFFFFF" stroke="#E6DCCB" stroke-width="1.5"/>
+<text x="530.0" y="186.0" font-size="25" font-weight="800" text-anchor="start" fill="#2D6250">100 000</text>
+<text x="530.0" y="212.0" font-size="14.5" font-weight="400" text-anchor="start" fill="#5F6762">battements du cœur</text><text x="530.0" y="231.1" font-size="14.5" font-weight="400" text-anchor="start" fill="#5F6762">par jour</text>
+<polyline points="512,198 498,198 426,162" fill="none" stroke="#22302A" stroke-width="1.3" stroke-opacity="0.6"/>
+<circle cx="426" cy="162" r="4" fill="#22302A"/>
+<rect x="512.0" y="278.0" width="234.0" height="100.0" rx="12" fill="#FFFFFF" stroke="#E6DCCB" stroke-width="1.5"/>
+<text x="530.0" y="316.0" font-size="25" font-weight="800" text-anchor="start" fill="#B24E39">Quelques jours</text>
+<text x="530.0" y="342.0" font-size="14.5" font-weight="400" text-anchor="start" fill="#5F6762">pour renouveler la</text><text x="530.0" y="361.1" font-size="14.5" font-weight="400" text-anchor="start" fill="#5F6762">paroi de l’intestin</text>
+<polyline points="512,328 498,328 426,279" fill="none" stroke="#22302A" stroke-width="1.3" stroke-opacity="0.6"/>
+<circle cx="426" cy="279" r="4" fill="#22302A"/>
+<rect x="512.0" y="408.0" width="234.0" height="100.0" rx="12" fill="#FFFFFF" stroke="#E6DCCB" stroke-width="1.5"/>
+<text x="530.0" y="446.0" font-size="25" font-weight="800" text-anchor="start" fill="#3D6A8C">30 m²</text>
+<text x="530.0" y="472.0" font-size="14.5" font-weight="400" text-anchor="start" fill="#5F6762">de surface interne</text><text x="530.0" y="491.1" font-size="14.5" font-weight="400" text-anchor="start" fill="#5F6762">pour l’intestin</text>
+<polyline points="512,458 498,458 426,312" fill="none" stroke="#22302A" stroke-width="1.3" stroke-opacity="0.6"/>
+<circle cx="426" cy="312" r="4" fill="#22302A"/>
+</svg>

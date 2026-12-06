@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 590" width="760" height="590">
+<style>text{font-family:Inter,"DejaVu Sans",sans-serif}</style>
+<rect width="760" height="590" fill="#FAF6F0"/>
+<circle cx="380" cy="72" r="48" fill="#E4EFE8" stroke="#B5D0BF" stroke-width="3"/>
+<rect x="362" y="114" width="36" height="34" fill="#E4EFE8"/>
+<path d="M262,196 Q262,150 304,146 L456,146 Q498,150 498,196 L488,566 L272,566 Z" fill="#E4EFE8" stroke="#B5D0BF" stroke-width="3"/>
+<rect x="363" y="112" width="34" height="40" fill="#E4EFE8"/>
+<path d="M364,92 Q380,104 396,92" stroke="#B24E39" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+<path d="M380,104 L380,150 C380,182 386,200 402,214" stroke="#E7A190" stroke-width="13" fill="none" stroke-linecap="round"/>
+<path d="M380,104 L380,150 C380,182 386,200 402,214" stroke="#F4C1B2" stroke-width="8" fill="none" stroke-linecap="round"/>
+<path d="M290,214 C304,196 368,194 392,204 C398,222 380,242 354,252 C326,262 298,250 292,236 Z" fill="#B5594A"/>
+<path d="M316,214 C330,208 350,208 364,212" stroke="#CF7C6B" stroke-width="3" fill="none" stroke-linecap="round"/>
+<path d="M398,206 C422,192 456,200 460,228 C464,258 442,280 414,284 C396,286 386,272 396,260 C404,250 412,242 404,230 Z" fill="#F2A48D" stroke="#D9806A" stroke-width="2.5"/>
+<path d="M318,456 L318,326 Q318,302 344,302 L418,302 Q444,302 444,326 L444,452 Q444,484 410,492 L392,496 L386,534" stroke="#C98258" stroke-width="26" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M318,456 L318,326 Q318,302 344,302 L418,302 Q444,302 444,326 L444,452 Q444,484 410,492 L392,496 L386,534" stroke="#E9B993" stroke-width="19" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M352,328 h56 q12,0 12,12 t-12,12 h-56 q-12,0 -12,12 t12,12 h56 q12,0 12,12 t-12,12 h-56 q-12,0 -12,12 t12,12 h56 q12,0 12,12 t-12,12 h-56 q-12,0 -12,12 t12,12 h56 q12,0 12,12 t-12,12 h-56" stroke="#E2A47E" stroke-width="15" fill="none" stroke-linecap="round"/>
+<path d="M352,328 h56 q12,0 12,12 t-12,12 h-56 q-12,0 -12,12 t12,12 h56 q12,0 12,12 t-12,12 h-56 q-12,0 -12,12 t12,12 h56 q12,0 12,12 t-12,12 h-56 q-12,0 -12,12 t12,12 h56 q12,0 12,12 t-12,12 h-56" stroke="#F7D0B2" stroke-width="10" fill="none" stroke-linecap="round"/>
+<path d="M372,206 C384,176 430,182 462,172" stroke="#D9442E" stroke-width="5" fill="none" stroke-linecap="round"/>
+<circle cx="468" cy="170" r="7.5" fill="#A9CDB8" stroke="#2D6250" stroke-width="1.5"/><circle cx="468" cy="170" r="2.4" fill="#2D6250"/>
+<circle cx="480" cy="163" r="7.5" fill="#A9CDB8" stroke="#2D6250" stroke-width="1.5"/><circle cx="480" cy="163" r="2.4" fill="#2D6250"/>
+<circle cx="480" cy="178" r="7.5" fill="#A9CDB8" stroke="#2D6250" stroke-width="1.5"/><circle cx="480" cy="178" r="2.4" fill="#2D6250"/>
+<circle cx="467" cy="157" r="7.5" fill="#A9CDB8" stroke="#2D6250" stroke-width="1.5"/><circle cx="467" cy="157" r="2.4" fill="#2D6250"/>
+<rect x="10.0" y="40.0" width="240.0" height="92.0" rx="12" fill="#FFFFFF" stroke="#E6DCCB" stroke-width="1.5"/>
+<circle cx="36.0" cy="70.0" r="15" fill="#E07A5F"/><text x="36.0" y="75.4" font-size="15" font-weight="700" text-anchor="middle" fill="#FFFFFF">1</text>
+<text x="60.0" y="75.0" font-size="16" font-weight="700" text-anchor="start" fill="#2D6250">La bouche</text>
+<text x="28.0" y="102.0" font-size="14" font-weight="400" text-anchor="start" fill="#5F6762">Les dents broient, la salive</text><text x="28.0" y="120.5" font-size="14" font-weight="400" text-anchor="start" fill="#5F6762">commence à digérer l’amidon.</text>
+<polyline points="250,86 264,86 364,94" fill="none" stroke="#22302A" stroke-width="1.3" stroke-opacity="0.6"/>
+<circle cx="364" cy="94" r="4" fill="#22302A"/>
+<rect x="10.0" y="196.0" width="240.0" height="92.0" rx="12" fill="#FFFFFF" stroke="#E6DCCB" stroke-width="1.5"/>
+<circle cx="36.0" cy="226.0" r="15" fill="#E07A5F"/><text x="36.0" y="231.4" font-size="15" font-weight="700" text-anchor="middle" fill="#FFFFFF">4</text>
+<text x="60.0" y="231.0" font-size="16" font-weight="700" text-anchor="start" fill="#2D6250">Le foie</text>
+<text x="28.0" y="258.0" font-size="14" font-weight="400" text-anchor="start" fill="#5F6762">Il trie, stocke et</text><text x="28.0" y="276.5" font-size="14" font-weight="400" text-anchor="start" fill="#5F6762">transforme les nutriments.</text>
+<polyline points="250,242 264,242 300,226" fill="none" stroke="#22302A" stroke-width="1.3" stroke-opacity="0.6"/>
+<circle cx="300" cy="226" r="4" fill="#22302A"/>
+<rect x="10.0" y="352.0" width="240.0" height="92.0" rx="12" fill="#FFFFFF" stroke="#E6DCCB" stroke-width="1.5"/>
+<circle cx="36.0" cy="382.0" r="15" fill="#E07A5F"/><text x="36.0" y="387.4" font-size="15" font-weight="700" text-anchor="middle" fill="#FFFFFF">6</text>
+<text x="60.0" y="387.0" font-size="16" font-weight="700" text-anchor="start" fill="#2D6250">Le côlon</text>
+<text x="28.0" y="414.0" font-size="14" font-weight="400" text-anchor="start" fill="#5F6762">Les fibres nourrissent les</text><text x="28.0" y="432.5" font-size="14" font-weight="400" text-anchor="start" fill="#5F6762">bactéries du microbiote.</text>
+<polyline points="250,398 264,398 318,404" fill="none" stroke="#22302A" stroke-width="1.3" stroke-opacity="0.6"/>
+<circle cx="318" cy="404" r="4" fill="#22302A"/>
+<rect x="510.0" y="40.0" width="240.0" height="92.0" rx="12" fill="#FFFFFF" stroke="#E6DCCB" stroke-width="1.5"/>
+<circle cx="536.0" cy="70.0" r="15" fill="#E07A5F"/><text x="536.0" y="75.4" font-size="15" font-weight="700" text-anchor="middle" fill="#FFFFFF">5</text>
+<text x="560.0" y="75.0" font-size="16" font-weight="700" text-anchor="start" fill="#2D6250">Le sang et les cellules</text>
+<text x="528.0" y="102.0" font-size="14" font-weight="400" text-anchor="start" fill="#5F6762">Le sang livre l’énergie et</text><text x="528.0" y="120.5" font-size="14" font-weight="400" text-anchor="start" fill="#5F6762">les matériaux aux cellules.</text>
+<polyline points="510,86 496,86 478,166" fill="none" stroke="#22302A" stroke-width="1.3" stroke-opacity="0.6"/>
+<circle cx="478" cy="166" r="4" fill="#22302A"/>
+<rect x="510.0" y="186.0" width="240.0" height="92.0" rx="12" fill="#FFFFFF" stroke="#E6DCCB" stroke-width="1.5"/>
+<circle cx="536.0" cy="216.0" r="15" fill="#E07A5F"/><text x="536.0" y="221.4" font-size="15" font-weight="700" text-anchor="middle" fill="#FFFFFF">2</text>
+<text x="560.0" y="221.0" font-size="16" font-weight="700" text-anchor="start" fill="#2D6250">L’estomac</text>
+<text x="528.0" y="248.0" font-size="14" font-weight="400" text-anchor="start" fill="#5F6762">Le repas y est brassé</text><text x="528.0" y="266.5" font-size="14" font-weight="400" text-anchor="start" fill="#5F6762">pendant 2 à 4 heures.</text>
+<polyline points="510,232 496,232 458,236" fill="none" stroke="#22302A" stroke-width="1.3" stroke-opacity="0.6"/>
+<circle cx="458" cy="236" r="4" fill="#22302A"/>
+<rect x="510.0" y="332.0" width="240.0" height="92.0" rx="12" fill="#FFFFFF" stroke="#E6DCCB" stroke-width="1.5"/>
+<circle cx="536.0" cy="362.0" r="15" fill="#E07A5F"/><text x="536.0" y="367.4" font-size="15" font-weight="700" text-anchor="middle" fill="#FFFFFF">3</text>
+<text x="560.0" y="367.0" font-size="16" font-weight="700" text-anchor="start" fill="#2D6250">L’intestin grêle</text>
+<text x="528.0" y="394.0" font-size="14" font-weight="400" text-anchor="start" fill="#5F6762">Les nutriments passent</text><text x="528.0" y="412.5" font-size="14" font-weight="400" text-anchor="start" fill="#5F6762">dans le sang.</text>
+<polyline points="510,378 496,378 420,382" fill="none" stroke="#22302A" stroke-width="1.3" stroke-opacity="0.6"/>
+<circle cx="420" cy="382" r="4" fill="#22302A"/>
+<rect x="510.0" y="478.0" width="240.0" height="92.0" rx="12" fill="#FFFFFF" stroke="#E6DCCB" stroke-width="1.5"/>
+<circle cx="536.0" cy="508.0" r="15" fill="#E07A5F"/><text x="536.0" y="513.4" font-size="15" font-weight="700" text-anchor="middle" fill="#FFFFFF">7</text>
+<text x="560.0" y="513.0" font-size="16" font-weight="700" text-anchor="start" fill="#2D6250">L’élimination</text>
+<text x="528.0" y="540.0" font-size="14" font-weight="400" text-anchor="start" fill="#5F6762">De la bouche à la sortie :</text><text x="528.0" y="558.5" font-size="14" font-weight="400" text-anchor="start" fill="#5F6762">1 à 3 jours en général.</text>
+<polyline points="510,524 496,524 388,532" fill="none" stroke="#22302A" stroke-width="1.3" stroke-opacity="0.6"/>
+<circle cx="388" cy="532" r="4" fill="#22302A"/>
+</svg>

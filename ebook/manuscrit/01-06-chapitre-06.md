@@ -87,6 +87,10 @@ Ces trois exemples sont repris en détail, avec leurs recettes, dans la partie 7
 
 Faut-il peser ses aliments ? Non. Pour la plupart des gens, ce n'est ni nécessaire ni durable. La main offre un repère pratique, toujours disponible, et qui s'adapte naturellement à la taille de chacun. Une grande personne a une plus grande main et, en général, des besoins plus importants.
 
+::: illustration
+Infographie : les cinq repères de la main.
+:::
+
 | Repère | Correspond à | Pour |
 |---|---|---|
 | **Deux mains ouvertes en coupe** | Une portion de légumes | Visez-en au moins une par repas principal |

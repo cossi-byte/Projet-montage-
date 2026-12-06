@@ -14,6 +14,10 @@ Ces repères sont des **points de départ**, pas des règles strictes. Votre fai
 | **Le creux d'une main** | Une poignée d'oléagineux, environ 30 g | Arachides, noix de cajou, graines de courge, sésame | Une poignée par jour, en collation ou dans un plat |
 | **Le pouce entier** | Environ une cuillère à soupe de matière grasse | Huile, beurre de karité, pâte d'arachide, beurre | Un à deux pouces par repas, cuisson comprise |
 
+::: illustration
+Infographie : les cinq repères de la main.
+:::
+
 **Et le fruit ?** Un fruit moyen (une orange, une banane, une mangue moyenne) ou l'équivalent de **deux mains en coupe** de petits fruits ou de fruits coupés correspond à une portion. Visez au moins deux à trois portions par jour (→ chapitre 8).
 
 ## Composer son assiette avec la main

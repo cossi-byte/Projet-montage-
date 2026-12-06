@@ -11,6 +11,10 @@
 - **Faites-le à plusieurs**, en famille, avec un ami ou un collègue : on tient mieux à deux.
 - **Si vous avez une maladie chronique** ou suivez un traitement, parlez de ce programme à votre médecin. Il ne remplace aucun traitement.
 
+::: illustration
+Infographie : la feuille de route des quatre semaines.
+:::
+
 ## Semaine 1 — Observer et s'hydrater
 
 *Objectif : prendre conscience de ses habitudes, sans rien juger, et installer l'eau comme boisson principale.*

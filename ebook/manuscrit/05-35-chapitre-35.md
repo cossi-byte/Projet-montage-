@@ -26,6 +26,10 @@
 | Thé ou café avec 3 cuillères de sucre | 15 g | **3** |
 | Thé avec lait concentré sucré (2 cuillères à soupe) | 22 g | **4 à 5** |
 
+::: illustration
+Infographie : les morceaux de sucre contenus dans les boissons courantes.
+:::
+
 *Valeurs indicatives. Les teneurs varient selon les marques et les pays, et certaines boissons ont été reformulées ces dernières années : lisez les étiquettes.*
 
 > **✕ Idée reçue : « Le jus de fruit, c'est comme un fruit. »**

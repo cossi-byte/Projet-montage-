@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 590" width="760" height="590">
+<style>text{font-family:Inter,"DejaVu Sans",sans-serif}</style>
+<rect width="760" height="590" fill="#FAF6F0"/>
+<ellipse cx="150" cy="404" rx="112" ry="9" fill="#000" fill-opacity="0.08"/>
+<path d="M42,62 L232,62 L252,48 L62,48 Z" fill="#C7DCEB"/>
+<path d="M232,62 L252,48 L252,388 L232,402 Z" fill="#A9C7DC"/>
+<rect x="42" y="62" width="190" height="340" fill="#DCEAF5"/>
+<text x="137.0" y="104.0" font-size="20" font-weight="800" text-anchor="middle" fill="#3D6A8C">CÉRÉALES</text>
+<text x="137.0" y="126.0" font-size="17" font-weight="400" text-anchor="middle" fill="#3D6A8C" font-style="italic">du matin</text>
+<ellipse cx="137" cy="300" rx="70" ry="22" fill="#FFFFFF"/>
+<path d="M67,300 Q70,356 137,358 Q204,356 207,300 Z" fill="#FFFFFF" stroke="#C9D6E0" stroke-width="2"/>
+<circle cx="169" cy="303" r="6.5" fill="#B5743A"/>
+<circle cx="86" cy="291" r="6.8" fill="#D9A05A"/>
+<circle cx="123" cy="302" r="5.8" fill="#C98A45"/>
+<circle cx="162" cy="295" r="6.6" fill="#D9A05A"/>
+<circle cx="92" cy="298" r="7.1" fill="#D9A05A"/>
+<circle cx="111" cy="302" r="7.1" fill="#B5743A"/>
+<circle cx="119" cy="290" r="7.4" fill="#B5743A"/>
+<circle cx="131" cy="290" r="5.6" fill="#D9A05A"/>
+<circle cx="170" cy="290" r="5.1" fill="#C98A45"/>
+<circle cx="173" cy="304" r="6.5" fill="#C98A45"/>
+<circle cx="139" cy="300" r="7.1" fill="#D9A05A"/>
+<circle cx="189" cy="289" r="6.1" fill="#D9A05A"/>
+<circle cx="129" cy="294" r="5.4" fill="#D9A05A"/>
+<circle cx="179" cy="297" r="5.4" fill="#D9A05A"/>
+<circle cx="111" cy="301" r="6.1" fill="#C98A45"/>
+<circle cx="97" cy="292" r="7.6" fill="#D9A05A"/>
+<circle cx="139" cy="291" r="5.5" fill="#D9A05A"/>
+<circle cx="119" cy="304" r="6.9" fill="#B5743A"/>
+<circle cx="123" cy="297" r="5.9" fill="#D9A05A"/>
+<circle cx="192" cy="289" r="6.3" fill="#D9A05A"/>
+<circle cx="192" cy="290" r="6.3" fill="#C98A45"/>
+<circle cx="180" cy="300" r="7.7" fill="#B5743A"/>
+<circle cx="168" cy="295" r="5.2" fill="#B5743A"/>
+<circle cx="134" cy="301" r="6.2" fill="#C98A45"/>
+<circle cx="103" cy="300" r="6.4" fill="#D9A05A"/>
+<circle cx="168" cy="291" r="5.1" fill="#C98A45"/>
+<circle cx="96" cy="172" r="36" fill="#E07A5F"/>
+<text x="96.0" y="169.0" font-size="12.5" font-weight="700" text-anchor="middle" fill="#FFFFFF">Riche en</text>
+<text x="96.0" y="185.0" font-size="12.5" font-weight="700" text-anchor="middle" fill="#FFFFFF">vitamines</text>
+<circle cx="182" cy="196" r="36" fill="#5E9C7A"/>
+<text x="182.0" y="193.0" font-size="12.5" font-weight="700" text-anchor="middle" fill="#FFFFFF">Source</text>
+<text x="182.0" y="209.0" font-size="12.5" font-weight="700" text-anchor="middle" fill="#FFFFFF">de fibres</text>
+<circle cx="100" cy="236" r="36" fill="#7FA8C6"/>
+<text x="100.0" y="233.0" font-size="12.5" font-weight="700" text-anchor="middle" fill="#FFFFFF">Céréales</text>
+<text x="100.0" y="249.0" font-size="12.5" font-weight="700" text-anchor="middle" fill="#FFFFFF">complètes</text>
+<circle cx="222.0" cy="150.0" r="14" fill="#B24E39"/><text x="222.0" y="155.0" font-size="14" font-weight="700" text-anchor="middle" fill="#FFFFFF">3</text>
+<text x="137.0" y="432.0" font-size="14" font-weight="700" text-anchor="middle" fill="#5F6762">Face avant</text>
+<rect x="300.0" y="30.0" width="440.0" height="382.0" rx="6" fill="#FFFFFF" stroke="#BDB3A3" stroke-width="1.5"/>
+<text x="318.0" y="60.0" font-size="15" font-weight="800" text-anchor="start" fill="#22302A">Ingrédients :</text>
+<text x="318" y="84" font-size="13.5" fill="#22302A">céréales complètes 45 % (blé, avoine), <tspan font-weight="800" fill="#B24E39">sucre</tspan>, farine de riz,</text>
+<text x="318" y="104" font-size="13.5" fill="#22302A"><tspan font-weight="800" fill="#B24E39">sirop de glucose</tspan>, huile de tournesol, cacao maigre 4 %, sel,</text>
+<text x="318.0" y="124.0" font-size="13.5" font-weight="400" text-anchor="start" fill="#22302A">arômes, vitamines (B1, B2, B6) et fer.</text>
+<circle cx="722.0" cy="70.0" r="14" fill="#B24E39"/><text x="722.0" y="75.0" font-size="14" font-weight="700" text-anchor="middle" fill="#FFFFFF">1</text>
+<text x="318.0" y="166.0" font-size="14.5" font-weight="800" text-anchor="start" fill="#22302A">Valeurs nutritionnelles</text>
+<text x="722.0" y="166.0" font-size="13.5" font-weight="700" text-anchor="end" fill="#22302A">pour 100 g</text>
+<line x1="318" y1="176" x2="722" y2="176" stroke="#22302A" stroke-width="2"/>
+<text x="318.0" y="198.0" font-size="13.5" font-weight="400" text-anchor="start" fill="#22302A">Énergie</text>
+<text x="722.0" y="198.0" font-size="13.5" font-weight="500" text-anchor="end" fill="#22302A">1 640 kJ / 388 kcal</text>
+<line x1="318" y1="207" x2="722" y2="207" stroke="#E6DCCB" stroke-width="1"/>
+<text x="318.0" y="224.0" font-size="13.5" font-weight="400" text-anchor="start" fill="#22302A">Matières grasses</text>
+<text x="722.0" y="224.0" font-size="13.5" font-weight="500" text-anchor="end" fill="#22302A">4,5 g</text>
+<line x1="318" y1="233" x2="722" y2="233" stroke="#E6DCCB" stroke-width="1"/>
+<text x="334.0" y="250.0" font-size="13.5" font-weight="400" text-anchor="start" fill="#22302A">dont acides gras saturés</text>
+<text x="722.0" y="250.0" font-size="13.5" font-weight="500" text-anchor="end" fill="#22302A">1,1 g</text>
+<line x1="318" y1="259" x2="722" y2="259" stroke="#E6DCCB" stroke-width="1"/>
+<text x="318.0" y="276.0" font-size="13.5" font-weight="400" text-anchor="start" fill="#22302A">Glucides</text>
+<text x="722.0" y="276.0" font-size="13.5" font-weight="500" text-anchor="end" fill="#22302A">76 g</text>
+<line x1="318" y1="285" x2="722" y2="285" stroke="#E6DCCB" stroke-width="1"/>
+<rect x="312" y="285" width="416" height="25" rx="4" fill="#FBE9E3"/>
+<text x="334.0" y="302.0" font-size="13.5" font-weight="700" text-anchor="start" fill="#B24E39">dont sucres</text>
+<text x="722.0" y="302.0" font-size="13.5" font-weight="800" text-anchor="end" fill="#B24E39">28 g</text>
+<line x1="318" y1="311" x2="722" y2="311" stroke="#E6DCCB" stroke-width="1"/>
+<text x="318.0" y="328.0" font-size="13.5" font-weight="400" text-anchor="start" fill="#22302A">Fibres alimentaires</text>
+<text x="722.0" y="328.0" font-size="13.5" font-weight="500" text-anchor="end" fill="#22302A">7 g</text>
+<line x1="318" y1="337" x2="722" y2="337" stroke="#E6DCCB" stroke-width="1"/>
+<text x="318.0" y="354.0" font-size="13.5" font-weight="400" text-anchor="start" fill="#22302A">Protéines</text>
+<text x="722.0" y="354.0" font-size="13.5" font-weight="500" text-anchor="end" fill="#22302A">8,5 g</text>
+<line x1="318" y1="363" x2="722" y2="363" stroke="#E6DCCB" stroke-width="1"/>
+<text x="318.0" y="380.0" font-size="13.5" font-weight="400" text-anchor="start" fill="#22302A">Sel</text>
+<text x="722.0" y="380.0" font-size="13.5" font-weight="500" text-anchor="end" fill="#22302A">0,85 g</text>
+<line x1="318" y1="389" x2="722" y2="389" stroke="#E6DCCB" stroke-width="1"/>
+<circle cx="740.0" cy="302.0" r="14" fill="#B24E39"/><text x="740.0" y="307.0" font-size="14" font-weight="700" text-anchor="middle" fill="#FFFFFF">2</text>
+<circle cx="740.0" cy="354.0" r="14" fill="#3D6A8C"/><text x="740.0" y="359.0" font-size="14" font-weight="700" text-anchor="middle" fill="#FFFFFF">4</text>
+<circle cx="740.0" cy="380.0" r="14" fill="#3D6A8C"/><text x="740.0" y="385.0" font-size="14" font-weight="700" text-anchor="middle" fill="#FFFFFF">5</text>
+<text x="520.0" y="402.0" font-size="13" font-weight="600" text-anchor="middle" fill="#5F6762">Dos du paquet (exemple fictif)</text>
+<circle cx="32.0" cy="462.0" r="13" fill="#B24E39"/><text x="32.0" y="466.7" font-size="13" font-weight="700" text-anchor="middle" fill="#FFFFFF">1</text>
+<text x="54.0" y="458.0" font-size="13.5" font-weight="700" text-anchor="start" fill="#22302A">Le sucre arrive en 2e position</text>
+<text x="54.0" y="476.0" font-size="13" font-weight="400" text-anchor="start" fill="#5F6762">et revient sous un autre nom.</text>
+<circle cx="404.0" cy="462.0" r="13" fill="#B24E39"/><text x="404.0" y="466.7" font-size="13" font-weight="700" text-anchor="middle" fill="#FFFFFF">2</text>
+<text x="426.0" y="458.0" font-size="13.5" font-weight="700" text-anchor="start" fill="#22302A">28 g de sucres pour 100 g : élevé</text>
+<text x="426.0" y="476.0" font-size="13" font-weight="400" text-anchor="start" fill="#5F6762">(plus de 22,5 g), plus d’un quart du produit.</text>
+<circle cx="32.0" cy="506.0" r="13" fill="#B24E39"/><text x="32.0" y="510.7" font-size="13" font-weight="700" text-anchor="middle" fill="#FFFFFF">3</text>
+<text x="54.0" y="502.0" font-size="13.5" font-weight="700" text-anchor="start" fill="#22302A">Les promesses de la face avant</text>
+<text x="54.0" y="520.0" font-size="13" font-weight="400" text-anchor="start" fill="#5F6762">ne disent rien du sucre.</text>
+<circle cx="404.0" cy="506.0" r="13" fill="#3D6A8C"/><text x="404.0" y="510.7" font-size="13" font-weight="700" text-anchor="middle" fill="#FFFFFF">4</text>
+<text x="426.0" y="502.0" font-size="13.5" font-weight="700" text-anchor="start" fill="#22302A">Sel 0,85 g : teneur moyenne</text>
+<text x="426.0" y="520.0" font-size="13" font-weight="400" text-anchor="start" fill="#5F6762">(entre 0,3 et 1,5 g pour 100 g).</text>
+<circle cx="32.0" cy="550.0" r="13" fill="#3D6A8C"/><text x="32.0" y="554.7" font-size="13" font-weight="700" text-anchor="middle" fill="#FFFFFF">5</text>
+<text x="54.0" y="546.0" font-size="13.5" font-weight="700" text-anchor="start" fill="#22302A">Fibres 7 g : riche en fibres</text>
+<text x="54.0" y="564.0" font-size="13" font-weight="400" text-anchor="start" fill="#5F6762">(6 g ou plus pour 100 g).</text>
+</svg>

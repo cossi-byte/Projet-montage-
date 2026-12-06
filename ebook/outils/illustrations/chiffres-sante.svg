@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 512" width="760" height="512">
+<style>text{font-family:Inter,"DejaVu Sans",sans-serif}</style>
+<rect width="760" height="512" fill="#FAF6F0"/>
+<text x="18.0" y="62.0" font-size="16.5" font-weight="700" text-anchor="start" fill="#2D6250">Tension artérielle</text>
+<text x="18.0" y="82.0" font-size="13.5" font-weight="400" text-anchor="start" fill="#5F6762">en mmHg</text>
+<rect x="200.0" y="48" width="132.5" height="30" rx="8" fill="#5E9C7A"/>
+<text x="266.2" y="68.0" font-size="13.5" font-weight="700" text-anchor="middle" fill="#FFFFFF">Optimale</text>
+<text x="266.2" y="97.0" font-size="13" font-weight="400" text-anchor="middle" fill="#5F6762">moins de 120/80</text>
+<rect x="335.5" y="48" width="132.5" height="30"  fill="#EFAE5E"/>
+<text x="401.8" y="68.0" font-size="13.5" font-weight="700" text-anchor="middle" fill="#22302A">Normale haute</text>
+<text x="401.8" y="97.0" font-size="13" font-weight="400" text-anchor="middle" fill="#5F6762">120-139 / 80-89</text>
+<rect x="471.0" y="48" width="132.5" height="30"  fill="#E07A5F"/>
+<text x="537.2" y="68.0" font-size="13.5" font-weight="700" text-anchor="middle" fill="#FFFFFF">Hypertension*</text>
+<text x="537.2" y="97.0" font-size="13" font-weight="400" text-anchor="middle" fill="#5F6762">140/90 ou plus</text>
+<rect x="606.5" y="48" width="132.5" height="30" rx="8" fill="#B4412F"/>
+<text x="672.8" y="68.0" font-size="13.5" font-weight="700" text-anchor="middle" fill="#FFFFFF">Très élevée</text>
+<text x="672.8" y="97.0" font-size="13" font-weight="400" text-anchor="middle" fill="#5F6762">180/110 ou plus</text>
+<line x1="334.0" y1="40" x2="334.0" y2="82" stroke="#22302A" stroke-width="1.5"/>
+<text x="334.0" y="35.0" font-size="13" font-weight="700" text-anchor="middle" fill="#22302A">120/80</text>
+<line x1="469.5" y1="40" x2="469.5" y2="82" stroke="#22302A" stroke-width="1.5"/>
+<text x="469.5" y="35.0" font-size="13" font-weight="700" text-anchor="middle" fill="#22302A">140/90</text>
+<line x1="605.0" y1="40" x2="605.0" y2="82" stroke="#22302A" stroke-width="1.5"/>
+<text x="605.0" y="35.0" font-size="13" font-weight="700" text-anchor="middle" fill="#22302A">180/110</text>
+<text x="18.0" y="154.0" font-size="16.5" font-weight="700" text-anchor="start" fill="#2D6250">Glycémie à jeun</text>
+<text x="18.0" y="174.0" font-size="13.5" font-weight="400" text-anchor="start" fill="#5F6762">en g/L</text>
+<rect x="200.0" y="140" width="177.7" height="30" rx="8" fill="#5E9C7A"/>
+<text x="288.8" y="160.0" font-size="13.5" font-weight="700" text-anchor="middle" fill="#FFFFFF">Normale</text>
+<text x="288.8" y="189.0" font-size="13" font-weight="400" text-anchor="middle" fill="#5F6762">moins de 1,10</text>
+<rect x="380.7" y="140" width="177.7" height="30"  fill="#EFAE5E"/>
+<text x="469.5" y="160.0" font-size="13.5" font-weight="700" text-anchor="middle" fill="#22302A">Prédiabète</text>
+<text x="469.5" y="189.0" font-size="13" font-weight="400" text-anchor="middle" fill="#5F6762">1,10 à 1,25</text>
+<rect x="561.3" y="140" width="177.7" height="30" rx="8" fill="#E07A5F"/>
+<text x="650.2" y="160.0" font-size="13.5" font-weight="700" text-anchor="middle" fill="#FFFFFF">Diabète*</text>
+<text x="650.2" y="189.0" font-size="13" font-weight="400" text-anchor="middle" fill="#5F6762">1,26 ou plus</text>
+<line x1="379.2" y1="132" x2="379.2" y2="174" stroke="#22302A" stroke-width="1.5"/>
+<text x="379.2" y="127.0" font-size="13" font-weight="700" text-anchor="middle" fill="#22302A">1,10</text>
+<line x1="559.8" y1="132" x2="559.8" y2="174" stroke="#22302A" stroke-width="1.5"/>
+<text x="559.8" y="127.0" font-size="13" font-weight="700" text-anchor="middle" fill="#22302A">1,26</text>
+<text x="18.0" y="246.0" font-size="16.5" font-weight="700" text-anchor="start" fill="#2D6250">Tour de taille</text>
+<text x="18.0" y="266.0" font-size="13.5" font-weight="400" text-anchor="start" fill="#5F6762">femmes, en cm</text>
+<rect x="200.0" y="232" width="177.7" height="30" rx="8" fill="#5E9C7A"/>
+<text x="288.8" y="252.0" font-size="13.5" font-weight="700" text-anchor="middle" fill="#FFFFFF">Normal</text>
+<text x="288.8" y="281.0" font-size="13" font-weight="400" text-anchor="middle" fill="#5F6762">jusqu’à 80</text>
+<rect x="380.7" y="232" width="177.7" height="30"  fill="#EFAE5E"/>
+<text x="469.5" y="252.0" font-size="13.5" font-weight="700" text-anchor="middle" fill="#22302A">Risque augmenté</text>
+<text x="469.5" y="281.0" font-size="13" font-weight="400" text-anchor="middle" fill="#5F6762">plus de 80</text>
+<rect x="561.3" y="232" width="177.7" height="30" rx="8" fill="#E07A5F"/>
+<text x="650.2" y="252.0" font-size="13.5" font-weight="700" text-anchor="middle" fill="#FFFFFF">Risque très augmenté</text>
+<text x="650.2" y="281.0" font-size="13" font-weight="400" text-anchor="middle" fill="#5F6762">plus de 88</text>
+<line x1="379.2" y1="224" x2="379.2" y2="266" stroke="#22302A" stroke-width="1.5"/>
+<text x="379.2" y="219.0" font-size="13" font-weight="700" text-anchor="middle" fill="#22302A">80</text>
+<line x1="559.8" y1="224" x2="559.8" y2="266" stroke="#22302A" stroke-width="1.5"/>
+<text x="559.8" y="219.0" font-size="13" font-weight="700" text-anchor="middle" fill="#22302A">88</text>
+<text x="18.0" y="338.0" font-size="16.5" font-weight="700" text-anchor="start" fill="#2D6250">Tour de taille</text>
+<text x="18.0" y="358.0" font-size="13.5" font-weight="400" text-anchor="start" fill="#5F6762">hommes, en cm</text>
+<rect x="200.0" y="324" width="177.7" height="30" rx="8" fill="#5E9C7A"/>
+<text x="288.8" y="344.0" font-size="13.5" font-weight="700" text-anchor="middle" fill="#FFFFFF">Normal</text>
+<text x="288.8" y="373.0" font-size="13" font-weight="400" text-anchor="middle" fill="#5F6762">jusqu’à 94</text>
+<rect x="380.7" y="324" width="177.7" height="30"  fill="#EFAE5E"/>
+<text x="469.5" y="344.0" font-size="13.5" font-weight="700" text-anchor="middle" fill="#22302A">Risque augmenté</text>
+<text x="469.5" y="373.0" font-size="13" font-weight="400" text-anchor="middle" fill="#5F6762">plus de 94</text>
+<rect x="561.3" y="324" width="177.7" height="30" rx="8" fill="#E07A5F"/>
+<text x="650.2" y="344.0" font-size="13.5" font-weight="700" text-anchor="middle" fill="#FFFFFF">Risque très augmenté</text>
+<text x="650.2" y="373.0" font-size="13" font-weight="400" text-anchor="middle" fill="#5F6762">plus de 102</text>
+<line x1="379.2" y1="316" x2="379.2" y2="358" stroke="#22302A" stroke-width="1.5"/>
+<text x="379.2" y="311.0" font-size="13" font-weight="700" text-anchor="middle" fill="#22302A">94</text>
+<line x1="559.8" y1="316" x2="559.8" y2="358" stroke="#22302A" stroke-width="1.5"/>
+<text x="559.8" y="311.0" font-size="13" font-weight="700" text-anchor="middle" fill="#22302A">102</text>
+<text x="18.0" y="430.0" font-size="16.5" font-weight="700" text-anchor="start" fill="#2D6250">IMC</text>
+<text x="18.0" y="450.0" font-size="13.5" font-weight="400" text-anchor="start" fill="#5F6762">adultes, en kg/m²</text>
+<rect x="200.0" y="416" width="132.5" height="30" rx="8" fill="#7FA8C6"/>
+<text x="266.2" y="436.0" font-size="13.5" font-weight="700" text-anchor="middle" fill="#22302A">Maigreur</text>
+<text x="266.2" y="465.0" font-size="13" font-weight="400" text-anchor="middle" fill="#5F6762">moins de 18,5</text>
+<rect x="335.5" y="416" width="132.5" height="30"  fill="#5E9C7A"/>
+<text x="401.8" y="436.0" font-size="13.5" font-weight="700" text-anchor="middle" fill="#FFFFFF">Normale</text>
+<text x="401.8" y="465.0" font-size="13" font-weight="400" text-anchor="middle" fill="#5F6762">18,5 à 24,9</text>
+<rect x="471.0" y="416" width="132.5" height="30"  fill="#EFAE5E"/>
+<text x="537.2" y="436.0" font-size="13.5" font-weight="700" text-anchor="middle" fill="#22302A">Surpoids</text>
+<text x="537.2" y="465.0" font-size="13" font-weight="400" text-anchor="middle" fill="#5F6762">25 à 29,9</text>
+<rect x="606.5" y="416" width="132.5" height="30" rx="8" fill="#E07A5F"/>
+<text x="672.8" y="436.0" font-size="13.5" font-weight="700" text-anchor="middle" fill="#FFFFFF">Obésité</text>
+<text x="672.8" y="465.0" font-size="13" font-weight="400" text-anchor="middle" fill="#5F6762">30 ou plus</text>
+<line x1="334.0" y1="408" x2="334.0" y2="450" stroke="#22302A" stroke-width="1.5"/>
+<text x="334.0" y="403.0" font-size="13" font-weight="700" text-anchor="middle" fill="#22302A">18,5</text>
+<line x1="469.5" y1="408" x2="469.5" y2="450" stroke="#22302A" stroke-width="1.5"/>
+<text x="469.5" y="403.0" font-size="13" font-weight="700" text-anchor="middle" fill="#22302A">25</text>
+<line x1="605.0" y1="408" x2="605.0" y2="450" stroke="#22302A" stroke-width="1.5"/>
+<text x="605.0" y="403.0" font-size="13" font-weight="700" text-anchor="middle" fill="#22302A">30</text>
+<text x="18.0" y="496.0" font-size="12.5" font-weight="400" text-anchor="start" fill="#5F6762" font-style="italic">* Diagnostic posé par un professionnel de santé, après plusieurs mesures ou un examen de confirmation.</text>
+</svg>
