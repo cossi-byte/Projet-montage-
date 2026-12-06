@@ -1,8 +1,8 @@
-# L'Assiette qui protège — Plan éditorial (version à valider)
+# L'Assiette qui protège — Plan éditorial (version validée)
 
 > *La santé ne commence pas à l'hôpital. Elle commence chaque jour dans votre assiette.*
 
-Document de travail de l'équipe éditoriale. Statut : **proposition, en attente de validation**. Aucune rédaction intégrale ne commence avant l'accord de l'auteur.
+Document de travail. Auteure : **Jeanne NOAMESHI**. Statut : **plan validé par l'auteure le 6 décembre 2026**, y compris les chapitres 32 (cancers) et 57 (âges de la vie). Recettes : repères nutritionnels qualitatifs (option retenue par défaut).
 
 ---
 
@@ -260,7 +260,7 @@ Document de travail de l'équipe éditoriale. Statut : **proposition, en attente
 
 **Chapitre 31 — La santé osseuse** : ostéoporose, rachitisme, ostéomalacie ; ménopause ; fonte musculaire liée à l'âge et chutes ; activité physique ; dépistage
 
-**Chapitre 32 — *[Proposé en ajout]* Alimentation et cancers : ce que l'on sait vraiment** : ce qui est établi (alcool, viandes transformées, surpoids, aflatoxines) ; ce qui est probable (fibres et côlon, aliments très salés et estomac) ; ce qui relève du mythe (« le sucre nourrit le cancer », régime alcalin, corossol, « aliments anticancer ») ; dépistage
+**Chapitre 32 — Alimentation et cancers : ce que l'on sait vraiment** : ce qui est établi (alcool, viandes transformées, surpoids, aflatoxines) ; ce qui est probable (fibres et côlon, aliments très salés et estomac) ; ce qui relève du mythe (« le sucre nourrit le cancer », régime alcalin, corossol, « aliments anticancer ») ; dépistage
 
 ---
 
@@ -376,7 +376,7 @@ Document de travail de l'équipe éditoriale. Statut : **proposition, en attente
 
 **Chapitre 56 — Restaurant, maquis, cantine et cuisine de rue** : dix réflexes (sauce à part, plus de légumes, eau, grillé sans carbonisation…) ; choisir dans un menu ; restauration rapide ; traiteurs africains en Europe ; hygiène
 
-**Chapitre 57 — *[Proposé en ajout]* Chaque âge son assiette** : grossesse et allaitement (acide folique, fer, iode, aliments à éviter) ; allaitement exclusif jusqu'à 6 mois et diversification ; enfants et adolescents ; personnes âgées (protéines, vitamine D, hydratation)
+**Chapitre 57 — Chaque âge son assiette** : grossesse et allaitement (acide folique, fer, iode, aliments à éviter) ; allaitement exclusif jusqu'à 6 mois et diversification ; enfants et adolescents ; personnes âgées (protéines, vitamine D, hydratation)
 
 **Chapitre 58 — Tenir dans la durée : erreurs à éviter et fausses promesses** : rechutes et comment repartir ; régimes extrêmes, logique du tout ou rien, cures détox, compléments inutiles ; **le détecteur de fausses promesses**, huit questions à se poser avant de croire une information santé vue sur les réseaux ou WhatsApp
 
@@ -413,7 +413,7 @@ Document de travail de l'équipe éditoriale. Statut : **proposition, en attente
 | Partie 7 — Cuisiner | 28 |
 | Partie 8 — Durer | 14 |
 | Conclusion, annexes, glossaire, bibliographie | 12 |
-| **Total** | **≈ 160** (≈ 155 sans les deux chapitres proposés) |
+| **Total** | **≈ 160**  |
 
 Soit environ 50 000 à 55 000 mots.
 

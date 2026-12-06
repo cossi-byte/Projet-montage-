@@ -1,0 +1,39 @@
+/* Feuille de style de l'aperçu PDF (format A5, lisible sur smartphone).
+   La mise en page définitive sera réalisée en fin de projet. */
+:root { --vert: #2E6B4F; --terre: #B5523B; --creme: #FBF6EE; --gris: #5b5b5b; }
+@page { size: A5; margin: 15mm 13mm 17mm 13mm; }
+html { font-family: "Caladea", "Liberation Serif", serif; font-size: 10.6pt; line-height: 1.45; color: #222; }
+body { margin: 0; }
+h1, h2, h3, h4 { font-family: "Inter", "DejaVu Sans", sans-serif; line-height: 1.2; break-after: avoid; }
+h1 { color: var(--vert); font-size: 19pt; font-weight: 700; break-before: page; margin: 0 0 6mm; padding-top: 8mm; border-bottom: 2px solid var(--terre); padding-bottom: 3mm; }
+h2 { color: var(--terre); font-size: 13pt; margin: 6mm 0 2mm; }
+h3 { color: var(--vert); font-size: 11pt; margin: 4mm 0 1.5mm; }
+p { margin: 0 0 2.2mm; text-align: justify; hyphens: auto; orphans: 2; widows: 2; }
+ul, ol { margin: 0 0 2.5mm; padding-left: 5mm; }
+li { margin-bottom: 1mm; }
+strong { color: #111; }
+/* Encadrés */
+blockquote { background: var(--creme); border-left: 3px solid var(--terre); margin: 3mm 0; padding: 2.5mm 3.5mm; break-inside: avoid; border-radius: 0 3px 3px 0; }
+blockquote p { margin-bottom: 1.5mm; }
+blockquote p:last-child { margin-bottom: 0; }
+h1 + blockquote { background: none; border-left: none; font-style: italic; color: var(--gris); font-size: 11pt; padding: 0; margin: 0 0 5mm; }
+/* Tableaux */
+table { width: 100%; border-collapse: collapse; font-family: "Inter", sans-serif; font-size: 7.6pt; line-height: 1.3; margin: 3mm 0 4mm; break-inside: auto; }
+th { background: var(--vert); color: #fff; text-align: left; padding: 1.5mm; }
+td { border-bottom: 0.4pt solid #cfc6b8; padding: 1.3mm 1.5mm; vertical-align: top; }
+tr { break-inside: avoid; }
+tbody tr:nth-child(even) td { background: #f6f1e8; }
+hr { border: none; border-top: 0.6pt solid #cfc6b8; margin: 5mm 20%; }
+/* Notes */
+.footnotes, section.footnotes { font-size: 8pt; line-height: 1.3; color: var(--gris); }
+.footnotes hr { display: none; }
+a { color: var(--vert); text-decoration: none; }
+sup { font-size: 70%; }
+/* Page de titre et sauts de page des pages liminaires */
+body > h1:first-of-type { font-size: 28pt; border: none; text-align: center; padding-top: 35mm; margin-bottom: 4mm; }
+body > h1:first-of-type + h2 { text-align: center; color: var(--gris); font-weight: 400; font-size: 12pt; margin-bottom: 14mm; }
+h2[id*="droits-et-mentions"], h2[id*="avertissement-m"] { break-before: page; }
+/* Emplacements d'illustrations (à remplacer par les visuels définitifs) */
+.illustration { border: 1px dashed var(--vert); color: var(--vert); font-family: "Inter", sans-serif; font-size: 8pt; padding: 2mm 3mm; margin: 3mm 0; border-radius: 3px; break-inside: avoid; }
+.illustration::before { content: "🖼  Illustration prévue — "; font-weight: 600; }
+.illustration p { margin: 0; text-align: left; }
