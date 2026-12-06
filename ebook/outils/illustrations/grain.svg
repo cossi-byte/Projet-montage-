@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 470" width="820" height="470">
+<rect width="820" height="470" fill="#FBF6EE"/>
+<text x="190" y="42" font-family="Inter, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#1f3b2e">Coupe d’un grain</text>
+<path d="M190,70 C280,70 300,200 300,250 C300,330 250,400 190,400 C130,400 80,330 80,250 C80,200 100,70 190,70 Z" fill="#9B6532"/>
+<path d="M190,86 C268,86 284,205 284,250 C284,322 240,384 190,384 C140,384 96,322 96,250 C96,205 112,86 190,86 Z" fill="#F6EBCF"/>
+<path d="M190,384 C165,384 150,372 146,352 C160,340 220,340 234,352 C230,372 215,384 190,384 Z" fill="#E7B53C"/>
+<line x1="292" y1="170" x2="370" y2="120" stroke="#555" stroke-width="1.5"/><circle cx="292" cy="170" r="4" fill="#555"/>
+<text x="378" y="112" font-family="Inter, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#333">Le son (l’enveloppe)</text>
+<text x="378" y="133" font-family="Inter, sans-serif" font-size="15" font-weight="400" text-anchor="start" fill="#333">fibres, vitamines B, minéraux</text>
+<line x1="190" y1="240" x2="370" y2="240" stroke="#555" stroke-width="1.5"/><circle cx="190" cy="240" r="4" fill="#555"/>
+<text x="378" y="236" font-family="Inter, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#333">L’amande</text>
+<text x="378" y="257" font-family="Inter, sans-serif" font-size="15" font-weight="400" text-anchor="start" fill="#333">surtout de l’amidon, un peu de protéines</text>
+<line x1="215" y1="362" x2="370" y2="362" stroke="#555" stroke-width="1.5"/><circle cx="215" cy="362" r="4" fill="#555"/>
+<text x="378" y="358" font-family="Inter, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#333">Le germe</text>
+<text x="378" y="379" font-family="Inter, sans-serif" font-size="15" font-weight="400" text-anchor="start" fill="#333">vitamines B et E, minéraux, bonnes graisses</text>
+<rect x="40" y="414" width="740" height="44" rx="8" fill="#B5523B" fill-opacity="0.12"/>
+<text x="410" y="433" font-family="Inter, sans-serif" font-size="14.5" font-weight="600" text-anchor="middle" fill="#7a2f1f">Le raffinage retire le son et le germe : on perd la plupart des fibres,</text>
+<text x="410" y="451" font-family="Inter, sans-serif" font-size="14.5" font-weight="600" text-anchor="middle" fill="#7a2f1f">des vitamines B, du fer, du zinc et du magnésium.</text>
+</svg>

@@ -36,6 +36,7 @@ En Afrique de l'Ouest, la consommation de produits ultra-transformés progresse 
 ## Tous les aliments transformés ne se valent pas
 
 Il serait faux de rejeter tout ce qui est emballé ou industriel. De nombreux aliments transformés sont de **précieux alliés** pour bien manger simplement et à petit prix :
+
 - le **gari**, l'**attiéké**, le **mawè**, l'**akassa** : des transformations traditionnelles qui rendent le manioc et le maïs plus sûrs, plus digestes et plus faciles à conserver ;
 - le **tofu**, ou « fromage de soja » ;
 - les **sardines** et le **maquereau en boîte**, riches en oméga-3 et en calcium ;
@@ -49,6 +50,7 @@ Il serait faux de rejeter tout ce qui est emballé ou industriel. De nombreux al
 ## Repérer un produit ultra-transformé
 
 La façon la plus simple est de **lire la liste des ingrédients** (→ chapitre 55). Un produit est probablement ultra-transformé si :
+
 - sa liste comporte de **nombreux ingrédients** ;
 - elle contient des ingrédients que l'on n'utilise **jamais en cuisine** : sirop de glucose-fructose, maltodextrine, dextrose, huile hydrogénée, protéines hydrolysées, isolat de protéines, amidon modifié ;
 - elle contient des **additifs cosmétiques** : arômes, colorants, exhausteurs de goût (glutamate), émulsifiants, épaississants, édulcorants.

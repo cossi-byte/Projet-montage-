@@ -53,6 +53,7 @@ Il est dû à un manque de **vitamine D** et, en Afrique de l'Ouest, souvent aus
 Avec l'âge, la masse et la force musculaires diminuent. Lorsque cette perte devient importante, on parle de **sarcopénie**. Elle rend les gestes du quotidien plus difficiles (se lever d'une chaise, monter un escalier, porter un seau d'eau), augmente le risque de chute et de fracture, et menace l'autonomie.
 
 **Ce qui aide :**
+
 - des **exercices de renforcement musculaire** au moins deux fois par semaine, adaptés à ses capacités (●●●) ;
 - des **exercices d'équilibre** : se tenir sur un pied en se tenant à une table, marcher en ligne droite, danser (●●●) ;
 - des **protéines à chaque repas** : œuf, poisson, légumineuses, lait caillé. Les besoins en protéines augmentent légèrement avec l'âge, alors que l'appétit diminue souvent (●●○) ;

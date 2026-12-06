@@ -32,6 +32,7 @@ La cuisine de rue d'Afrique de l'Ouest offre de nombreux plats nourrissants et �
 > **⚠️ Précautions : l'hygiène dans la cuisine de rue**
 >
 > La cuisine de rue peut être une source d'infections digestives (→ chapitres 18 et 29). Quelques signes permettent de choisir un vendeur fiable :
+>
 > - les **plats sont servis chauds**, et les marmites couvertes ;
 > - le **lieu et les ustensiles sont propres**, avec de l'eau propre pour se laver les mains et laver la vaisselle ;
 > - les **aliments crus** (crudités, fruits coupés) sont protégés des mouches et de la poussière ;
@@ -44,6 +45,7 @@ La cuisine de rue d'Afrique de l'Ouest offre de nombreux plats nourrissants et �
 ## À la cantine
 
 À la cantine d'entreprise ou d'école, les menus sont souvent plus équilibrés qu'on ne le pense, mais le choix peut tout changer :
+
 - **Composez votre plateau** comme l'assiette idéale (→ chapitre 6) : la moitié de légumes, un quart de féculents, un quart de protéines.
 - Privilégiez l'**eau** et un **fruit** en dessert.
 - Limitez les **sauces** et le **pain** si vous n'avez pas très faim.
@@ -52,12 +54,14 @@ La cuisine de rue d'Afrique de l'Ouest offre de nombreux plats nourrissants et �
 ## Au restaurant et en restauration rapide
 
 **Au restaurant :**
+
 - Commencez par une **entrée de légumes** ou une soupe.
 - Choisissez un plat avec des légumes, ou demandez à remplacer les frites par des légumes ou une salade.
 - Méfiez-vous des plats en sauce à la crème, en friture ou en croûte.
 - Partagez le dessert.
 
 **En restauration rapide :**
+
 - Choisissez le **plus petit format**, et évitez les menus « maxi » qui coûtent à peine plus cher mais apportent beaucoup plus de calories.
 - Préférez un sandwich ou un wrap au poulet grillé, avec des crudités.
 - Remplacez les frites par une salade ou des légumes, quand c'est possible.
@@ -68,6 +72,7 @@ La cuisine de rue d'Afrique de l'Ouest offre de nombreux plats nourrissants et �
 ## Les traiteurs africains en Europe
 
 Pour la diaspora, les restaurants et traiteurs africains sont un lien précieux avec la cuisine familiale. Comme au pays, on peut y faire des choix favorables :
+
 - privilégier les **sauces aux feuilles**, au **gombo**, le **poisson braisé** et les plats de **légumineuses** ;
 - demander **moins d'huile** et **moins de sauce** ;
 - choisir **une portion de féculent** plutôt que deux (riz et alloco) ;

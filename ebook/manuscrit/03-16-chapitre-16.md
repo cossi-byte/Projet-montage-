@@ -9,6 +9,7 @@ Le **cœur** est un muscle creux, de la taille d'un poing, divisé en deux pompe
 Les artères ne sont pas de simples tuyaux. Leur paroi est **souple et élastique** : elle se dilate à chaque battement, puis se resserre. Leur surface intérieure est tapissée d'une fine couche de cellules, l'**endothélium**, qui régule le calibre des vaisseaux et empêche le sang de coaguler.
 
 La **pression artérielle** est la force exercée par le sang sur la paroi des artères. On l'exprime par deux chiffres, par exemple 12/8 (ou 120/80 mmHg) :
+
 - le premier, la **pression systolique**, correspond au moment où le cœur se contracte ;
 - le second, la **pression diastolique**, au moment où il se relâche.
 

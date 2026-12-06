@@ -5,6 +5,7 @@
 ## Comment se forme une habitude
 
 Une habitude se construit en trois temps, qui se répètent :
+
 1. **Un déclencheur** : une situation, un moment, un lieu, une émotion. Par exemple : rentrer du travail fatigué.
 2. **Une routine** : le comportement lui-même. Par exemple : acheter une boisson sucrée et des biscuits à la boutique du coin.
 3. **Une récompense** : la satisfaction qui suit. Par exemple : le plaisir du sucre, le sentiment de détente.
@@ -30,6 +31,7 @@ Les grands changements simultanés (« à partir de lundi, plus de sucre, plus d
 ### 2. Accrocher la nouvelle habitude à une habitude existante
 
 Associez le nouveau geste à une routine déjà bien installée, qui servira de déclencheur :
+
 - « **Après** m'être brossé les dents le matin, je bois un grand verre d'eau. »
 - « **Quand** je prépare la sauce, j'ajoute une poignée de feuilles. »
 - « **Après** le dîner, je marche dix minutes. »
@@ -45,6 +47,7 @@ Il est plus facile et plus motivant d'**ajouter** des aliments favorables que de
 ### 5. Aménager son environnement
 
 Nous mangeons en grande partie ce qui est **visible**, **accessible** et **pratique**. Plutôt que de compter sur sa volonté, il est plus efficace d'organiser son environnement :
+
 - mettre une **corbeille de fruits** sur la table et ranger les biscuits hors de vue, ou ne pas en acheter ;
 - garder une **carafe d'eau fraîche** au réfrigérateur ou dans le canari ;
 - préparer des **légumes lavés et coupés** à l'avance ;

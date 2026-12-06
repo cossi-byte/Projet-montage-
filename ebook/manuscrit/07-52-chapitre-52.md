@@ -5,6 +5,7 @@
 ## Les principes de ces menus
 
 Chaque semaine respecte les repères des chapitres précédents :
+
 - **des légumes à chaque repas principal**, et souvent au petit-déjeuner ;
 - **des fruits chaque jour**, de préférence entiers ;
 - **des légumineuses** au moins quatre fois dans la semaine ;
@@ -87,12 +88,14 @@ Les numéros renvoient aux recettes des chapitres 47 à 51 (par exemple, **49.2*
 ### Variante petit budget
 
 **En Afrique de l'Ouest (environ 22 000 FCFA pour quatre personnes) :**
+
 - remplacez le **poulet** et une partie du **poisson frais** par des **petits poissons séchés**, du **tofu** et du **niébé** ;
 - privilégiez les **céréales locales** (maïs, mil, gari) au riz importé et à l'attiéké ;
 - choisissez les **fruits et les légumes les moins chers** du moment ;
 - remplacez les avocats par des **arachides**, et le pain par de l'**igname** ou de la **patate douce**.
 
 **En Europe (environ 85 à 95 € pour quatre personnes) :**
+
 - remplacez le poisson frais par des **sardines** et du **maquereau en boîte** ;
 - remplacez une partie du poulet par des **lentilles** et des **pois chiches secs** ;
 - utilisez davantage de **légumes surgelés** et de **légumes racines** (carottes, chou, betteraves) ;

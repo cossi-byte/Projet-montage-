@@ -65,6 +65,7 @@ L'**IMC** se calcule en divisant le poids (en kg) par la taille (en mètres) au 
 ### 5. Le bilan lipidique (cholestérol et triglycérides)
 
 Une prise de sang, idéalement à jeun, mesure :
+
 - le **LDL-cholestérol**, souvent appelé « mauvais cholestérol », qui se dépose dans les artères ;
 - le **HDL-cholestérol**, ou « bon cholestérol », qui en rapporte une partie vers le foie ;
 - les **triglycérides**, des graisses du sang qui augmentent avec le sucre, l'alcool et le surpoids ;

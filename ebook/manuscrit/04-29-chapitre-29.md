@@ -9,6 +9,7 @@ Ce chapitre passe en revue les troubles les plus fréquents. Pour chacun, il pr�
 On parle de **constipation** quand les selles sont rares (moins de trois par semaine), dures, ou difficiles à évacuer. Elle est fréquente chez les femmes, pendant la grossesse, chez les personnes âgées et chez les personnes peu actives. Certains médicaments (contre la douleur, le fer, certains antidépresseurs) la favorisent.
 
 **Ce qui aide (●●○) :**
+
 - **Augmenter progressivement les fibres** : légumes, fruits (papaye, mangue, goyave, orange avec sa pulpe), légumineuses, céréales complètes, gombo (→ chapitre 14). Une augmentation trop brutale peut provoquer des ballonnements.
 - **Boire suffisamment**, car les fibres ont besoin d'eau pour agir.
 - **Bouger** chaque jour : la marche stimule le transit.
@@ -22,6 +23,7 @@ On parle de **constipation** quand les selles sont rares (moins de trois par sem
 Le **reflux gastro-œsophagien** est la remontée d'une partie du contenu acide de l'estomac vers l'œsophage. Il provoque des **brûlures** qui remontent derrière le sternum, et parfois des remontées acides dans la bouche, surtout après les repas ou en position allongée.
 
 **Ce qui aide :**
+
 - **Perdre du poids** en cas de surpoids abdominal, qui comprime l'estomac (●●○).
 - **Éviter les repas trop copieux et trop gras**, en particulier le soir.
 - **Dîner au moins deux à trois heures avant de se coucher** (●●○).
@@ -34,6 +36,7 @@ Le **reflux gastro-œsophagien** est la remontée d'une partie du contenu acide 
 Les **gaz** sont normaux : ils proviennent de l'air avalé et de la fermentation des fibres par le microbiote. Ils peuvent devenir gênants en cas de changement brutal d'alimentation, de repas avalés trop vite, de boissons gazeuses ou d'aliments très fermentescibles.
 
 **Ce qui aide :**
+
 - **Manger lentement** et bien mâcher.
 - **Augmenter les fibres progressivement**, sur plusieurs semaines.
 - Pour les légumineuses : **tremper** les graines une nuit, **jeter l'eau de trempage**, bien les cuire, et ajouter des épices comme le gingembre ou le cumin. L'intestin s'habitue en quelques semaines quand on en mange régulièrement.
@@ -44,6 +47,7 @@ Les **gaz** sont normaux : ils proviennent de l'air avalé et de la fermentation
 Le **syndrome de l'intestin irritable** associe des douleurs ou un inconfort abdominal, des ballonnements et des troubles du transit (diarrhée, constipation ou alternance des deux), sans lésion visible. Il toucherait environ une personne sur vingt dans le monde. Le stress l'aggrave souvent.
 
 **Ce qui aide :**
+
 - Des **fibres solubles**, comme le psyllium ou l'avoine, plutôt que les fibres insolubles du son, qui peuvent aggraver les symptômes (●●○).
 - Un **régime pauvre en FODMAP**, des sucres fermentescibles présents dans certains fruits, légumes, légumineuses, céréales et produits laitiers, est efficace chez une partie des patients (●●○). Mais il est complexe et restrictif : il doit être suivi **temporairement**, avec l'aide d'un diététicien, puis élargi progressivement.
 - L'**huile essentielle de menthe poivrée en gélules gastro-résistantes** a montré un effet sur les douleurs dans plusieurs essais (●●○).
@@ -56,6 +60,7 @@ Ce diagnostic ne peut être posé que par un médecin, après avoir écarté d'a
 Le **lactose** est le sucre du lait. Pour le digérer, l'intestin a besoin d'une enzyme, la **lactase**. Chez la plupart des adultes dans le monde, et en particulier en Afrique de l'Ouest et en Asie, la production de lactase diminue après l'enfance. Le lactose non digéré fermente alors dans le côlon et peut provoquer ballonnements, douleurs et diarrhée.
 
 **Ce qui aide :**
+
 - Il n'est généralement **pas nécessaire de supprimer** tous les produits laitiers : la plupart des personnes intolérantes supportent une petite quantité de lait (un verre), surtout au cours d'un repas.
 - Les produits **fermentés**, comme le **yaourt**, le **lait caillé** et les fromages affinés, sont bien mieux tolérés (→ chapitre 18).
 - Le calcium peut aussi venir d'autres sources : petits poissons avec arêtes, sésame, feuilles vertes (→ chapitre 21).
@@ -73,6 +78,7 @@ Un **ulcère** est une plaie de la paroi de l'estomac ou du duodénum. La **gast
 Les diarrhées aiguës sont le plus souvent dues à des virus, des bactéries ou des parasites transmis par l'eau ou les aliments contaminés (→ chapitre 18). Elles guérissent en général en quelques jours. Le principal danger est la **déshydratation**, surtout chez le **jeune enfant** et la **personne âgée**. Les maladies diarrhéiques restent l'une des principales causes de décès des enfants de moins de cinq ans dans le monde.
 
 **Ce qui aide (●●●) :**
+
 - **La solution de réhydratation orale** (SRO), vendue en sachets en pharmacie et dans les centres de santé, à diluer exactement selon les indications dans de l'eau potable. Elle compense les pertes d'eau et de sels minéraux bien mieux que l'eau seule, les sodas ou les jus.
 - **Le zinc** chez l'enfant, pendant 10 à 14 jours, en plus de la SRO, comme le recommandent l'OMS et l'UNICEF[^c29-1].
 - **Continuer à alimenter** : poursuivre l'allaitement chez le nourrisson, et proposer des repas légers (bouillie de riz ou de maïs, banane, purée, poisson ou poulet bouilli, yaourt). Le jeûne n'aide pas l'intestin à guérir.
@@ -86,6 +92,7 @@ Les diarrhées aiguës sont le plus souvent dues à des virus, des bactéries ou
 ## Quand consulter
 
 Certains signes doivent faire consulter **rapidement**, quel que soit le trouble :
+
 - **sang dans les selles** ou selles noires ;
 - **vomissements de sang** ;
 - **amaigrissement inexpliqué** ;

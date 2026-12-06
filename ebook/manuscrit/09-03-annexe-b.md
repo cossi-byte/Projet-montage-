@@ -19,6 +19,7 @@ Ces repères sont des **points de départ**, pas des règles strictes. Votre fai
 ## Composer son assiette avec la main
 
 **Un repas principal équilibré pour un adulte** peut ressembler à ceci :
+
 - deux mains en coupe de légumes ou de sauce aux légumes ;
 - un poing de féculent cuit ;
 - une paume de poisson, de viande ou de tofu, ou un poing de légumineuses ;

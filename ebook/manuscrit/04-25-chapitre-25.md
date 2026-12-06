@@ -7,6 +7,7 @@
 Le **diabète** est défini par un excès permanent de sucre (glucose) dans le sang. Normalement, après un repas, le glucose issu de la digestion passe dans le sang. Le **pancréas** libère alors une hormone, l'**insuline**, qui agit comme une clé : elle permet au glucose d'entrer dans les cellules des muscles, du foie et du tissu graisseux, où il est utilisé ou stocké. La glycémie redescend.
 
 Il existe plusieurs formes de diabète :
+
 - le **diabète de type 1**, plus rare, apparaît souvent chez l'enfant ou le jeune adulte. Il est dû à une destruction des cellules du pancréas qui fabriquent l'insuline, par le système immunitaire. Il nécessite des injections d'insuline à vie. **Il n'est pas causé par l'alimentation** et ne se prévient pas par elle ;
 - le **diabète de type 2** représente environ 90 % des cas. C'est de lui que traite ce chapitre ;
 - le **diabète gestationnel** apparaît pendant la grossesse. Il disparaît généralement après l'accouchement, mais augmente fortement le risque de diabète de type 2 plus tard, pour la mère comme pour l'enfant.

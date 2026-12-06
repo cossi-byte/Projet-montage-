@@ -3,6 +3,7 @@
 Ce tableau donne, **pour 100 g de partie comestible**, l'énergie, les protéines et les fibres de 40 aliments courants en Afrique de l'Ouest et en Europe, ainsi que leurs principaux atouts nutritionnels. Il sert à **comparer** les aliments entre eux. Il ne s'agit pas de compter chaque gramme (→ chapitre 4).
 
 **Comment lire ce tableau :**
+
 - **L'état de l'aliment compte beaucoup.** Les céréales et les légumineuses sèches gonflent à la cuisson : 100 g de riz sec donnent environ 250 à 300 g de riz cuit. Pour comparer, regardez toujours si la valeur est donnée **sèche**, **crue** ou **cuite**.
 - **Les valeurs sont des moyennes arrondies.** Elles varient selon la variété, le sol, la saison, la maturité et la préparation. Les valeurs précédées du signe **≈** sont des ordres de grandeur, car les données disponibles pour ces aliments sont moins nombreuses ou très variables.
 - **Les atouts indiqués** sont ceux pour lesquels l'aliment est une bonne ou une très bonne source.

@@ -38,6 +38,7 @@ Avec l'âge, deux maladies menacent la vue : la **cataracte**, une opacification
 ## Les habitudes favorables
 
 **Pour la peau et les cheveux :**
+
 - **Manger varié**, avec suffisamment de protéines, de fruits et de légumes colorés.
 - **Boire suffisamment**.
 - **Éviter les régimes très restrictifs**, qui font tomber les cheveux.
@@ -46,6 +47,7 @@ Avec l'âge, deux maladies menacent la vue : la **cataracte**, une opacification
 - **Éviter les produits éclaircissants** de la peau, qui peuvent contenir du mercure ou des corticoïdes à forte dose et provoquer des lésions de la peau, des infections et des maladies des reins (→ chapitre 19).
 
 **Pour les yeux :**
+
 - **Manger chaque jour des aliments riches en vitamine A** et des **légumes-feuilles vert foncé**.
 - **Contrôler sa glycémie et sa tension** : c'est la meilleure protection contre la rétinopathie diabétique.
 - **Ne pas fumer**.
@@ -65,6 +67,7 @@ Avec l'âge, deux maladies menacent la vue : la **cataracte**, une opacification
 Consultez **en urgence** en cas de **perte brutale de la vue**, même partielle, ou de **douleur intense de l'œil** avec rougeur.
 
 Consultez **rapidement** en cas de :
+
 - **difficulté à voir à la tombée de la nuit**, surtout chez un enfant ;
 - **vision floue** ou déformée (lignes droites qui paraissent ondulées) ;
 - **grain de beauté** qui change de forme, de taille ou de couleur, ou d'une **plaie qui ne cicatrise pas** ;

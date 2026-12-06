@@ -9,6 +9,7 @@ On parle d'**hypertension artérielle** quand la pression du sang dans les artè
 Selon l'OMS, environ **1,3 milliard** d'adultes de 30 à 79 ans sont hypertendus dans le monde. Près de la moitié ne le savent pas, et seulement une personne hypertendue sur cinq a une tension contrôlée[^c26-1]. En Afrique, la proportion de personnes traitées et contrôlées est encore plus faible.
 
 Une tension trop élevée abîme les artères, qui se rigidifient et s'obstruent, et fatigue le cœur. Avec les années, elle peut provoquer :
+
 - un **accident vasculaire cérébral** (AVC), par obstruction ou rupture d'une artère du cerveau ;
 - un **infarctus** ou une **insuffisance cardiaque** ;
 - une **insuffisance rénale** (→ chapitre 19) ;

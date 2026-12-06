@@ -53,6 +53,7 @@ Les liens entre alimentation et cancer sont difficiles à étudier : les cancers
 ## Les dix recommandations du WCRF
 
 Le Fonds mondial de recherche contre le cancer résume ses conclusions en dix recommandations, valables pour tous :
+
 1. Avoir un **poids santé**.
 2. Être **physiquement actif**.
 3. Manger beaucoup de **céréales complètes, de légumes, de fruits et de légumineuses**.
@@ -76,6 +77,7 @@ Ces recommandations ne garantissent pas qu'on ne développera jamais de cancer. 
 ## Le dépistage
 
 Le dépistage permet de repérer certains cancers à un stade précoce, quand ils se soignent mieux :
+
 - **col de l'utérus** : examen par inspection visuelle ou test de détection du papillomavirus, proposé aux femmes à partir de 25-30 ans selon les pays ;
 - **sein** : examen clinique des seins par un professionnel, et mammographie selon l'âge et les pays ; consultez rapidement en cas de boule, de rétraction du mamelon ou d'écoulement ;
 - **côlon-rectum** : en Europe, un test de recherche de sang dans les selles est proposé tous les deux ans à partir de 50 ans ;

@@ -42,12 +42,14 @@ Sans réfrigérateur, les plats cuits se conservent mal par forte chaleur. Prép
 ## Bien utiliser le réfrigérateur et le congélateur
 
 **Organiser le réfrigérateur :**
+
 - la **zone la plus froide** (en général en haut ou au fond, selon les modèles, à vérifier sur la notice) pour la viande, le poisson et les plats cuits ;
 - les **étagères du milieu** pour les produits laitiers et les restes ;
 - le **bac à légumes** pour les fruits et les légumes ;
 - la **porte**, la zone la moins froide, pour les boissons et les condiments.
 
 **Les bons réflexes :**
+
 - régler la température **entre 0 et 4 °C** ;
 - **couvrir** les aliments et les restes ;
 - ne **pas surcharger**, pour que l'air circule ;
@@ -86,6 +88,7 @@ Une grande partie du gaspillage vient de la confusion entre ces deux dates. Des 
 ## Quand faut-il jeter ?
 
 Certaines situations imposent de jeter l'aliment, sans hésiter :
+
 - **arachides, maïs, céréales ou légumineuses moisis** : jetez l'ensemble des grains concernés, les aflatoxines ne sont pas détruites par la cuisson (→ chapitre 13) ;
 - **pain, fruits mous ou plats cuits moisis** : jetez-les entièrement, car les moisissures s'étendent au-delà de la partie visible. Seuls les aliments durs (fromage à pâte dure, carotte, chou) peuvent être conservés après avoir retiré largement la partie moisie ;
 - **conserve bombée, rouillée ou fuyante** ;

@@ -7,6 +7,7 @@
 ### De quoi parle-t-on ?
 
 Les **viandes transformées** sont des viandes qui ont été **salées**, **séchées**, **fumées**, **fermentées** ou additionnées de **conservateurs** (nitrites, nitrates) pour améliorer leur goût ou leur conservation. Ce sont par exemple :
+
 - les **saucisses**, **saucissons**, **jambon**, **lardons**, **bacon**, **salami**, **pâtés** ;
 - le **corned-beef** et les viandes en conserve ;
 - les **nuggets** et viandes reconstituées ;
@@ -18,6 +19,7 @@ La **viande rouge** désigne quant à elle la viande fraîche de bœuf, de mouto
 ### Ce que dit le classement du CIRC
 
 En 2015, après avoir examiné plus de 800 études, le CIRC a classé[^c38-1] :
+
 - les **viandes transformées** dans le **groupe 1**, « **cancérogène pour l'homme** », principalement pour le cancer du côlon-rectum ;
 - la **viande rouge** dans le **groupe 2A**, « **probablement cancérogène** ».
 
@@ -44,6 +46,7 @@ La fumée est aussi dangereuse pour les **personnes qui fument le poisson**, le 
 > Des **fours de fumage améliorés**, promus notamment par la FAO, ont été diffusés dans plusieurs pays d'Afrique de l'Ouest. Ils séparent le foyer de la grille, récupèrent la graisse qui coule du poisson et empêchent qu'elle tombe sur les braises, ce qui réduit fortement la teneur en HAP du poisson fumé. Ils consomment aussi moins de bois, et ils protègent mieux la santé des femmes qui les utilisent.
 
 **Au quotidien :**
+
 - utilisez le poisson fumé comme **condiment**, en petite quantité, plutôt qu'en plat principal tous les jours ;
 - **retirez la peau** noircie, qui concentre une grande partie des HAP ;
 - **alternez** avec du poisson frais, braisé ou en conserve.
@@ -51,6 +54,7 @@ La fumée est aussi dangereuse pour les **personnes qui fument le poisson**, le 
 ## Les grillades
 
 Brochettes, choukouya, poulet braisé, poisson braisé, suya, barbecue : les grillades sont un plaisir partagé, au maquis comme en famille. Lorsque la viande ou le poisson sont cuits à très haute température, ou au contact direct des flammes, deux familles de composés se forment :
+
 - les **amines hétérocycliques**, produites quand les protéines de la viande sont chauffées fortement ;
 - les **HAP**, produits quand la graisse coule sur les braises et forme une fumée qui remonte sur l'aliment.
 

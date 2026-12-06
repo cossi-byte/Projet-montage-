@@ -81,6 +81,7 @@ Le sud du Bénin et du Togo connaît deux saisons des pluies (la grande, d'avril
 ## Cultiver quelques plantes chez soi
 
 Même dans un petit espace, quelques plantes faciles peuvent apporter des légumes frais gratuits toute l'année :
+
 - **en Afrique de l'Ouest** : des **légumes-feuilles** (amarante, gboma, crincrin) dans des sacs ou des bassines, quelques pieds de **piment**, de **tomate**, de **basilic** et de **citronnelle**, et un **moringa**, qui pousse vite et donne des feuilles toute l'année ;
 - **en Europe** : des **herbes aromatiques** sur un rebord de fenêtre (persil, ciboulette, basilic, menthe), des **graines germées** (lentilles, pois chiches, radis) dans un bocal, et, si l'on dispose d'un balcon, des **tomates cerises** et des **salades**.
 

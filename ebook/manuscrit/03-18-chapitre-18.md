@@ -73,6 +73,7 @@ Les infections digestives, souvent responsables de diarrhées, restent fréquent
 ## Quand consulter
 
 Consultez **rapidement** en cas de :
+
 - **sang dans les selles** ou de selles noires ;
 - **amaigrissement inexpliqué** ;
 - **changement durable du transit** (diarrhée ou constipation inhabituelle de plus de trois semaines), surtout après 45-50 ans ;

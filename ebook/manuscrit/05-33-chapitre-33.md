@@ -43,6 +43,7 @@ La préférence pour le salé n'est pas fixée à vie. Les récepteurs du goût 
 ## Les alternatives
 
 **Remplacer le cube, pas le goût.** Le cube apporte du sel, de l'umami (la saveur « bouillon ») et des arômes. On peut recréer ces saveurs autrement :
+
 - **les aromates frais** : oignon, ail, gingembre, échalote, poireau, céleri, persil, basilic africain (*tchiayo*), feuilles de laurier, citronnelle ;
 - **les épices** : piment, poivre, poivre de Guinée (*atakoun*), poivre de Selim, clou de girofle, muscade, *soumbala* ou *afitin* (en petite quantité), curcuma, cumin ;
 - **les ingrédients riches en umami** : tomate concentrée ou tomate bien réduite, champignons, petits poissons séchés moulus ou crevettes séchées (en petite quantité, car ils sont salés), pâte d'arachide, oignon caramélisé ;
@@ -56,6 +57,7 @@ La préférence pour le salé n'est pas fixée à vie. Les récepteurs du goût 
 > 3. **Ensuite** : goûtez vos sauces avant de saler, et ajoutez le sel ou le cube en fin de cuisson, quand les saveurs se sont développées.
 
 **D'autres gestes simples :**
+
 - **Goûter avant de saler**, et retirer la salière de la table.
 - **Saler en fin de cuisson** : le sel se perçoit davantage.
 - **Rincer** les légumineuses et les légumes en conserve, et faire tremper les poissons salés avant de les cuisiner.

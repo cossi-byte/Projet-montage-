@@ -86,6 +86,7 @@ Cochez chaque jour l'action réalisée. Vous pouvez aussi noter les habitudes qu
 ## Le bilan du 30e jour
 
 Prenez un moment pour faire le point :
+
 1. **Reprenez votre fiche « Mes chiffres santé »** : poids, tour de taille, tension. Ne vous attendez pas à des changements spectaculaires en un mois : l'important est la direction.
 2. **Relisez votre journal alimentaire du jour 1** et comparez-le à une journée d'aujourd'hui.
 3. **Listez les trois habitudes** que vous avez adoptées et que vous voulez garder.
@@ -96,6 +97,7 @@ Prenez un moment pour faire le point :
 ## Et ensuite ?
 
 Trente jours ne suffisent pas toujours pour qu'une habitude devienne automatique : il faut souvent deux mois ou plus (→ chapitre 53). Continuez :
+
 - **Gardez les habitudes acquises**, et ajoutez-en une nouvelle tous les quinze jours.
 - **Recommencez le programme** dans quelques mois, si vous en ressentez le besoin, en choisissant les actions qui vous ont le plus aidé.
 - **Faites contrôler vos chiffres santé** régulièrement, selon les recommandations de votre médecin.

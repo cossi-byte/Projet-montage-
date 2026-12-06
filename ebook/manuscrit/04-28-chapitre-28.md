@@ -37,6 +37,7 @@ C'est pourquoi l'obésité ne se résume jamais à « manger trop et bouger pas 
 **Il n'existe pas un régime idéal.** Les essais qui comparent différents régimes (pauvres en graisses, pauvres en glucides, méditerranéen) montrent des pertes de poids assez proches à long terme. Le meilleur régime est celui que l'on peut **suivre durablement**, avec plaisir, et qui respecte sa culture et son budget (●●●).
 
 **Les leviers les plus efficaces :**
+
 - **Supprimer les calories liquides** : sodas, jus industriels, thé très sucré, bière. C'est souvent le changement le plus simple et le plus rentable (→ chapitre 35).
 - **Réduire les produits ultra-transformés** et les fritures, au profit d'aliments peu transformés (→ chapitre 36).
 - **Augmenter les fibres et les protéines**, qui rassasient : légumes, légumineuses, poissons, œufs.
@@ -51,6 +52,7 @@ C'est pourquoi l'obésité ne se résume jamais à « manger trop et bouger pas 
 ## L'activité physique
 
 L'activité physique seule fait perdre relativement peu de poids, mais elle est **indispensable** pour :
+
 - **maintenir le poids perdu** à long terme (●●○) ;
 - **réduire la graisse abdominale**, même sans perte de poids importante (●●○) ;
 - **préserver la masse musculaire** pendant une perte de poids ;
@@ -65,6 +67,7 @@ Chez l'enfant, on ne parle pas de « régime ». Il s'agit de changer les habitu
 ## Le traitement médical
 
 L'obésité est une maladie chronique, qui peut nécessiter un **accompagnement médical** : médecin, diététicien ou nutritionniste, parfois psychologue. Quand l'obésité est importante ou s'accompagne de complications, le médecin peut proposer :
+
 - des **médicaments** récents, qui agissent sur l'appétit et la satiété. Ils sont efficaces, mais coûteux, s'accompagnent d'effets indésirables et s'utilisent uniquement **sur prescription**, avec un suivi médical. Le poids remonte souvent à l'arrêt du traitement ;
 - une **chirurgie** de l'obésité, dans certaines situations bien définies.
 

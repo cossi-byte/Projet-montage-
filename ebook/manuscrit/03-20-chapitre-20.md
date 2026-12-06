@@ -7,6 +7,7 @@
 Le **foie** pèse environ 1,5 kg chez l'adulte. Il est situé en haut à droite de l'abdomen, sous les côtes. Tout le sang qui vient de l'intestin, chargé des nutriments absorbés pendant la digestion, passe d'abord par le foie avant de rejoindre le reste du corps. Il est ainsi le premier à trier, transformer et stocker ce que nous mangeons.
 
 Ses principales fonctions :
+
 - **Gérer l'énergie** : après un repas, il stocke le glucose sous forme de **glycogène** ; entre les repas et la nuit, il le libère pour maintenir la glycémie stable.
 - **Fabriquer** de nombreuses protéines du sang, dont l'albumine et les facteurs de coagulation, ainsi que le **cholestérol**.
 - **Produire la bile**, stockée dans la vésicule biliaire, qui aide à digérer les graisses.
@@ -49,6 +50,7 @@ Le foie possède une capacité remarquable de **régénération** : il peut reco
 ## Quand consulter
 
 Consultez **rapidement** en cas de :
+
 - **jaunisse** : coloration jaune de la peau ou du blanc des yeux ;
 - **urines très foncées** et **selles décolorées** ;
 - **gonflement du ventre** ou des jambes ;

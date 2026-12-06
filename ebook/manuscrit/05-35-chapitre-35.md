@@ -47,6 +47,7 @@ L'OMS recommande aux États de **taxer les boissons sucrées**. Plus de 100 pays
 ## Les alternatives
 
 **L'eau d'abord.** C'est la boisson de référence, la seule indispensable, et la moins chère quand elle est potable. Pour la rendre plus attrayante :
+
 - gardez une **bouteille d'eau fraîche** au réfrigérateur ou dans un canari, et emportez-en une au travail ou à l'école ;
 - **aromatisez-la** avec des rondelles de citron, des feuilles de menthe, du gingembre, de la citronnelle ou des morceaux de fruits ;
 - buvez un **verre d'eau à chaque repas** et à chaque pause.

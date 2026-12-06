@@ -7,6 +7,7 @@
 La **liste des ingrédients** est l'information la plus utile de l'emballage. Les ingrédients y sont classés **par ordre décroissant de poids** : le premier est le plus abondant, le dernier le moins abondant.
 
 **Ce qu'il faut regarder :**
+
 - **Les premiers ingrédients** : si le sucre, l'huile, la farine raffinée ou le sel figurent dans les trois premiers, le produit en contient beaucoup.
 - **La longueur de la liste** : une liste très longue, avec des ingrédients que l'on n'utilise jamais en cuisine, signale souvent un produit ultra-transformé (→ chapitre 36).
 - **Les graisses partiellement hydrogénées**, à éviter (→ chapitre 37).
@@ -66,6 +67,7 @@ Le **Nutri-Score** est un logo à cinq lettres et cinq couleurs, de **A** (vert 
 ## 5. Sans étiquette : au marché
 
 Au marché, la plupart des aliments n'ont pas d'étiquette, et c'est souvent une bonne nouvelle : ce sont des aliments bruts. Quelques repères suffisent :
+
 - **Privilégiez les aliments entiers** : légumes, fruits, céréales, légumineuses, poissons, œufs.
 - **Vérifiez la fraîcheur** : couleur, odeur, fermeté ; poisson aux yeux brillants et aux ouïes rouges ; céréales et légumineuses sans insectes ni moisissures ; arachides propres, non ratatinées.
 - **Méfiez-vous des produits colorés artificiellement**, comme certains piments en poudre, huiles de palme ou poissons fumés d'une couleur anormalement vive : des colorants interdits ont parfois été retrouvés dans ces produits.

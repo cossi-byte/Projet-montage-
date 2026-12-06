@@ -7,6 +7,7 @@
 Le **système immunitaire** est un ensemble d'organes, de cellules et de molécules qui protègent le corps contre les microbes (bactéries, virus, parasites, champignons) et contre les cellules anormales.
 
 Il comporte plusieurs lignes de défense :
+
 - **Les barrières** : la peau, les muqueuses du nez, de la bouche, des poumons et de l'intestin, avec leur mucus, et le microbiote qui occupe le terrain (→ chapitre 18).
 - **L'immunité innée** : une réponse rapide et générale, assurée notamment par des globules blancs qui « avalent » les microbes. C'est elle qui déclenche l'**inflammation** aiguë : rougeur, chaleur, gonflement et fièvre.
 - **L'immunité adaptative** : une réponse plus lente mais ciblée, assurée par des lymphocytes qui reconnaissent un microbe précis, fabriquent des **anticorps** et gardent la **mémoire** de cette rencontre. C'est sur ce principe que reposent les **vaccins**.

@@ -5,6 +5,7 @@
 ## Comprendre les maladies
 
 Le terme de **maladies cardiovasculaires** regroupe plusieurs maladies :
+
 - les **maladies coronariennes**, dont l'**infarctus du myocarde** : une artère qui nourrit le cœur se bouche, et une partie du muscle cardiaque meurt faute d'oxygène ;
 - les **accidents vasculaires cérébraux** (AVC) : une artère du cerveau se bouche (AVC **ischémique**, le plus fréquent) ou se rompt (AVC **hémorragique**, proportionnellement plus fréquent en Afrique subsaharienne, souvent à cause d'une hypertension non contrôlée) ;
 - l'**insuffisance cardiaque** : le cœur ne pompe plus assez efficacement ;
@@ -85,6 +86,7 @@ Le médecin évalue votre **risque cardiovasculaire global** en tenant compte de
 > **Infarctus :** douleur ou oppression dans la poitrine qui dure plus de quelques minutes, qui peut s'étendre au bras gauche, à la mâchoire, au dos ou à l'estomac, avec essoufflement, sueurs, nausées. Chez les femmes et les personnes diabétiques, les signes sont parfois moins typiques : fatigue intense, essoufflement, douleur dans le haut du ventre.
 >
 > **AVC, retenez le mot VITE :**
+>
 > - **V**isage paralysé ou bouche déformée ;
 > - **I**nertie d'un membre : bras ou jambe qui ne répond plus ;
 > - **T**rouble de la parole : difficulté à parler ou à comprendre ;

@@ -5,6 +5,7 @@
 ## Pourquoi c'est un problème
 
 Selon l'OMS, l'alcool est responsable d'environ **2,6 millions de décès** chaque année dans le monde, soit près de 5 % de tous les décès[^c39-1]. Ses effets touchent presque tous les organes :
+
 - **Le foie** : accumulation de graisse, hépatite alcoolique, cirrhose et cancer (→ chapitre 20).
 - **Le cœur et les vaisseaux** : hypertension, troubles du rythme cardiaque, atteinte du muscle cardiaque et AVC (→ chapitres 26 et 27).
 - **Les cancers** : l'alcool est classé **cancérogène pour l'homme** par le CIRC. Il augmente le risque de cancers de la bouche, de la gorge, du larynx, de l'œsophage, du foie, du côlon-rectum et du **sein** (→ chapitre 32).

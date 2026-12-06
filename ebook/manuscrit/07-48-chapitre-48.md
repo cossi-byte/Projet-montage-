@@ -7,6 +7,7 @@
 *Afrique de l'Ouest · 4 portions · Préparation 5 min · Cuisson 15 min · Coût : 💰*
 
 **Ingrédients**
+
 - 120 g de farine de mil (ou de maïs, de sorgho)
 - 1,2 litre d'eau
 - 3 c. à s. de pâte d'arachide (environ 45 g)
@@ -16,6 +17,7 @@
 - 1 c. à s. de sucre au maximum, ou 1 banane bien mûre écrasée
 
 **Préparation**
+
 1. Délayez la farine dans 300 ml d'eau froide, sans grumeaux.
 2. Portez le reste de l'eau à ébullition. Versez la farine délayée en remuant sans arrêt.
 3. Laissez cuire 10 à 15 minutes à feu doux, en remuant souvent, jusqu'à ce que la bouillie épaississe et perde son goût de farine crue.
@@ -33,6 +35,7 @@
 *Afrique de l'Ouest · 4 portions · Préparation 5 min · Cuisson 10 min · Coût : 💰💰*
 
 **Ingrédients**
+
 - 160 g de fonio précuit
 - 400 ml d'eau
 - 400 ml de lait
@@ -41,6 +44,7 @@
 - 2 c. à s. d'arachides grillées concassées
 
 **Préparation**
+
 1. Rincez le fonio dans une passoire fine.
 2. Portez l'eau et le lait à frémissement dans une casserole, ajoutez le fonio et la cannelle.
 3. Laissez cuire 5 à 8 minutes à feu doux, en remuant, jusqu'à obtenir une consistance crémeuse.
@@ -57,6 +61,7 @@
 *Bénin, Togo, Nigeria et toute l'Afrique de l'Ouest · 4 portions (environ 20 akara) · Trempage 4 h · Préparation 20 min · Cuisson 25 min · Coût : 💰*
 
 **Ingrédients**
+
 - 250 g de niébé sec
 - 1 oignon
 - 1 piment (ou plus, selon le goût)
@@ -65,6 +70,7 @@
 - 1 pincée de sel iodé
 
 **Préparation**
+
 1. Faites tremper le niébé 4 heures (ou une nuit). Frottez les graines entre vos mains dans l'eau pour détacher la peau, qui remonte à la surface : retirez-la. Recommencez jusqu'à ce que la plupart des graines soient décortiquées.
 2. Mixez le niébé avec l'oignon, le piment et le gingembre, en ajoutant très peu d'eau, pour obtenir une pâte lisse et épaisse.
 3. **Battez la pâte** vigoureusement pendant 5 minutes, à la cuillère en bois ou au fouet : elle doit blanchir et devenir mousseuse. C'est ce qui rendra les akara légers. Ajoutez la pincée de sel.
@@ -83,6 +89,7 @@
 *Afrique de l'Ouest · 4 portions · Préparation 10 min · Cuisson 10 min · Coût : 💰💰*
 
 **Ingrédients**
+
 - 6 œufs
 - 2 grosses poignées de feuilles de gboma, d'amarante ou de moringa (environ 150 g), lavées et émincées
 - 2 tomates coupées en dés
@@ -92,6 +99,7 @@
 - Poivre, sel iodé
 
 **Préparation**
+
 1. Faites revenir l'oignon dans l'huile, à feu moyen, 3 minutes.
 2. Ajoutez les tomates et le piment, puis les feuilles. Laissez cuire 3 à 4 minutes, jusqu'à ce que les feuilles soient tendres.
 3. Battez les œufs avec le poivre et une petite pincée de sel, versez-les sur les légumes.
@@ -109,6 +117,7 @@
 *Europe et partout · 4 portions · Préparation 5 min · Cuisson 5 à 10 min · Coût : 💰*
 
 **Ingrédients**
+
 - 160 g de flocons d'avoine
 - 800 ml de lait, ou moitié lait, moitié eau
 - 2 fruits de saison (banane, pomme, poire, mangue, papaye)
@@ -116,6 +125,7 @@
 - 1 c. à c. de cannelle ou un peu de vanille
 
 **Préparation**
+
 1. Versez les flocons et le lait dans une casserole, ajoutez la cannelle.
 2. Portez à frémissement et laissez cuire 5 minutes à feu doux, en remuant, jusqu'à ce que le porridge soit crémeux.
 3. Servez avec les fruits coupés et les graines.
@@ -131,6 +141,7 @@
 *Partout · 4 portions · Préparation 5 min · Sans cuisson · Coût : 💰💰*
 
 **Ingrédients**
+
 - 4 yaourts nature ou 500 g de lait caillé non sucré
 - 2 mangues bien mûres (ou une papaye, des oranges, des bananes)
 - 4 c. à s. d'arachides grillées non salées, concassées
@@ -138,6 +149,7 @@
 - Quelques feuilles de menthe (facultatif)
 
 **Préparation**
+
 1. Épluchez et coupez les mangues en dés.
 2. Répartissez le yaourt ou le lait caillé dans des bols, ajoutez la mangue, les arachides, le zeste de citron vert et la menthe.
 
@@ -152,6 +164,7 @@
 *Partout · 4 portions · Préparation 10 min · Cuisson 10 min · Coût : 💰💰*
 
 **Ingrédients**
+
 - 4 grandes tranches (ou 8 petites) de pain complet ou de pain de campagne
 - 2 avocats mûrs
 - 4 œufs
@@ -160,6 +173,7 @@
 - Piment ou poivre
 
 **Préparation**
+
 1. Faites cuire les œufs 9 minutes dans l'eau bouillante (œufs durs), ou 6 minutes pour un jaune moelleux. Passez-les sous l'eau froide et écalez-les.
 2. Écrasez les avocats à la fourchette avec le jus de citron et le piment ou le poivre.
 3. Faites griller légèrement le pain, tartinez d'avocat, ajoutez des rondelles de tomate et l'œuf coupé en tranches.

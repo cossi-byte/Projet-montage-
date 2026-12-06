@@ -1,0 +1,159 @@
+/* Feuille de style de la version imprimable (PDF A4 et A5).
+   Les dimensions propres à chaque format sont définies dans le bloc :root ajouté par
+   construire-livre.py (--page-w, --page-h, taille de police, marges). */
+:root { --vert: #2E6B4F; --vert-clair: #E6F0EA; --terre: #B5523B; --ocre: #D9A441; --creme: #FBF6EE; --gris: #5b5b5b; }
+
+@page {
+  @top-center { content: "L’Assiette qui protège"; font-family: "Inter", sans-serif; font-size: 7pt;
+    letter-spacing: 0.08em; color: #a29a8c; }
+  @bottom-center { content: counter(page); font-family: "Inter", sans-serif; font-size: 8pt; color: #8a8478; }
+}
+@page couverture { margin: 0; @top-center { content: none; } @bottom-center { content: none; } }
+@page partie { margin: 0; @top-center { content: none; } @bottom-center { content: none; } }
+@page titre { @top-center { content: none; } @bottom-center { content: none; } }
+
+html { font-family: "Caladea", "Liberation Serif", serif; font-size: var(--corps); line-height: 1.45; color: #222; }
+body { margin: 0; }
+h1, h2, h3, h4, h5 { font-family: "Inter", "DejaVu Sans", sans-serif; line-height: 1.2; break-after: avoid; }
+p { margin: 0 0 0.55em; text-align: justify; hyphens: auto; orphans: 2; widows: 2; }
+ul, ol { margin: 0 0 0.7em; padding-left: 1.3em; }
+li { margin-bottom: 0.25em; }
+li > p { margin-bottom: 0.2em; }
+strong { color: #111; }
+a { color: var(--vert); text-decoration: none; }
+sup { font-size: 70%; line-height: 0; }
+hr { border: none; border-top: 0.6pt solid #cfc6b8; margin: 1.2em 20%; }
+
+/* ---------- Couverture ---------- */
+.couv-page { page: couverture; break-after: page; }
+.couv { width: var(--page-w); height: calc(var(--page-h) - 0.4mm); }
+
+/* ---------- Page de titre ---------- */
+.page-titre { page: titre; break-after: page; text-align: center; padding-top: 22%; }
+section.liminaire .page-titre h1 { font-family: "Caladea", serif; font-size: 2.6em; color: var(--vert); margin: 0 0 0.4em; border: none; }
+section.liminaire .page-titre h2 { font-weight: 400; color: var(--gris); font-size: 1.05em; line-height: 1.4; margin: 0 8% 2.2em; }
+section.liminaire .page-titre p { text-align: center; }
+.page-titre p em { color: var(--vert); font-size: 1.05em; }
+.page-titre p strong { display: inline-block; margin-top: 3em; font-family: "Inter", sans-serif; letter-spacing: 0.3em;
+  text-transform: uppercase; color: var(--terre); font-size: 0.9em; }
+
+/* ---------- Unités de premier niveau : pages liminaires, annexes ---------- */
+section.unite { break-before: page; }
+section.unite > h1, section.liminaire h1 { color: var(--vert); font-size: 1.85em; font-weight: 700; margin: 0 0 0.8em;
+  padding-top: 0.6em; padding-bottom: 0.3em; border-bottom: 2px solid var(--terre); }
+section.f-00-01 h1 { break-before: page; }
+section.f-00-01 { break-before: avoid; }
+h2 { color: var(--terre); font-size: 1.3em; margin: 1.4em 0 0.45em; }
+h3 { color: var(--terre); font-size: 1.12em; margin: 1.2em 0 0.4em; }
+h4 { color: var(--vert); font-size: 1.0em; margin: 1em 0 0.35em; }
+h5 { color: var(--vert); font-size: 0.95em; margin: 0.9em 0 0.3em; }
+section.unite h2 + p, section.unite h3 + p { text-indent: 0; }
+
+/* ---------- Ouvertures de partie ---------- */
+.page-partie { page: partie; break-after: page; width: var(--page-w); height: calc(var(--page-h) - 0.4mm);
+  background: var(--vert); color: #fff; display: flex; flex-direction: column; justify-content: center; align-items: center;
+  text-align: center; position: relative; overflow: hidden; }
+.page-partie::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 9mm;
+  background: linear-gradient(135deg, var(--ocre) 25%, transparent 25%) 0 0 / 9mm 9mm,
+              linear-gradient(225deg, var(--ocre) 25%, transparent 25%) 0 0 / 9mm 9mm, var(--terre); }
+.page-partie h1 { margin: 0; border: none; padding: 0; color: #fff; }
+.page-partie .num { display: block; font-size: 0.42em; letter-spacing: 0.45em; text-transform: uppercase; color: var(--ocre);
+  font-weight: 600; margin-bottom: 0.9em; }
+.page-partie .sep { display: block; width: 14mm; height: 0; overflow: hidden; border-top: 2px solid var(--ocre);
+  margin: 0 auto 0.6em; color: transparent; font-size: 0.1em; }
+.page-partie .nom { display: block; font-family: "Caladea", serif; font-size: 1.15em; letter-spacing: 0.04em; }
+.page-partie h1 { font-size: calc(var(--page-w) * 0.085); line-height: 1.05; }
+.page-partie .sous-titre-partie p { color: #DCEBDD; font-style: italic; font-size: 1.3em; text-align: center; margin: 1.4em 12% 0; }
+section.partie > hr:first-of-type { display: none; }
+section.partie > p:first-of-type em:only-child { color: var(--terre); }
+section.partie .scene { font-size: 0.98em; }
+
+/* ---------- Chapitres ---------- */
+section.chapitre { break-before: page; }
+section.chapitre > h2:first-of-type { color: var(--vert); font-size: 1.75em; font-weight: 700; margin: 0 0 0.7em;
+  padding-top: 0.4em; padding-bottom: 0.35em; border-bottom: 2px solid var(--terre); }
+section.chapitre > h2:first-of-type .num { display: block; font-size: 0.5em; letter-spacing: 0.3em; text-transform: uppercase;
+  color: var(--terre); font-weight: 600; margin-bottom: 0.45em; }
+section.chapitre > h2:first-of-type .sep { display: inline-block; width: 0; height: 0; overflow: hidden; color: transparent; font-size: 0.1em; }
+section.chapitre > h2:first-of-type .nom { display: block; }
+section.chapitre > h2:first-of-type + blockquote { background: none; border: none; font-style: italic; color: var(--gris);
+  font-size: 1.06em; padding: 0; margin: 0 0 1.3em; }
+section.chapitre h3 { color: var(--terre); font-size: 1.22em; margin: 1.35em 0 0.45em; }
+section.chapitre h4 { color: var(--vert); font-size: 1.04em; }
+
+/* Synthèse de fin de chapitre */
+.synthese { background: var(--vert-clair); border-radius: 4px; padding: 0.4em 1.1em 0.8em; margin: 1.6em 0 1em; }
+.synthese h4 { color: var(--vert); font-size: 1.05em; margin: 0.9em 0 0.4em; text-transform: uppercase; letter-spacing: 0.05em; }
+.synthese ul, .synthese ol { margin-bottom: 0.4em; }
+.action-demain { background: var(--vert); color: #fff; border-radius: 4px; padding: 0.3em 1em 0.6em; margin-top: 0.9em; break-inside: avoid; }
+.action-demain h4 { color: var(--ocre) !important; }
+.action-demain p, .action-demain strong { color: #fff; margin-bottom: 0.2em; }
+
+/* ---------- Encadrés ---------- */
+blockquote { background: var(--creme); border-left: 3px solid var(--terre); margin: 0.9em 0; padding: 0.55em 0.9em;
+  break-inside: avoid; border-radius: 0 4px 4px 0; }
+blockquote p { margin-bottom: 0.35em; }
+blockquote p:last-child { margin-bottom: 0; }
+blockquote ul, blockquote ol { margin-bottom: 0.3em; }
+blockquote > p:first-child > strong:first-child { font-family: "Inter", sans-serif; font-size: 0.92em; }
+blockquote.science { border-left-color: #3A6EA5; background: #EEF3F9; }
+blockquote.science > p:first-child strong:first-child { color: #2B5A8A; }
+blockquote.mythe { border-left-color: var(--terre); background: #F8ECE7; }
+blockquote.mythe > p:first-child strong:first-child { color: #8E3F2C; }
+blockquote.pratique { border-left-color: var(--ocre); background: #FBF3E0; }
+blockquote.budget { border-left-color: var(--vert); background: var(--vert-clair); }
+blockquote.precaution { border-left-color: #C0392B; background: #FBEDEB; }
+blockquote.precaution > p:first-child strong:first-child { color: #A93226; }
+blockquote.monde { border-left-color: #7A5C99; background: #F3EEF8; }
+blockquote.detecteur { border: 1.5px solid var(--vert); border-left-width: 5px; background: #fff; }
+blockquote.long { break-inside: auto; }
+
+/* ---------- Tableaux ---------- */
+table { width: 100%; border-collapse: collapse; font-family: "Inter", sans-serif; font-size: var(--table); line-height: 1.32;
+  margin: 0.8em 0 1.1em; break-inside: auto; }
+thead { display: table-header-group; }
+th { background: var(--vert); color: #fff; text-align: left; padding: 0.45em 0.5em; font-weight: 600; vertical-align: bottom; }
+td { border-bottom: 0.4pt solid #cfc6b8; padding: 0.4em 0.5em; vertical-align: top; }
+tr { break-inside: avoid; }
+tbody tr:nth-child(even) td { background: #f7f2ea; }
+td strong { color: #1d1d1d; }
+p + table, table + p { margin-top: 0.4em; }
+
+/* ---------- Figures ---------- */
+figure { margin: 1em 0 1.2em; break-inside: avoid; text-align: center; }
+figure img { width: 100%; height: auto; border-radius: 4px; }
+figcaption { font-family: "Inter", sans-serif; font-size: 0.78em; color: var(--gris); margin-top: 0.4em; text-align: center; }
+
+/* ---------- Notes ---------- */
+.footnotes { font-size: 0.78em; line-height: 1.32; color: var(--gris); margin-top: 1.6em; break-before: avoid; }
+.footnotes::before { content: "Sources"; display: block; font-family: "Inter", sans-serif; font-weight: 700;
+  color: var(--vert); font-size: 1.05em; margin-bottom: 0.4em; padding-top: 0.6em; border-top: 0.6pt solid #cfc6b8; }
+.footnotes hr { display: none; }
+.footnotes ol { padding-left: 1.6em; }
+.footnotes p { text-align: left; hyphens: manual; }
+a.footnote-back { display: none; }
+
+/* ---------- Table des matières ---------- */
+nav.tdm h1 { color: var(--vert); font-size: 1.85em; margin: 0 0 0.6em; padding-top: 0.6em; padding-bottom: 0.3em; border-bottom: 2px solid var(--terre); }
+nav.tdm ul { list-style: none; padding: 0; margin: 0; }
+nav.tdm li { margin: 0; }
+nav.tdm a { color: #222; display: flex; align-items: baseline; padding: 0.07em 0; }
+nav.tdm .t { flex: 0 1 auto; }
+nav.tdm .points { flex: 1 1 auto; border-bottom: 1px dotted #b5ab9b; margin: 0 0.35em 0.28em; min-width: 1.2em; }
+nav.tdm .pg { flex: 0 0 auto; min-width: 1.8em; text-align: right; font-family: "Inter", sans-serif; font-size: 0.88em; color: var(--gris); }
+nav.tdm li.niv1 > a { font-family: "Inter", sans-serif; font-weight: 700; color: var(--vert); margin-top: 0.6em; font-size: 0.95em; }
+nav.tdm li.niv1.simple > a { margin-top: 0.3em; color: #333; font-weight: 600; }
+nav.tdm li.niv2 > a { padding-left: 1.2em; font-size: 0.95em; }
+nav.tdm .n { display: inline-block; min-width: 1.9em; color: var(--terre); font-family: "Inter", sans-serif; font-size: 0.85em; font-weight: 600; }
+.repere { position: absolute; font-size: 3px; color: #fff; }
+
+/* ---------- Annexes ---------- */
+.fiche { break-before: page; }
+.fiche table { font-size: calc(var(--table) * 1.02); }
+.fiche td { height: var(--ligne-fiche); }
+.fiche p { text-align: left; }
+section.f-09-06 p { text-align: left; margin-bottom: 0.65em; }
+section.f-09-07 li { text-align: left; font-size: 0.9em; margin-bottom: 0.4em; }
+section.f-09-07 ul { list-style: none; padding-left: 0; }
+section.f-09-08 p { text-align: left; }
+.fiche.suivi td { height: auto; padding-top: 0.3em; padding-bottom: 0.3em; }

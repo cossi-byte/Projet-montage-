@@ -7,10 +7,12 @@
 *Afrique de l'Ouest · 8 portions d'arachides · Préparation 5 min · Cuisson 15 min · Coût : 💰*
 
 **Ingrédients**
+
 - 250 g d'arachides crues décortiquées, triées
 - 1 fruit de saison par personne
 
 **Préparation**
+
 1. **Triez soigneusement** les arachides et jetez toutes celles qui sont moisies, ratatinées ou décolorées (→ chapitre 13).
 2. Faites-les griller à sec dans une poêle à feu moyen, en remuant sans arrêt, 10 à 15 minutes, ou au four à 180 °C pendant 15 minutes. Elles doivent être dorées et parfumées, pas brunes.
 3. Laissez refroidir, frottez-les entre vos mains pour retirer la peau si vous le souhaitez, et conservez-les dans un bocal hermétique.
@@ -27,11 +29,13 @@
 *Partout · 4 portions · Préparation 5 min · Cuisson 35 min · Coût : 💰*
 
 **Ingrédients**
+
 - 400 g de pois chiches cuits (ou 1 grande boîte, rincés)
 - 1 c. à s. d'huile
 - 1 c. à c. de paprika, ½ c. à c. de cumin, piment en poudre, 1 pincée de sel iodé
 
 **Préparation**
+
 1. Préchauffez le four à 200 °C. Séchez soigneusement les pois chiches dans un torchon propre.
 2. Mélangez-les avec l'huile et les épices.
 3. Étalez-les sur une plaque, en une seule couche, et faites-les cuire 30 à 40 minutes, en remuant toutes les 10 minutes, jusqu'à ce qu'ils soient croustillants.
@@ -48,6 +52,7 @@
 *Inspiré du Proche-Orient, version ouest-africaine · 6 portions · Préparation 10 min · Sans cuisson (avec du niébé déjà cuit) · Coût : 💰*
 
 **Ingrédients**
+
 - 400 g de niébé cuit (recette 47.2)
 - 2 c. à s. de pâte de sésame (tahini) ou de pâte d'arachide
 - Le jus d'un citron
@@ -58,6 +63,7 @@
 - Légumes : carottes, concombre, poivron, coupés en bâtonnets
 
 **Préparation**
+
 1. Mixez le niébé, la pâte de sésame ou d'arachide, le citron, l'ail, l'huile et le cumin, en ajoutant de l'eau petit à petit, jusqu'à obtenir une purée lisse et onctueuse.
 2. Goûtez, ajoutez une petite pincée de sel si nécessaire.
 3. Servez avec les bâtonnets de légumes, du pain complet ou des galettes. Se conserve 3 jours au réfrigérateur.
@@ -73,6 +79,7 @@
 *Partout · Environ 16 biscuits · Préparation 10 min · Cuisson 18 min · Coût : 💰*
 
 **Ingrédients**
+
 - 2 bananes très mûres
 - 150 g de flocons d'avoine
 - 30 g d'arachides concassées ou de raisins secs
@@ -80,6 +87,7 @@
 - 1 pincée de muscade (facultatif)
 
 **Préparation**
+
 1. Préchauffez le four à 180 °C.
 2. Écrasez les bananes à la fourchette jusqu'à obtenir une purée.
 3. Ajoutez les flocons d'avoine, les arachides ou les raisins secs et les épices. Mélangez bien et laissez reposer 5 minutes.
@@ -98,11 +106,13 @@
 *Partout · 4 portions · Préparation 10 min · Cuisson 30 min · Coût : 💰*
 
 **Ingrédients**
+
 - 800 g de patates douces (de préférence à chair orange)
 - 1 à 2 c. à s. d'huile
 - 1 c. à c. de paprika, poivre, piment (facultatif)
 
 **Préparation**
+
 1. Préchauffez le four à 220 °C.
 2. Lavez et coupez les patates douces en bâtonnets de 1 cm d'épaisseur (avec la peau, bien lavée).
 3. Mélangez-les avec l'huile et les épices, étalez-les sur une plaque recouverte de papier cuisson, sans les superposer.
@@ -119,11 +129,13 @@
 *Partout · 4 portions · Préparation 15 min · Sans cuisson · Coût : 💰*
 
 **Ingrédients**
+
 - Environ 1 kg de fruits de saison : mangue, papaye, ananas, orange, banane, goyave, pastèque
 - Le jus et le zeste d'un citron vert
 - Quelques feuilles de menthe
 
 **Préparation**
+
 1. Épluchez et coupez les fruits en morceaux.
 2. Arrosez de jus de citron vert, ajoutez le zeste et la menthe ciselée.
 3. Servez frais, sans sucre ajouté : les fruits mûrs sont suffisamment sucrés.
@@ -139,6 +151,7 @@
 *Sénégal, Bénin, Togo, Burkina Faso et toute l'Afrique de l'Ouest · 1,5 litre (6 verres) · Préparation 10 min · Infusion 15 min · Refroidissement 1 h · Coût : 💰*
 
 **Ingrédients**
+
 - 50 g de fleurs d'hibiscus séchées (bissap)
 - 1,5 litre d'eau
 - 1 bouquet de menthe fraîche
@@ -147,6 +160,7 @@
 - Quelques gouttes d'arôme de vanille ou de fleur d'oranger (facultatif)
 
 **Préparation**
+
 1. Rincez rapidement les fleurs à l'eau froide.
 2. Portez l'eau à ébullition, ajoutez les fleurs, le gingembre ou les écorces d'ananas, et laissez frémir 5 minutes. Retirez du feu, ajoutez la menthe et laissez infuser 10 minutes.
 3. Filtrez. Ajoutez le sucre tant que la boisson est chaude, et la vanille ou la fleur d'oranger.
@@ -167,6 +181,7 @@
 *Afrique de l'Ouest · 1,5 litre (6 verres) · Préparation 15 min · Repos 1 h · Coût : 💰*
 
 **Ingrédients**
+
 - 150 g de gingembre frais
 - 1,5 litre d'eau
 - Le jus de 2 citrons
@@ -175,6 +190,7 @@
 - 2 à 3 c. à s. de sucre ou de miel au maximum
 
 **Préparation**
+
 1. Lavez et épluchez le gingembre (une cuillère permet de gratter facilement la peau), coupez-le en morceaux.
 2. Mixez le gingembre (et l'ananas) avec 500 ml d'eau.
 3. Ajoutez le reste de l'eau et la menthe, laissez reposer 1 heure au frais.

@@ -129,6 +129,7 @@
 ## Les leçons communes
 
 Malgré des contextes très différents, les quatre foyers appliquent les mêmes principes :
+
 1. **Les légumineuses** sont la base des protéines, complétées par de petites quantités de poisson, d'œufs ou de viande.
 2. **Les céréales et tubercules locaux ou de base** remplacent les produits transformés.
 3. **Les légumes de saison, surgelés ou en conserve** sont présents à chaque repas principal.

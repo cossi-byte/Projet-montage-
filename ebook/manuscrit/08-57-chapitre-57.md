@@ -42,6 +42,7 @@ Pendant l'allaitement, les besoins en énergie, en protéines, en iode et en de 
 ## Le nourrisson : de la naissance à 6 mois
 
 L'OMS et l'UNICEF recommandent[^c57-2] :
+
 - de **mettre le bébé au sein dans l'heure qui suit la naissance** ; le premier lait, le colostrum, est très riche en anticorps ;
 - l'**allaitement exclusif pendant les six premiers mois** : uniquement du lait maternel, **sans eau**, sans tisane, sans bouillie, même par forte chaleur. Le lait maternel contient toute l'eau dont le bébé a besoin ;
 - de poursuivre l'allaitement jusqu'à **deux ans ou au-delà**, avec une alimentation de complément adaptée.
@@ -53,6 +54,7 @@ Quand l'allaitement n'est pas possible, une préparation pour nourrissons adapt�
 À partir de six mois, le lait maternel ne suffit plus à couvrir tous les besoins de l'enfant, en particulier en **fer**, en **zinc** et en **énergie**. C'est le moment d'introduire d'autres aliments, tout en continuant à allaiter.
 
 **Les repères essentiels :**
+
 - **Des bouillies épaisses**, qui tiennent sur la cuillère, plutôt que des bouillies liquides peu nourrissantes. Enrichissez-les avec de la **pâte d'arachide**, de la **farine de soja**, de la **poudre de petits poissons**, un **œuf**, du **lait** ou de la poudre de **moringa** (→ recette 48.1).
 - **Des aliments d'origine animale chaque jour** si possible : œuf, poisson, petits poissons écrasés, foie, viande, lait caillé, pour le fer, le zinc et la vitamine B12.
 - **Des légumineuses**, des **légumes-feuilles**, des **légumes et des fruits** de couleur orange (patate douce, mangue, papaye, carotte), écrasés ou en purée.
@@ -78,6 +80,7 @@ Quand l'allaitement n'est pas possible, une préparation pour nourrissons adapt�
 Avec l'âge, l'appétit, la sensation de soif et le goût diminuent souvent, alors que les besoins en certains nutriments restent élevés, voire augmentent. Le principal danger n'est plus l'excès, mais la **dénutrition**, qui fait fondre les muscles, affaiblit les défenses et augmente le risque de chutes.
 
 **Les repères essentiels :**
+
 - **Des protéines à chaque repas** : œuf, poisson, légumineuses, lait caillé, tofu, viande. Les besoins sont plus élevés que chez l'adulte jeune, environ **1 à 1,2 g par kilo de poids et par jour**[^c57-3].
 - **Boire régulièrement**, sans attendre d'avoir soif : un verre d'eau à chaque repas et entre les repas, des soupes, des tisanes.
 - **La vitamine D et le calcium** pour les os (→ chapitre 31).

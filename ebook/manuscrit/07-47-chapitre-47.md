@@ -45,6 +45,7 @@ Exemple : une sauce arachide traditionnelle, préparée avec 250 g de pâte d'ar
 Cette sauce est le point de départ de nombreuses recettes : riz-haricot, sauces au poisson, shakshuka, ragoûts, sauces pour les pâtes. Préparée en grande quantité, elle se conserve 3 jours au réfrigérateur ou 2 à 3 mois au congélateur.
 
 **Ingrédients**
+
 - 1,5 kg de tomates fraîches bien mûres (ou 3 boîtes de 400 g de tomates concassées)
 - 3 oignons
 - 4 gousses d'ail
@@ -56,6 +57,7 @@ Cette sauce est le point de départ de nombreuses recettes : riz-haricot, sauces
 - 1 c. à s. de mélange aromatique maison (recette 47.3)
 
 **Préparation**
+
 1. Mixez les tomates (ou écrasez-les), puis l'oignon, l'ail, le gingembre et le piment, séparément.
 2. Dans une grande marmite, faites chauffer l'huile. Ajoutez l'oignon mixé et faites-le revenir 5 minutes à feu moyen, en remuant.
 3. Ajoutez l'ail, le gingembre, le piment et la tomate concentrée. Faites revenir 2 minutes.
@@ -73,6 +75,7 @@ Cette sauce est le point de départ de nombreuses recettes : riz-haricot, sauces
 *Base universelle · Environ 1,5 kg de légumineuses cuites (8 à 10 portions) · Trempage 8 à 12 h · Cuisson 40 min à 1 h 30 · Coût : 💰*
 
 **Ingrédients**
+
 - 500 g de légumineuses sèches : niébé, haricots rouges ou blancs, pois chiches (les lentilles ne nécessitent pas de trempage)
 - 1 oignon coupé en deux
 - 2 gousses d'ail
@@ -80,6 +83,7 @@ Cette sauce est le point de départ de nombreuses recettes : riz-haricot, sauces
 - 1 morceau de gingembre (facultatif, pour la digestion)
 
 **Préparation**
+
 1. **Triez** les graines et retirez les petits cailloux et les graines abîmées ou moisies.
 2. **Faites tremper** les graines dans trois fois leur volume d'eau froide pendant 8 à 12 heures (une nuit). Le niébé peut se contenter de 2 à 4 heures.
 3. **Jetez l'eau de trempage** et rincez. Cette étape réduit les composés responsables des gaz (→ chapitre 29).
@@ -108,6 +112,7 @@ Cette sauce est le point de départ de nombreuses recettes : riz-haricot, sauces
 Ce mélange apporte la saveur « bouillon » et l'umami du cube, avec beaucoup moins de sel. Chaque famille peut l'adapter à ses goûts.
 
 **Ingrédients**
+
 - 4 c. à s. de crevettes séchées ou de petits poissons séchés, moulus
 - 3 c. à s. d'oignon séché en poudre (ou 2 oignons émincés et séchés au soleil, puis moulus)
 - 2 c. à s. d'ail en poudre (ou 1 tête d'ail séchée et moulue)
@@ -121,6 +126,7 @@ Ce mélange apporte la saveur « bouillon » et l'umami du cube, avec beaucoup m
 - 1 c. à c. de sel iodé (facultatif)
 
 **Préparation**
+
 1. Si vous utilisez des ingrédients frais (oignon, ail), émincez-les finement et faites-les sécher au soleil, sur une claie propre et couverte d'un tissu fin, pendant 2 à 3 jours, ou au four très doux.
 2. Faites griller les crevettes ou les petits poissons séchés 2 à 3 minutes à la poêle, sans matière grasse, pour développer leur arôme.
 3. Moulez ou pilez tous les ingrédients en une poudre fine.

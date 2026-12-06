@@ -65,6 +65,7 @@ L'**arachide** est botaniquement une légumineuse. Mais sa richesse en matières
 **Les conserves** de haricots, de pois chiches et de lentilles sont pratiques et nutritives. Rincez-les pour éliminer une partie du sel.
 
 **Réduire les gaz et les ballonnements :**
+
 - augmentez les quantités **progressivement**, sur plusieurs semaines, pour laisser le microbiote s'adapter ;
 - faites tremper et jetez l'eau de trempage ;
 - cuisez suffisamment ;

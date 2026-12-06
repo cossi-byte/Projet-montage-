@@ -7,6 +7,7 @@
 *Europe et partout · 4 portions · Préparation 15 min · Cuisson 30 min · Coût : 💰*
 
 **Ingrédients**
+
 - 400 g de haricots blancs cuits (recette 47.2) ou 2 boîtes de 400 g, rincés
 - 1 oignon ou 1 poireau, 2 gousses d'ail
 - 3 carottes, 1 courgette, ¼ de chou, 2 tomates (ou d'autres légumes de saison)
@@ -15,6 +16,7 @@
 - Thym, laurier, poivre, persil
 
 **Préparation**
+
 1. Faites revenir l'oignon ou le poireau émincé et l'ail dans l'huile, 3 minutes.
 2. Ajoutez les légumes coupés en dés, l'eau, le thym et le laurier. Laissez cuire 20 minutes.
 3. Ajoutez les haricots et laissez cuire encore 10 minutes. Écrasez une partie des haricots pour épaissir la soupe, si vous le souhaitez.
@@ -32,12 +34,14 @@
 *Afrique de l'Ouest · 4 portions · Préparation 15 min · Cuisson 35 min · Coût : 💰*
 
 **Ingrédients**
+
 - 800 g de patates douces à chair orange
 - 400 g de haricots ou de niébé cuits (recette 47.2)
 - 1 c. à s. d'huile, paprika ou piment en poudre
 - Pour le moyo (sauce crue) : 3 tomates, 1 oignon, 1 piment, le jus d'un citron, 1 c. à s. d'huile, persil ou basilic africain, poivre
 
 **Préparation**
+
 1. Préchauffez le four à 200 °C. Coupez les patates douces en gros cubes (avec la peau, bien lavée), mélangez-les avec l'huile et le paprika.
 2. Faites-les rôtir 30 à 35 minutes sur une plaque, en les retournant à mi-cuisson, jusqu'à ce qu'elles soient tendres et dorées.
 3. Pour le moyo : coupez les tomates, l'oignon et le piment en tout petits dés, mélangez avec le citron, l'huile, les herbes et le poivre.
@@ -54,6 +58,7 @@
 *Partout · 4 portions · Préparation 15 min · Cuisson 20 min · Coût : 💰💰*
 
 **Ingrédients**
+
 - 4 filets ou petits poissons entiers (environ 600 g) : tilapia, capitaine, chinchard, lieu, cabillaud
 - 2 tomates, 1 poivron, 1 oignon, 1 courgette (ou 8 gombos)
 - 1 citron, 2 gousses d'ail, 1 morceau de gingembre
@@ -62,6 +67,7 @@
 - 4 morceaux de feuille de bananier (ou de papier cuisson)
 
 **Préparation**
+
 1. Préchauffez le four à 200 °C, ou préparez un cuit-vapeur.
 2. Si vous utilisez des feuilles de bananier, passez-les rapidement au-dessus d'une flamme pour les assouplir.
 3. Coupez les légumes en fines lanières, l'ail et le gingembre en fines lamelles.
@@ -80,6 +86,7 @@
 *Bénin (fromage de soja) · 4 portions · Préparation 15 min · Cuisson 15 min · Coût : 💰*
 
 **Ingrédients**
+
 - 400 g de tofu ferme (fromage de soja), coupé en cubes
 - 1 oignon, 1 poivron, 2 carottes, ¼ de chou, 2 tomates
 - 2 gousses d'ail, 1 morceau de gingembre, 1 piment
@@ -88,6 +95,7 @@
 - Le jus d'un citron
 
 **Préparation**
+
 1. Faites dorer les cubes de tofu dans une poêle avec une cuillère d'huile, 5 minutes, en les retournant. Réservez.
 2. Dans la même poêle, faites sauter l'oignon, l'ail, le gingembre et le piment 2 minutes, puis les carottes et le poivron coupés en lanières, et le chou émincé, 5 minutes à feu vif, en remuant.
 3. Ajoutez les tomates en dés, le mélange aromatique et le tofu. Laissez cuire 3 minutes.
@@ -104,6 +112,7 @@
 *Afrique de l'Ouest · 4 portions · Préparation 15 min · Cuisson 20 min (avec du niébé déjà cuit) · Coût : 💰*
 
 **Ingrédients**
+
 - 600 g de niébé cuit (recette 47.2)
 - 300 g de feuilles (amarante, feuilles de patate douce, épinards), lavées et hachées
 - 2 tomates, 1 oignon, 1 piment
@@ -112,6 +121,7 @@
 - 1 c. à s. de mélange aromatique (recette 47.3)
 
 **Préparation**
+
 1. Faites revenir l'oignon émincé dans l'huile de palme 3 minutes, ajoutez les tomates mixées et le piment, et laissez cuire 8 minutes.
 2. Ajoutez le niébé, les poissons moulus, le mélange aromatique et une louche d'eau ou d'eau de cuisson du niébé. Laissez mijoter 5 minutes.
 3. Ajoutez les feuilles et laissez cuire 5 minutes, à couvert. Goûtez avant de saler.
@@ -128,6 +138,7 @@
 *Bénin, Togo, Ghana · 4 portions · Préparation 15 min · Cuisson 30 min · Coût : 💰💰*
 
 **Ingrédients**
+
 - 4 bananes plantains bien mûres ou à peine mûres
 - 600 g d'aubergines (aubergines africaines ou violettes)
 - 200 g de poisson fumé, peau retirée, émietté
@@ -136,6 +147,7 @@
 - 1 c. à s. de mélange aromatique (recette 47.3)
 
 **Préparation**
+
 1. Coupez les extrémités des plantains et entaillez la peau dans la longueur. Faites-les cuire à la vapeur ou dans l'eau, avec la peau, 15 à 20 minutes. Épluchez-les.
 2. Pendant ce temps, coupez les aubergines en dés et faites-les cuire 10 minutes à l'eau bouillante. Égouttez-les et écrasez-les grossièrement.
 3. Faites revenir l'oignon et l'ail dans l'huile 3 minutes, ajoutez les tomates mixées, le piment et le mélange aromatique, et laissez cuire 8 minutes.
@@ -153,6 +165,7 @@
 *Afrique du Nord et Proche-Orient · 4 portions · Préparation 10 min · Cuisson 25 min · Coût : 💰*
 
 **Ingrédients**
+
 - 6 à 8 œufs
 - 800 g de tomates (fraîches ou 2 boîtes de tomates concassées), ou 500 ml de sauce tomate de base (recette 47.1)
 - 2 poivrons, 1 oignon, 3 gousses d'ail
@@ -161,6 +174,7 @@
 - Persil ou coriandre
 
 **Préparation**
+
 1. Dans une grande poêle, faites revenir l'oignon et les poivrons émincés dans l'huile, 5 minutes. Ajoutez l'ail et les épices, 1 minute.
 2. Ajoutez les tomates et laissez mijoter 10 minutes, jusqu'à ce que la sauce épaississe.
 3. Creusez des petits puits dans la sauce et cassez-y les œufs.
@@ -178,6 +192,7 @@
 *Inspiré du Liban, version ouest-africaine · 4 portions · Préparation 20 min · Cuisson 5 min · Coût : 💰💰*
 
 **Ingrédients**
+
 - 200 g de fonio
 - 300 g de pois chiches ou de niébé cuits
 - 3 tomates, 1 concombre, 1 oignon rouge
@@ -187,6 +202,7 @@
 - Poivre, piment
 
 **Préparation**
+
 1. Faites cuire le fonio à la vapeur ou dans son volume d'eau bouillante (recette 49.7), puis laissez-le refroidir et égrenez-le.
 2. Coupez les tomates, le concombre et l'oignon en très petits dés, hachez finement les herbes.
 3. Mélangez le fonio, les légumes, les herbes et les légumineuses. Assaisonnez avec le citron, l'huile, le poivre et le piment.
@@ -203,6 +219,7 @@
 *Inde et Afrique de l'Est · 4 portions · Préparation 15 min · Cuisson 30 min · Coût : 💰*
 
 **Ingrédients**
+
 - 500 g de pois chiches cuits (ou 2 boîtes, rincés)
 - 500 g de patates douces
 - 200 g d'épinards ou de feuilles vertes
@@ -214,6 +231,7 @@
 - 250 g de riz complet ou étuvé (pour servir)
 
 **Préparation**
+
 1. Faites revenir l'oignon, l'ail et le gingembre dans l'huile, 3 minutes, puis les épices, 1 minute.
 2. Ajoutez les patates douces coupées en cubes, les tomates et 300 ml d'eau. Laissez cuire 15 minutes.
 3. Ajoutez les pois chiches et laissez cuire 10 minutes.

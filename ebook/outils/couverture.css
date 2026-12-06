@@ -1,0 +1,28 @@
+/* Couverture : toutes les dimensions sont relatives au conteneur (.couv), pour s'adapter
+   au format A4/A5 (1:1,414) comme au format EPUB (1:1,6). */
+.couv { container-type: size; position: relative; overflow: hidden; box-sizing: border-box;
+  background: #FBF6EE; color: #1f3b2e; display: flex; flex-direction: column; align-items: center;
+  text-align: center; font-family: "Inter", sans-serif; }
+.couv * { box-sizing: border-box; }
+.couv-motif { position: absolute; inset: 0; pointer-events: none;
+  background: radial-gradient(circle at 85% 8%, rgba(217,164,65,0.18) 0 18cqw, transparent 18.2cqw),
+              radial-gradient(circle at 8% 62%, rgba(46,107,79,0.08) 0 22cqw, transparent 22.2cqw); }
+.couv-haut { position: relative; padding: 6.5cqh 8cqw 0; width: 100%; }
+.couv .couv-auteure { font-size: 3.6cqw; letter-spacing: 0.42em; text-transform: uppercase; color: #B5523B;
+  font-weight: 600; margin: 0 0 2.6cqh; text-align: center; }
+.couv .couv-titre { font-family: "Caladea", serif; font-weight: 700; font-size: 13cqw; line-height: 0.98;
+  color: #2E6B4F; margin: 0; padding: 0; border: none; letter-spacing: -0.01em; text-align: center; }
+.couv-filet { width: 16cqw; height: 0.55cqw; background: #B5523B; margin: 2.6cqh auto 2.2cqh; border-radius: 1cqw; }
+.couv .couv-sous-titre { font-size: 3.55cqw; line-height: 1.38; color: #3d4a43; margin: 0 auto; max-width: 74cqw;
+  font-weight: 400; text-align: center; hyphens: none; }
+.couv-image { position: relative; flex: 1 1 auto; width: 100%; display: flex; align-items: center; justify-content: center;
+  min-height: 0; padding: 1.5cqh 0 0; }
+.couv-image svg { height: 100%; max-height: 70cqw; width: auto; }
+.couv .couv-devise { position: relative; font-family: "Caladea", serif; font-style: italic; font-size: 4.1cqw; line-height: 1.35;
+  color: #2E6B4F; margin: 0 0 3cqh; text-align: center; }
+.couv-bas { position: relative; width: 100%; background: #2E6B4F; color: #FBF6EE; padding: 0 6cqw 4.2cqh; }
+.couv-frise { height: 3.2cqw; margin: 0 -6cqw 3cqh;
+  background: linear-gradient(135deg, #D9A441 25%, transparent 25%) 0 0 / 3.2cqw 3.2cqw,
+              linear-gradient(225deg, #D9A441 25%, transparent 25%) 0 0 / 3.2cqw 3.2cqw, #B5523B; }
+.couv .couv-arguments { font-size: 3.25cqw; font-weight: 700; margin: 0 0 1.2cqh; color: #fff; text-align: center; }
+.couv .couv-lieux { font-size: 2.75cqw; margin: 0; color: #DCEBDD; letter-spacing: 0.04em; text-align: center; }

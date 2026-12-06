@@ -68,6 +68,7 @@ L'alimentation est **un levier parmi d'autres**, mais c'est celui que nous tenon
 Changer son alimentation est un acte personnel, mais il ne se fait jamais seul. Nos choix dépendent de ce que l'on trouve au marché, à l'école, au travail, dans la rue, et du prix de chaque aliment. Les familles ne peuvent pas tout porter.
 
 Chacun, à sa place, peut contribuer à rendre les choix favorables plus faciles :
+
 - **les parents**, en cuisinant avec leurs enfants et en leur transmettant le goût des plats traditionnels ;
 - **les enseignants et les écoles**, en proposant de l'eau et des goûters nourrissants plutôt que des boissons sucrées ;
 - **les vendeuses du marché et de la rue**, gardiennes des produits locaux et des savoir-faire ;

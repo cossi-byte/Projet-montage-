@@ -7,6 +7,7 @@
 Une **carence** survient quand l'organisme ne reçoit pas assez d'un nutriment, ou ne parvient pas à l'absorber ou à l'utiliser, pendant une période suffisamment longue pour que ses réserves s'épuisent. Les carences en **micronutriments** (vitamines et minéraux) sont particulièrement fréquentes en Afrique de l'Ouest, du fait d'une alimentation parfois peu variée, très centrée sur les céréales et les tubercules, des infections et des parasites intestinaux, et des besoins élevés pendant la grossesse et la croissance.
 
 **Les personnes les plus exposées :**
+
 - les **femmes enceintes et allaitantes**, dont les besoins augmentent fortement ;
 - les **nourrissons et les jeunes enfants**, en pleine croissance ;
 - les **adolescentes**, qui ont leurs règles et grandissent encore ;
@@ -77,6 +78,7 @@ Les signes des carences sont souvent **peu spécifiques** : une fatigue peut avo
 > **⚠️ Précautions : les dangers de l'automédication par compléments**
 >
 > Il est tentant de prendre « des vitamines » ou « du fer » quand on se sent fatigué. Mais les compléments ne sont pas anodins :
+>
 > - un **excès de fer** peut être toxique, en particulier chez les enfants (les intoxications accidentelles par des comprimés de fer sont graves) et chez les personnes qui ont certaines maladies du sang ;
 > - un **excès de vitamine A** pendant la grossesse peut provoquer des malformations du bébé ;
 > - un **excès de vitamine D** peut faire monter dangereusement le calcium dans le sang ;

@@ -1,6 +1,6 @@
 # Annexe C — Fiches imprimables
 
-Les fiches qui suivent peuvent être **imprimées pour votre usage personnel et familial**, ou recopiées dans un cahier. Affichez-les dans la cuisine, glissez-les dans votre carnet de santé, emportez-les à vos consultations.
+Les fiches qui suivent peuvent être **imprimées pour votre usage personnel et familial**, ou recopiées dans un cahier. Affichez-les dans la cuisine, glissez-les dans votre carnet de santé, emportez-les à vos consultations. Pour les imprimer, utilisez de préférence la version A4 du livre : chaque fiche y tient sur une page.
 
 - **Fiche 1** — Mes chiffres santé
 - **Fiche 2** — Journal alimentaire de 7 jours
@@ -51,7 +51,7 @@ Les fiches qui suivent peuvent être **imprimées pour votre usage personnel et 
 Notez **tout ce que vous mangez et buvez**, sans rien changer et sans vous juger, avec les quantités approximatives (en repères de la main, → annexe B). Dans la dernière colonne, notez votre faim (de 1 à 5), votre humeur ou votre fatigue.
 
 | Jour | Matin | Midi | Soir | Collations | Boissons | Faim, humeur, remarques |
-|---|---|---|---|---|---|---|
+|------|--------|--------|--------|-------|-------|-------|
 | **Lundi** | | | | | | |
 | **Mardi** | | | | | | |
 | **Mercredi** | | | | | | |
@@ -63,7 +63,7 @@ Notez **tout ce que vous mangez et buvez**, sans rien changer et sans vous juger
 **Mon bilan de la semaine**
 
 | Cette semaine, j'ai mangé ou bu… | Nombre |
-|---|---|
+|----------------------|------|
 | Portions de légumes (deux mains en coupe) | |
 | Portions de fruits entiers | |
 | Repas avec des légumineuses | |
@@ -80,14 +80,14 @@ Notez **tout ce que vous mangez et buvez**, sans rien changer et sans vous juger
 
 :::
 
-::: {.fiche}
+::: {.fiche .suivi}
 
 ## Fiche 3 — Suivi du programme de 30 jours
 
 **Date de départ :** ........................ **Mon partenaire de programme :** ........................
 
 | Jour | Action (→ chapitre 59) | Fait |
-|---|---|---|
+|---|----------------------------|---|
 | **1** | Noter tout ce que je mange et bois | ☐ |
 | **2** | Remplir « Mes chiffres santé » | ☐ |
 | **3** | Un grand verre d'eau au réveil, une bouteille d'eau près de moi | ☐ |
@@ -120,6 +120,7 @@ Notez **tout ce que vous mangez et buvez**, sans rien changer et sans vous juger
 | **30** | Bilan final | ☐ |
 
 **Les trois habitudes que je garde :**
+
 1. .............................................................................................................
 2. .............................................................................................................
 3. .............................................................................................................
@@ -137,7 +138,7 @@ Notez **tout ce que vous mangez et buvez**, sans rien changer et sans vous juger
 **Semaine du** ........................ **au** ........................ **Budget prévu :** ........................
 
 | Jour | Petit-déjeuner | Déjeuner | Dîner | Collation |
-|---|---|---|---|---|
+|------|----------|----------|----------|-------|
 | **Lundi** | | | | |
 | **Mardi** | | | | |
 | **Mercredi** | | | | |
@@ -165,7 +166,7 @@ Notez **tout ce que vous mangez et buvez**, sans rien changer et sans vous juger
 Avant de partir, **vérifiez ce qui reste** dans vos placards et votre réfrigérateur, cochez ce dont vous avez besoin et notez les quantités. Achetez de saison, comparez les prix au kilo (→ chapitre 42).
 
 | Rayon | À acheter | Quantité |
-|---|---|---|
+|------|--------------------|-----|
 | **Légumes et feuilles** | ☐ tomates ☐ oignons ☐ gombo ☐ feuilles (gboma, amarante, crincrin, épinards) ☐ carottes ☐ chou ☐ aubergines ☐ piment ☐ ail ☐ gingembre ☐ ............ | |
 | **Fruits de saison** | ☐ oranges ☐ bananes ☐ mangues ☐ papaye ☐ ananas ☐ pommes ☐ ............ | |
 | **Légumineuses** | ☐ niébé ☐ haricots ☐ lentilles ☐ pois chiches ☐ soja ou tofu ☐ ............ | |

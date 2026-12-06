@@ -7,6 +7,7 @@
 Retomber dans ses anciennes habitudes après quelques semaines est **normal**. C'est même l'étape la plus courante de tout changement de comportement. Ce n'est pas un échec : c'est une occasion de comprendre ce qui a coincé.
 
 **Pour repartir :**
+
 1. **Identifier le déclencheur** : stress, fatigue, fête, voyage, période de travail chargée, problème familial ?
 2. **Ne pas tout remettre en cause** : vos progrès ne sont pas effacés par quelques jours ou quelques semaines difficiles.
 3. **Repartir petit** : reprenez une seule habitude, la plus facile (→ chapitre 53).

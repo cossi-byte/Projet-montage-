@@ -17,6 +17,7 @@ Les interdits stricts ont souvent l'effet inverse de celui recherché : ils rend
 Notre corps nous envoie des signaux : la **faim** quand il a besoin d'énergie, la **satiété** quand il en a assez. Avec les années, beaucoup d'entre nous ont appris à les ignorer : manger à heures fixes sans faim, finir son assiette par principe, manger par ennui, par stress ou devant un écran.
 
 Réapprendre à les écouter aide à manger la quantité qui nous convient. Avant de manger, puis au milieu du repas, posez-vous la question : « **Sur une échelle de 1 à 10, à quel point ai-je faim ?** »
+
 - **1 à 2** : faim intense, irritabilité, faiblesse. Il ne faut pas attendre ce stade, qui pousse à manger trop vite et trop.
 - **3 à 4** : faim nette, c'est le bon moment pour manger.
 - **5 à 6** : plus vraiment faim, mais pas encore rassasié.
@@ -39,6 +40,7 @@ Les changements sont plus faciles et plus durables quand **toute la famille** y 
 ## Fêtes, cérémonies, mariages et funérailles
 
 En Afrique de l'Ouest, les cérémonies familiales et religieuses sont nombreuses, et la nourriture y occupe une place centrale. Refuser un plat peut être perçu comme un manque de respect. Quelques stratégies permettent d'y participer pleinement sans tout remettre en cause :
+
 - **Ne pas arriver affamé** : mangez un fruit ou une petite collation avant de partir.
 - **Commencer par les légumes**, les salades, les sauces aux feuilles ou le poisson.
 - **Se servir une petite portion** de chaque plat, plutôt qu'une grande portion de quelques-uns.
@@ -50,6 +52,7 @@ En Afrique de l'Ouest, les cérémonies familiales et religieuses sont nombreuse
 ## Faire face à la pression sociale
 
 « Tu ne manges pas ? Tu es malade ? », « Un petit verre, ça ne fait pas de mal ! », « Tu as maigri, tu n'es pas bien ? » : les remarques de l'entourage peuvent décourager. Préparez quelques réponses simples et aimables :
+
 - « Merci, c'est délicieux, mais j'ai déjà bien mangé. »
 - « Je vais prendre de l'eau pour l'instant, merci. »
 - « Le médecin m'a conseillé de faire attention, je me sens beaucoup mieux comme ça. »

@@ -9,6 +9,7 @@ Les **reins** sont deux organes en forme de haricot, de la taille d'un poing, si
 Le sang traverse ces filtres en continu. Les reins y trient ce qui doit être conservé, comme l'eau, le glucose, les protéines et les minéraux utiles, et ce qui doit être éliminé, comme l'urée (un déchet issu des protéines), l'excès de sel, de potassium et d'acide, et les résidus de médicaments. Sur environ 180 litres filtrés par jour, ils n'éliminent qu'**1 à 2 litres d'urine** : tout le reste est réabsorbé.
 
 Les reins ont aussi d'autres rôles :
+
 - ils **régulent la tension artérielle**, en ajustant la quantité de sel et d'eau du corps et en produisant des hormones ;
 - ils **activent la vitamine D**, indispensable à la solidité des os ;
 - ils produisent une hormone, l'**érythropoïétine**, qui stimule la fabrication des globules rouges.
@@ -32,6 +33,7 @@ Quand les reins s'abîment, on parle de **maladie rénale chronique**. Elle touc
 Les **calculs rénaux**, ou « pierres aux reins », sont des cristaux qui se forment dans les urines trop concentrées. Ils provoquent des douleurs très intenses dans le dos ou le flanc, appelées **coliques néphrétiques**. Ils sont plus fréquents dans les pays chauds, où l'on perd beaucoup d'eau par la transpiration.
 
 Les mesures alimentaires les mieux établies pour les prévenir sont simples (●●○) :
+
 - **boire suffisamment** pour produire au moins deux litres d'urine par jour : c'est la mesure la plus importante ;
 - **réduire le sel**, qui augmente le calcium dans les urines ;
 - **ne pas supprimer le calcium** alimentaire : contrairement à une idée répandue, un apport normal en calcium au cours des repas réduit le risque de certains calculs ;
@@ -65,6 +67,7 @@ Les mesures alimentaires les mieux établies pour les prévenir sont simples (�
 ## Quand consulter
 
 Consultez **rapidement** en cas de :
+
 - **douleur intense dans le dos ou le flanc**, surtout avec fièvre ;
 - **sang dans les urines** ;
 - **gonflement des chevilles, des jambes ou du visage** ;

@@ -7,6 +7,7 @@
 *Togo, Bénin · 4 portions · Trempage 8 h · Préparation 15 min · Cuisson 1 h 15 · Coût : 💰*
 
 **Ingrédients**
+
 - 250 g de haricots ou de niébé secs, trempés la veille (ou 600 g de légumineuses cuites, recette 47.2)
 - 250 g de riz étuvé, ou moitié riz blanc, moitié riz complet
 - 2 ou 3 feuilles de sorgho rouge séchées (facultatif, pour la couleur traditionnelle)
@@ -16,6 +17,7 @@
 - Crudités : ¼ de chou, 2 carottes, 1 concombre, le jus d'un citron
 
 **Préparation**
+
 1. Faites cuire les haricots dans de l'eau non salée, avec les feuilles de sorgho, pendant 45 minutes à 1 heure, jusqu'à ce qu'ils soient presque tendres.
 2. Ajoutez le riz rincé et complétez l'eau si nécessaire (environ deux volumes d'eau pour un volume de riz). Laissez cuire à feu doux et à couvert 20 minutes, jusqu'à absorption. Retirez les feuilles.
 3. Réchauffez la sauce tomate avec l'oignon émincé, le piment et les petits poissons moulus pendant 10 minutes.
@@ -35,6 +37,7 @@
 **Ingrédients**
 
 *Pour la sauce :*
+
 - 400 g de gombos frais
 - 500 g de poisson frais (chinchard, carpe, capitaine), nettoyé et coupé en morceaux
 - 100 g de poisson fumé, peau retirée, émietté (ou 50 g de crevettes séchées)
@@ -44,10 +47,12 @@
 - 1 c. à s. de mélange aromatique maison (recette 47.3), ½ cube au maximum
 
 *Pour la pâte de maïs :*
+
 - 400 g de farine de maïs (de préférence complète)
 - 1,6 litre d'eau
 
 **Préparation**
+
 1. Faites mariner le poisson frais avec du citron, de l'ail et du gingembre écrasés pendant 15 minutes.
 2. Mixez les tomates, l'oignon et le piment. Faites cuire ce mélange 10 minutes dans une marmite avec 500 ml d'eau, le mélange aromatique et le poisson fumé.
 3. Ajoutez le poisson frais et laissez cuire 10 minutes à feu doux, sans remuer pour ne pas l'émietter.
@@ -66,6 +71,7 @@
 *Togo, Bénin · 4 portions · Préparation 20 min · Cuisson 30 min · Coût : 💰*
 
 **Ingrédients**
+
 - 600 g de feuilles de gboma (ou d'amarante, d'épinards, de feuilles de patate douce)
 - 100 g de petits poissons séchés
 - 200 g de poisson fumé, peau retirée (ou de tofu, ou de fromage peul)
@@ -75,6 +81,7 @@
 - 1 c. à s. de mélange aromatique (recette 47.3)
 
 **Préparation**
+
 1. Lavez soigneusement les feuilles, hachez-les grossièrement. Faites-les blanchir 3 minutes dans l'eau bouillante, égouttez-les en les pressant légèrement.
 2. Mixez les tomates, l'oignon, l'ail et le piment.
 3. Dans une marmite, faites chauffer les huiles, ajoutez le mélange de tomates, l'afitin et le mélange aromatique, et laissez cuire 10 minutes à feu moyen.
@@ -93,6 +100,7 @@
 *Afrique de l'Ouest (maafé, sauce d'arachide) · 4 portions · Préparation 20 min · Cuisson 50 min · Coût : 💰💰💰*
 
 **Ingrédients**
+
 - 600 g de poulet (cuisses), **sans la peau**, coupé en morceaux
 - 120 g de pâte d'arachide (environ 6 c. à s.), au lieu des 250 g habituels
 - 3 tomates (ou 200 ml de sauce tomate de base)
@@ -102,6 +110,7 @@
 - Pas d'huile ajoutée
 
 **Préparation**
+
 1. Faites mariner le poulet avec l'ail, le gingembre et le piment écrasés pendant 30 minutes.
 2. Faites dorer le poulet dans une marmite à sec, ou avec une cuillère d'eau, en le retournant, pendant 5 minutes : il rend sa propre graisse.
 3. Ajoutez l'oignon émincé et les tomates mixées, faites revenir 5 minutes.
@@ -120,6 +129,7 @@
 *Sénégal · 4 portions · Marinade 2 h · Préparation 20 min · Cuisson 45 min · Coût : 💰💰💰*
 
 **Ingrédients**
+
 - 600 g de poulet sans peau (cuisses ou blancs)
 - 4 gros oignons (environ 600 g), émincés
 - 3 citrons
@@ -131,6 +141,7 @@
 - 250 g de riz étuvé ou complet
 
 **Préparation**
+
 1. Mélangez le jus des citrons, l'ail écrasé, le piment, la moutarde, le poivre et une cuillère d'huile. Faites-y mariner le poulet et les oignons au moins 2 heures (une nuit, c'est encore mieux).
 2. Égouttez le poulet et faites-le griller ou dorer au four (200 °C, 20 minutes), sans le carboniser (→ chapitre 38).
 3. Dans une marmite, faites revenir les oignons égouttés dans une cuillère d'huile, à feu doux et à couvert, pendant 15 minutes, jusqu'à ce qu'ils soient fondants. Ajoutez une louche d'eau si nécessaire, plutôt que de l'huile.
@@ -148,12 +159,14 @@
 *Côte d'Ivoire · 4 portions · Marinade 30 min · Préparation 20 min · Cuisson 20 min · Coût : 💰💰*
 
 **Ingrédients**
+
 - 500 g d'attiéké (semoule de manioc fermenté)
 - 4 poissons entiers (tilapia, chinchard, maquereau ou bar), environ 800 g au total, vidés et écaillés
 - Marinade : 2 citrons, 3 gousses d'ail, 1 morceau de gingembre, 1 oignon, 1 piment, poivre, 1 c. à s. d'huile
 - Crudités : 3 tomates, 1 concombre, 1 oignon, ¼ de chou, 1 piment, le jus d'un citron, 1 c. à s. d'huile
 
 **Préparation**
+
 1. Mixez les ingrédients de la marinade. Entaillez les poissons de chaque côté et badigeonnez-les de marinade, y compris à l'intérieur. Laissez reposer 30 minutes.
 2. Faites cuire les poissons sur une grille, au-dessus de braises sans flammes, 8 à 10 minutes de chaque côté, ou au four à 220 °C pendant 20 minutes. Évitez de carboniser la peau.
 3. Coupez les tomates, le concombre, l'oignon et le chou, assaisonnez de jus de citron, d'huile et de piment.
@@ -171,6 +184,7 @@
 *Afrique de l'Ouest · 4 portions · Préparation 20 min · Cuisson 20 min · Coût : 💰💰*
 
 **Ingrédients**
+
 - 250 g de fonio
 - 300 g de niébé ou de pois chiches cuits (recette 47.2)
 - 1 oignon, 2 gousses d'ail
@@ -181,6 +195,7 @@
 - Persil ou basilic, le jus d'un citron
 
 **Préparation**
+
 1. Rincez le fonio. Faites-le cuire à la vapeur 10 minutes, ou versez dessus son volume d'eau bouillante, couvrez et laissez gonfler 5 minutes, puis égrenez à la fourchette.
 2. Pendant ce temps, faites revenir l'oignon et l'ail dans l'huile 3 minutes, ajoutez les légumes coupés en petits dés et les épices. Laissez cuire 8 à 10 minutes, à couvert, avec un peu d'eau, en gardant les légumes légèrement croquants.
 3. Ajoutez le niébé ou les pois chiches et le fonio, mélangez et laissez chauffer 3 minutes.
@@ -197,6 +212,7 @@
 *Afrique de l'Ouest et partout · 4 portions · Préparation 15 min · Sans cuisson (avec des légumineuses déjà cuites) · Coût : 💰*
 
 **Ingrédients**
+
 - 400 g de niébé cuit (recette 47.2)
 - 250 g de grains de maïs cuits (frais, en conserve ou surgelés)
 - 2 avocats
@@ -205,6 +221,7 @@
 - Vinaigrette : le jus de 2 citrons, 2 c. à s. d'huile, 1 gousse d'ail écrasée, poivre
 
 **Préparation**
+
 1. Coupez les tomates, le concombre et les avocats en dés, émincez l'oignon et les herbes.
 2. Mélangez tous les ingrédients dans un saladier.
 3. Préparez la vinaigrette et versez-la sur la salade juste avant de servir.
@@ -220,6 +237,7 @@
 *Inde · 4 portions · Préparation 15 min · Cuisson 25 min · Coût : 💰*
 
 **Ingrédients**
+
 - 250 g de lentilles corail
 - 1 oignon, 3 gousses d'ail, 1 morceau de gingembre
 - 400 g de tomates (fraîches ou en conserve)
@@ -230,6 +248,7 @@
 - 250 g de riz complet ou étuvé (pour servir)
 
 **Préparation**
+
 1. Rincez les lentilles.
 2. Faites revenir l'oignon, l'ail et le gingembre dans l'huile 3 minutes. Ajoutez les épices et faites-les revenir 1 minute.
 3. Ajoutez les tomates, les carottes en dés, les lentilles et 800 ml d'eau. Portez à ébullition, puis laissez cuire 20 minutes à feu doux, jusqu'à ce que les lentilles se défassent.
@@ -247,6 +266,7 @@
 *Nigeria, Ghana, Cameroun · 4 portions · Préparation 15 min · Cuisson 30 min · Coût : 💰💰*
 
 **Ingrédients**
+
 - 800 g de poisson (silure, carpe, chinchard ou poisson-chat), nettoyé et coupé en tranches
 - 1,5 litre d'eau
 - 1 oignon, 2 tomates, 3 gousses d'ail, 1 morceau de gingembre, 1 ou 2 piments
@@ -256,6 +276,7 @@
 - 1 c. à s. de mélange aromatique (recette 47.3)
 
 **Préparation**
+
 1. Mixez l'oignon, les tomates, l'ail, le gingembre et le piment.
 2. Portez l'eau à ébullition avec ce mélange, les épices et le mélange aromatique. Ajoutez l'igname ou le plantain et laissez cuire 15 minutes.
 3. Ajoutez le poisson et laissez cuire 10 minutes à feu doux, sans remuer.

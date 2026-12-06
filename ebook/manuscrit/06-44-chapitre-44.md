@@ -11,6 +11,7 @@ Une fois par semaine, regardez ce qui reste dans vos réserves : céréales, lé
 ### Étape 2 : planifier les menus
 
 Prenez quelques minutes pour remplir un planning simple, en suivant quelques principes :
+
 - **varier les sources de protéines** dans la semaine : légumineuses au moins trois fois, poisson deux fois ou plus, œufs, un peu de viande ou de volaille ;
 - **prévoir des légumes à chaque repas** principal ;
 - **alterner les céréales et les tubercules** : maïs, riz, igname, gari, fonio, mil, patate douce, ou riz, pâtes, pommes de terre, semoule ;
@@ -42,6 +43,7 @@ En consacrant environ **deux heures** à la cuisine un jour de repos, on peut pr
 > 8. **Répartir** en boîtes ou en bols couverts, et étiqueter avec la date.
 
 Avec ces bases, un repas complet se prépare en **15 à 20 minutes** :
+
 - sauce tomate + légumineuses + riz = **riz-haricot complet** ;
 - sauce tomate + poisson + feuilles = **sauce feuilles au poisson**, avec une pâte ;
 - sauce tomate + œufs = **œufs pochés à la tomate** (shakshuka) ;

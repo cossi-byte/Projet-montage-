@@ -5,6 +5,7 @@
 ## Pourquoi c'est un problème
 
 Le sucre n'est pas un poison. Mais consommé en excès, il pose plusieurs problèmes, bien documentés :
+
 - **les caries dentaires** : c'est l'effet le mieux démontré. Les bactéries de la bouche transforment le sucre en acides qui attaquent l'émail des dents. Les caries restent la maladie la plus répandue dans le monde (●●●) ;
 - **la prise de poids** : les aliments et surtout les boissons riches en sucres ajoutés apportent beaucoup de calories, peu de nutriments, et rassasient peu (●●●) ;
 - **le diabète de type 2**, les **maladies cardiovasculaires** et la **stéatose du foie**, en particulier quand le sucre est consommé sous forme de boissons (●●○ à ●●●, → chapitres 20, 25 et 27) ;
@@ -13,12 +14,14 @@ Le sucre n'est pas un poison. Mais consommé en excès, il pose plusieurs probl�
 ## Le repère officiel : les « sucres libres »
 
 L'OMS ne parle pas seulement du sucre blanc, mais des **sucres libres**. Ce sont[^c34-1] :
+
 - tous les sucres **ajoutés** aux aliments et aux boissons par le fabricant, le cuisinier ou le consommateur : sucre blanc ou roux, sirop, sucre de canne, sucre de coco, etc. ;
 - les sucres naturellement présents dans le **miel**, les **sirops** et les **jus de fruits**, y compris les jus « 100 % pur jus » et les jus pressés maison.
 
 Ne sont **pas** des sucres libres : les sucres naturellement présents dans les **fruits entiers** et les **légumes**, et le lactose naturellement présent dans le **lait**. Dans un fruit entier, le sucre est enfermé dans les fibres, il est accompagné de vitamines et de minéraux, et il est difficile d'en manger de grandes quantités.
 
 L'OMS recommande de limiter les sucres libres à **moins de 10 % des apports énergétiques**, et idéalement à **moins de 5 %**. Pour un adulte qui consomme environ 2 000 kcal par jour, cela représente :
+
 - **moins de 50 g** de sucres libres par jour, soit une dizaine de morceaux de sucre ou de cuillères à café ;
 - **idéalement moins de 25 g**, soit environ cinq morceaux.
 

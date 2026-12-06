@@ -68,6 +68,7 @@ Malgré leur richesse en calories, les études ne montrent pas que les oléagine
 > Les arachides, le maïs, le sorgho et certaines autres graines peuvent être contaminés par des moisissures, en particulier *Aspergillus flavus*, qui produisent des **aflatoxines**. Ces toxines sont classées **cancérogènes certains pour l'homme** par le Centre international de recherche sur le cancer (CIRC)[^c13-3]. Elles s'attaquent surtout au foie. Le risque de cancer du foie est **fortement multiplié** chez les personnes qui sont à la fois exposées aux aflatoxines et porteuses du virus de l'hépatite B, fréquent en Afrique de l'Ouest (●●●). Chez l'enfant, l'exposition chronique est aussi associée à un retard de croissance (●●○).
 >
 > **Comment se protéger :**
+>
 > - **trier** les arachides et les grains : jetez ceux qui sont moisis, ratatinés, décolorés ou abîmés ;
 > - **sécher** rapidement et complètement les récoltes, et ne pas les laisser au contact du sol humide ;
 > - **stocker au sec**, dans des sacs propres posés sur des palettes, à l'abri de l'humidité et des insectes ;
