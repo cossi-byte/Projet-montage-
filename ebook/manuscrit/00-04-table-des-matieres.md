@@ -1,10 +1,10 @@
 # Table des matières
 
-*Les numéros de page seront ajoutés lors de la mise en page finale.*
+*Les numéros de page figurent dans la version PDF.*
 
-**Avertissement médical**
-**Préface**
-**Comment utiliser ce livre**
+**Avertissement médical**  
+**Préface**  
+**Comment utiliser ce livre**  
 **Introduction — Ce qui se joue dans votre assiette**
 
 ---
@@ -37,11 +37,11 @@
 18. Le système digestif et le microbiote
 19. Les reins
 20. Le foie
-21. Les os et les articulations
+21. Les os, les muscles et les articulations
 22. Le système immunitaire
-23. La peau et les yeux
+23. La peau, les cheveux et les yeux
 
-## PARTIE 4 — PRÉVENIR : comprendre les maladies et les facteurs de risque alimentaires
+## PARTIE 4 — PRÉVENIR : comprendre les maladies et leurs facteurs de risque alimentaires
 
 24. Les maladies silencieuses : connaître ses chiffres
 25. Le diabète de type 2
@@ -50,7 +50,7 @@
 28. Le surpoids et l'obésité
 29. Les troubles digestifs courants
 30. Les carences nutritionnelles
-31. La santé osseuse
+31. La santé des os et des muscles
 32. Alimentation et cancers : ce que l'on sait vraiment
 
 ## PARTIE 5 — LIMITER : les aliments et habitudes qui pèsent sur la santé
@@ -69,7 +69,7 @@
 41. Les règles d'or de l'assiette économique
 42. Faire ses courses intelligemment
 43. Les champions nutritionnels à petit prix
-44. Planifier la semaine et cuisiner en avance
+44. Planifier la semaine et cuisiner à l'avance
 45. Zéro gaspillage : conserver, avec ou sans réfrigérateur
 46. Quatre foyers, quatre budgets : études de cas
 
@@ -80,7 +80,7 @@
 49. Déjeuners
 50. Dîners
 51. Collations et boissons maison
-52. Menus équilibrés sur 7 jours
+52. Menus équilibrés sur sept jours
 
 ## PARTIE 8 — DURER : construire une routine alimentaire durable
 
@@ -97,11 +97,12 @@
 **Conclusion — Votre prochaine assiette**
 
 **Annexes**
+
 - A. Repères nutritionnels de 40 aliments courants
 - B. Guide des portions avec la main
 - C. Fiches imprimables : Mes chiffres santé · Journal alimentaire de 7 jours · Suivi du programme de 30 jours · Planning de menus · Liste de courses type
 - D. Ressources utiles et sites de référence
 
-**Glossaire**
-**Bibliographie scientifique**
+**Glossaire**  
+**Bibliographie scientifique**  
 **À propos de l'auteure**
