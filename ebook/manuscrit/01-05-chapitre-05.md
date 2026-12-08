@@ -62,7 +62,7 @@ Quand on pense « mal manger », on pense spontanément aux excès : trop de suc
 >
 > Venaient ensuite le manque d'oléagineux et de graines, de légumes, d'oméga-3 issus des produits de la mer et de fibres. Ces trois premiers facteurs représentaient à eux seuls plus de la moitié des décès attribués à l'alimentation.
 >
-> *Ce qu'il faut en comprendre :* ces chiffres sont des estimations, construites à partir de modèles statistiques et de données parfois incomplètes, en particulier pour l'Afrique. Mais leur message est robuste : **dans le monde, le premier problème alimentaire n'est pas seulement ce que l'on mange en trop, c'est aussi ce que l'on ne mange pas assez.**
+> *Ce qu'il faut en comprendre :* ces chiffres sont des estimations, construites à partir de modèles statistiques et de données parfois incomplètes, en particulier pour les pays à revenu faible. Mais leur message est robuste : **dans le monde, le premier problème alimentaire n'est pas seulement ce que l'on mange en trop, c'est aussi ce que l'on ne mange pas assez.**
 
 C'est une excellente nouvelle pour la prévention, car **il est souvent plus facile d'ajouter que d'enlever**. Ajouter une poignée d'arachides, un fruit, une portion de légumes ou de haricots demande moins d'efforts et provoque moins de frustration que de renoncer à ses plats préférés. Ce principe guidera de nombreux conseils de ce livre, en particulier le programme de 30 jours.
 
@@ -78,9 +78,9 @@ On entend souvent dire que bien manger serait une simple affaire de volonté : i
 
 Reconnaître ces influences ne signifie pas que l'on ne peut rien faire. Cela signifie qu'il faut **organiser son environnement** plutôt que compter uniquement sur sa volonté : préparer à l'avance, garder des fruits visibles à la maison, emporter une collation, ne pas acheter ce que l'on ne veut pas manger. La partie 6 et la partie 8 donnent de nombreux outils pour y parvenir.
 
-> **🌍 Ici et ailleurs**
+> **🌍 Dans le monde**
 >
-> Les pouvoirs publics peuvent aussi agir sur l'environnement alimentaire. Plusieurs pays ont instauré des taxes sur les boissons sucrées, encadré la publicité destinée aux enfants, demandé aux industriels de réduire le sel dans le pain et les cubes, ou rendu obligatoire un étiquetage nutritionnel simplifié, comme le Nutri-Score en Europe. L'OMS recommande ces mesures, qu'elle considère parmi les plus efficaces et les moins coûteuses pour lutter contre les maladies chroniques.
+> Les pouvoirs publics peuvent aussi agir sur l'environnement alimentaire. Plusieurs pays ont instauré des taxes sur les boissons sucrées, encadré la publicité destinée aux enfants, demandé aux industriels de réduire le sel dans le pain et les cubes, ou rendu obligatoire un étiquetage nutritionnel simplifié, comme le Nutri-Score en Europe ou les logos d'avertissement octogonaux en Amérique latine. L'OMS recommande ces mesures, qu'elle considère parmi les plus efficaces et les moins coûteuses pour lutter contre les maladies chroniques.
 
 > **✕ Idée reçue : « Ce qui compte, c'est la quantité. Si je mange peu, je mange bien. »**
 >

@@ -1,6 +1,6 @@
 # Chapitre 36 — Les produits ultra-transformés
 
-> Nouilles instantanées, biscuits, sodas, céréales colorées, saucisses, plats préparés, chips, cubes : ces produits occupent une place croissante dans nos placards, en Europe comme dans les villes d'Afrique. Ils sont pratiques, bon marché et conçus pour être irrésistibles. Mais tous les aliments transformés ne se valent pas, et savoir les distinguer change beaucoup de choses.
+> Nouilles instantanées, biscuits, sodas, céréales colorées, saucisses, plats préparés, chips, cubes : ces produits occupent une place croissante dans nos placards, partout dans le monde. Ils sont pratiques, bon marché et conçus pour être irrésistibles. Mais tous les aliments transformés ne se valent pas, et savoir les distinguer change beaucoup de choses.
 
 ## Comprendre : la classification NOVA
 
@@ -8,9 +8,9 @@ Presque tous les aliments sont transformés d'une manière ou d'une autre : on l
 
 | Groupe | Définition | Exemples |
 |---|---|---|
-| **1. Aliments bruts ou peu transformés** | Aliments naturels, éventuellement nettoyés, séchés, moulus, réfrigérés, congelés, pasteurisés ou fermentés, sans ajout de sel, de sucre ou de matières grasses | Légumes, fruits, céréales, farines, légumineuses, arachides, poissons, œufs, lait, viande fraîche, gari, mawè, légumes surgelés nature |
+| **1. Aliments bruts ou peu transformés** | Aliments naturels, éventuellement nettoyés, séchés, moulus, réfrigérés, congelés, pasteurisés ou fermentés, sans ajout de sel, de sucre ou de matières grasses | Légumes, fruits, céréales, farines, légumineuses, arachides, poissons, œufs, lait, viande fraîche, flocons d'avoine, pâtes sèches, légumes surgelés nature |
 | **2. Ingrédients culinaires** | Produits extraits d'aliments du groupe 1, utilisés pour cuisiner | Huile, beurre, sucre, sel, miel |
-| **3. Aliments transformés** | Aliments du groupe 1 auxquels on a ajouté des ingrédients du groupe 2, avec des procédés simples | Légumes en conserve, sardines en boîte, poisson fumé ou salé, pain de boulangerie simple, fromage, tofu, akassa, pâte d'arachide |
+| **3. Aliments transformés** | Aliments du groupe 1 auxquels on a ajouté des ingrédients du groupe 2, avec des procédés simples | Légumes en conserve, sardines en boîte, poisson fumé ou salé, pain de boulangerie simple, fromage, tofu, purée d'arachide sans additifs |
 | **4. Produits ultra-transformés** | Formulations industrielles fabriquées principalement à partir de substances extraites des aliments (sucres, huiles, amidons modifiés, protéines isolées) et d'additifs cosmétiques (arômes, colorants, émulsifiants, exhausteurs de goût, édulcorants) | Sodas, biscuits, confiseries, céréales du petit-déjeuner sucrées, nouilles instantanées, cubes de bouillon, charcuteries industrielles, nuggets, chips, plats préparés, pain de mie industriel, yaourts aromatisés |
 
 Ce qui caractérise les produits ultra-transformés, ce n'est pas seulement leur teneur en sel, en sucre ou en graisses. C'est le fait qu'ils sont **conçus pour remplacer** les repas préparés à partir d'aliments, pour être consommés **vite**, **partout** et **en grande quantité**, avec une très longue durée de conservation.
@@ -31,18 +31,18 @@ De très nombreuses **études d'observation** associent par ailleurs une forte c
 
 ## Où ça se cache
 
-En Afrique de l'Ouest, la consommation de produits ultra-transformés progresse rapidement, surtout dans les villes : **nouilles instantanées**, **biscuits** et **gâteaux emballés**, **sodas** et **boissons sucrées**, **bonbons**, **cubes de bouillon**, **saucisses** et **corned-beef**, **mayonnaise** et **sauces industrielles**, **chips** et **snacks**, **pain de mie**, **céréales** et **yaourts sucrés**. Ils sont souvent vendus à l'unité, en très petits formats, à un prix accessible, et largement promus par la publicité, notamment auprès des enfants.
+Les produits ultra-transformés fournissent déjà plus de la moitié des calories dans certains pays, comme les États-Unis ou le Royaume-Uni, et leur consommation progresse rapidement en Asie, en Afrique et en Amérique latine, surtout dans les villes : **nouilles instantanées**, **biscuits** et **gâteaux emballés**, **sodas** et **boissons sucrées**, **bonbons**, **cubes de bouillon**, **saucisses**, **charcuteries** et **corned-beef**, **mayonnaise** et **sauces industrielles**, **chips** et **snacks**, **pain de mie**, **céréales** et **yaourts sucrés**. Ils sont souvent vendus en grands formats promotionnels ou, à l'inverse, à l'unité en très petits formats, à un prix accessible, et largement promus par la publicité, notamment auprès des enfants.
 
 ## Tous les aliments transformés ne se valent pas
 
 Il serait faux de rejeter tout ce qui est emballé ou industriel. De nombreux aliments transformés sont de **précieux alliés** pour bien manger simplement et à petit prix :
 
-- le **gari**, l'**attiéké**, le **mawè**, l'**akassa** : des transformations traditionnelles qui rendent le manioc et le maïs plus sûrs, plus digestes et plus faciles à conserver ;
+- le **pain au levain**, les **pâtes sèches**, les **tortillas de maïs**, le **gari**, le **tapioca** : des transformations traditionnelles qui rendent les céréales et le manioc plus sûrs, plus digestes et plus faciles à conserver ;
 - le **tofu**, ou « fromage de soja » ;
 - les **sardines** et le **maquereau en boîte**, riches en oméga-3 et en calcium ;
 - les **légumineuses en conserve**, à rincer avant usage ;
 - les **légumes et fruits surgelés** nature, aussi nutritifs que les frais ;
-- le **yaourt nature** et le **lait caillé** ;
+- le **yaourt nature** et le **lait fermenté** ;
 - les **flocons d'avoine** ;
 - le **pain de boulangerie** simple, surtout complet ;
 - les **farines infantiles enrichies**, conçues pour couvrir les besoins des jeunes enfants.
@@ -61,14 +61,14 @@ La façon la plus simple est de **lire la liste des ingrédients** (→ chapitre
 
 | Au lieu de… | Essayez… |
 |---|---|
-| Nouilles instantanées | Riz ou pâtes avec une sauce tomate de base préparée à l'avance et des légumes ; gari avec du niébé |
-| Biscuits et gâteaux emballés | Fruits, arachides grillées, maïs grillé ou bouilli, biscuits maison (→ chapitre 51) |
-| Céréales du petit-déjeuner sucrées | Bouillie de mil ou de maïs enrichie, flocons d'avoine, fonio au lait (→ chapitre 48) |
+| Nouilles instantanées | Riz ou pâtes avec une sauce tomate de base préparée à l'avance et des légumes ; soupe de lentilles maison |
+| Biscuits et gâteaux emballés | Fruits, arachides grillées, épi de maïs, biscuits maison (→ chapitre 51) |
+| Céréales du petit-déjeuner sucrées | Porridge de flocons d'avoine, bouillie de céréales, pain complet (→ chapitre 48) |
 | Sodas | Eau, boissons maison peu sucrées (→ chapitre 35) |
 | Saucisses, corned-beef | Œufs, sardines en boîte, poisson, légumineuses |
 | Plats préparés | Plats cuisinés en grande quantité et congelés en portions (→ chapitre 44) |
 | Chips et snacks salés | Arachides non salées, pois chiches grillés, popcorn maison peu salé |
-| Yaourts aromatisés | Yaourt nature ou lait caillé, avec un fruit |
+| Yaourts aromatisés | Yaourt nature ou lait fermenté nature, avec un fruit |
 | Cube de bouillon | Mélange aromatique maison (→ chapitre 47) |
 
 **Il ne s'agit pas de supprimer tous ces produits du jour au lendemain**, mais de leur redonner une place occasionnelle, et de remettre au centre les aliments bruts et la cuisine maison.

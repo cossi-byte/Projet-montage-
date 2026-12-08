@@ -36,7 +36,7 @@ INFOGRAPHIES = {
     ("01-03-chapitre-03", 1): ("digestion", "Le voyage d’un repas, de la bouche à l’élimination, en sept étapes."),
     ("01-04-chapitre-04", 1): ("nutriments", "Les grandes familles de nutriments, leur rôle principal et quelques sources."),
     ("01-06-chapitre-06", 1): ("assiette", "L’Assiette qui protège : la moitié de légumes, un quart de féculents, un quart de protéines, de l’eau comme boisson, un fruit et une huile en quantité mesurée."),
-    ("01-06-chapitre-06", 2): ("plat-unique", "La version « plat unique » : la sauce aux feuilles occupe la moitié du bol, la pâte et le poisson un quart chacun."),
+    ("01-06-chapitre-06", 2): ("plat-unique", "La version « plat unique » : les légumes en sauce occupent la moitié du bol, le féculent et le poisson un quart chacun."),
     ("01-06-chapitre-06", 3): ("portions-main", "Les repères de la main pour estimer ses portions, sans balance."),
     ("02-10-chapitre-10", 1): ("grain", "Les trois parties d’un grain de céréale et ce que le raffinage lui retire."),
     ("02-12-chapitre-12", 1): ("graisses", "Composition approximative des principales matières grasses (valeurs du tableau ci-dessus)."),

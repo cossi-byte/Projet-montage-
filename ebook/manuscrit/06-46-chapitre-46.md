@@ -1,137 +1,147 @@
 # Chapitre 46 — Quatre foyers, quatre budgets : études de cas
 
-> Les principes, c'est bien. Les chiffres, c'est mieux. Ce chapitre suit quatre foyers, deux en Afrique de l'Ouest et deux en Europe, et montre ce que l'on peut acheter et cuisiner pour une semaine avec un budget modeste. Les prix sont des ordres de grandeur indicatifs de fin 2026 : adaptez-les à votre marché et à la saison.
+> Les principes, c'est bien. Les exemples concrets, c'est mieux. Ce chapitre suit quatre foyers très différents et montre ce que l'on peut acheter et cuisiner en une semaine avec un budget modeste. Les paniers sont donnés en **quantités**, et non en prix, pour rester valables dans tous les pays : faites le calcul avec les prix de votre marché ou de votre magasin.
 
-## Cas n° 1 : une famille de cinq personnes à Cotonou
+## Cas n° 1 : la famille Martin, cinq personnes et un budget serré
 
-*Deux adultes, trois enfants de 6, 10 et 14 ans. Budget alimentaire visé : environ 28 000 FCFA par semaine (environ 43 €), soit environ 800 FCFA par personne et par jour.*
+*Nadia et Marc, leurs enfants Léa (16 ans) et Noah (11 ans), et grand-mère Rose (67 ans). Le salaire tombe le 30, et les fins de mois sont difficiles.*
 
 ### Le panier de la semaine
 
-| Catégorie | Produits et quantités (prix indicatifs) | Coût |
-|---|---|---|
-| **Céréales et tubercules** | Maïs 7 kg (1 750), riz 4 kg (2 400), gari 2 kg (1 000), igname 5 kg (2 000) | 7 150 FCFA |
-| **Légumineuses et oléagineux** | Niébé 2 kg (1 600), soja 1 kg (500), arachides 1 kg (1 000) | 3 100 FCFA |
-| **Protéines animales** | Petits poissons séchés 500 g (1 750), poisson frais 2 kg (3 000), œufs 15 (1 500) | 6 250 FCFA |
-| **Légumes** | Tomates 3 kg (1 500), oignons 1,5 kg (750), feuilles 7 bottes (700), gombo 1 kg (500), autres légumes (1 000), piment, ail, gingembre (500) | 4 950 FCFA |
-| **Fruits** | Fruits de saison : oranges, bananes, papaye ou mangues (3 500) | 3 500 FCFA |
-| **Produits laitiers** | Lait caillé ou yaourt nature, 4 pots (1 000) | 1 000 FCFA |
-| **Matières grasses et divers** | Huile 1 L (1 300), sel iodé, un peu de sucre, épices (850) | 2 150 FCFA |
-| **Total** | | **≈ 28 100 FCFA** |
+| Catégorie | Produits et quantités |
+|---|---|
+| **Céréales et féculents** | Riz 3 kg, flocons d'avoine 1 kg, pâtes 1 kg, pain complet 4 pains, pommes de terre 4 kg |
+| **Légumineuses et oléagineux** | Lentilles 1 kg, haricots secs ou en conserve 1,5 kg, pois chiches 500 g, arachides non salées 500 g |
+| **Protéines animales** | Œufs 18, sardines ou maquereau 4 boîtes, poulet entier 1,5 kg, poisson surgelé 600 g |
+| **Produits laitiers** | Lait 5 L, yaourts nature 16 |
+| **Légumes** | Légumes frais de saison 7 kg (carottes, chou, oignons, tomates, courgettes, feuilles vertes), légumes surgelés 2 kg, tomates en conserve 4 boîtes, ail, gingembre |
+| **Fruits** | Fruits de saison 7 kg (bananes, pommes, agrumes ou mangues selon la région) |
+| **Matières grasses et divers** | Huile végétale 1 L, sel iodé, épices, un peu de sucre |
 
 ### Une journée type
 
-- **Petit-déjeuner** : bouillie de maïs enrichie à la farine de soja et à la pâte d'arachide, banane.
-- **Déjeuner** : pâte de maïs, sauce gombo aux petits poissons et aux feuilles.
-- **Goûter des enfants** : orange ou arachides grillées.
-- **Dîner** : riz-haricot (watché), sauce tomate légère, crudités ; papaye.
+- **Petit-déjeuner** : porridge d'avoine au lait et à la banane, ou pain complet et œuf.
+- **Déjeuner** : riz et haricots rouges, sauce tomate légère, carottes râpées.
+- **Goûter** : un fruit ou une poignée d'arachides.
+- **Dîner** : soupe de lentilles et de légumes, pain complet ; yaourt nature.
 
 ### Les choix qui font la différence
 
-- Le **soja** et le **niébé** fournissent l'essentiel des protéines pour un coût minimal ; le soja moulu enrichit les bouillies des enfants.
-- Les **petits poissons séchés**, écrasés dans les sauces, apportent calcium, fer et zinc à toute la famille.
-- Le **poisson frais** est réservé à deux ou trois repas, et les **œufs** aux petits-déjeuners et aux dîners rapides.
+- Les **légumineuses** fournissent l'essentiel des protéines pour un coût minimal, au moins une fois par jour.
+- Le **poulet entier** est partagé en trois repas, et sa carcasse donne un bouillon pour la soupe.
+- Les **sardines en boîte** et les **œufs** apportent oméga-3, calcium, vitamine D et vitamine B12 à petit prix.
 - **Aucune boisson sucrée** ni biscuit dans le panier : les fruits de saison les remplacent.
 
-> **💰 Petit budget : la version serrée, autour de 20 000 FCFA**
+> **💰 Petit budget : la version encore plus serrée**
 >
-> Si le budget est plus serré, on peut **réduire le poisson frais** au profit des petits poissons séchés, **remplacer une partie des œufs** par du tofu maison, **privilégier les céréales locales** au riz et **acheter les fruits les moins chers du moment**. L'équilibre reste assuré tant qu'il y a chaque jour une légumineuse, des feuilles, un peu de poisson et un fruit.
+> Si le budget se resserre encore, on peut **remplacer le poulet** par des œufs et des légumineuses supplémentaires, **acheter davantage de légumes surgelés** et de conserves, **choisir les fruits les moins chers du moment**, et **cuire le riz et les légumineuses en grande quantité** pour économiser l'énergie. L'équilibre reste assuré tant qu'il y a chaque jour une légumineuse, des légumes, une source de protéines animales en petite quantité et un fruit.
 
-## Cas n° 2 : un étudiant à Lomé
+## Cas n° 2 : un étudiant sans réfrigérateur
 
-*Kossi, 21 ans, étudiant à l'université de Lomé, partage un logement avec un réchaud à gaz et pas de réfrigérateur. Budget visé : environ 8 500 FCFA par semaine (environ 13 €), soit environ 1 200 FCFA par jour.*
+*Malik, 21 ans, étudiant, partage un logement avec un simple réchaud et pas de réfrigérateur. Son budget alimentaire est très limité.*
 
 ### Le panier de la semaine
 
-| Catégorie | Produits et quantités (prix indicatifs) | Coût |
-|---|---|---|
-| **Céréales** | Riz 1,5 kg (900), farine de maïs 2 kg (500), gari 1 kg (500) | 1 900 FCFA |
-| **Légumineuses et oléagineux** | Niébé 1 kg (800), arachides 250 g (250), tofu, 5 morceaux (500) | 1 550 FCFA |
-| **Protéines animales** | Œufs 6 (600), sardines, 2 boîtes (1 000), petits poissons séchés 100 g (400) | 2 000 FCFA |
-| **Légumes** | Tomates, oignons, piment (1 000), feuilles, 3 bottes (300) | 1 300 FCFA |
-| **Fruits** | Bananes, oranges ou mangues de saison (1 200) | 1 200 FCFA |
-| **Divers** | Huile 25 cl (350) | 350 FCFA |
-| **Total** | | **≈ 8 300 FCFA** |
+| Catégorie | Produits et quantités |
+|---|---|
+| **Céréales** | Riz 1,5 kg, flocons d'avoine 500 g, pain complet 2 pains |
+| **Légumineuses et oléagineux** | Lentilles 1 kg, pois chiches en conserve 2 boîtes, arachides 250 g |
+| **Protéines animales** | Œufs 6, sardines 3 boîtes, lait UHT ou en poudre |
+| **Légumes** | Tomates, oignons, carottes et chou (2 à 3 kg, achetés en deux fois), tomates en conserve 2 boîtes |
+| **Fruits** | Bananes, pommes ou agrumes de saison (2 à 3 kg) |
+| **Divers** | Huile 25 cl, épices, sel iodé |
 
 ### Une journée type
 
-- **Matin** : bouillie de maïs avec une cuillère de pâte d'arachide, ou gari trempé avec des arachides et une banane.
-- **Midi** (cuisine de rue) : haricots et gari avec sauce tomate et un peu de poisson, ou sauce feuilles et pâte, de préférence chez une vendeuse dont la cuisine est propre (→ chapitre 56).
-- **Soir** : riz, sauce tomate aux sardines et aux feuilles.
+- **Matin** : flocons d'avoine trempés dans le lait, avec une banane et quelques arachides.
+- **Midi** (restaurant universitaire ou cuisine de rue) : un plat de légumineuses ou une soupe avec du pain, choisi chez un vendeur dont la cuisine est propre (→ chapitre 56).
+- **Soir** : riz, sauce tomate aux sardines et aux légumes.
 
 ### Les choix qui font la différence
 
-- **Sans réfrigérateur**, Kossi cuisine de petites quantités, mise sur les produits secs (gari, niébé, arachides, petits poissons) et les conserves (sardines), et achète les légumes tous les deux ou trois jours.
-- Il cuit une grande quantité de **niébé** le dimanche, qu'il fait bouillir chaque jour pour le conserver deux ou trois jours.
-- Il a remplacé les **sachets de jus** et les **biscuits** par de l'eau et des fruits, ce qui a libéré près du quart de son budget.
+- **Sans réfrigérateur**, Malik cuisine de petites quantités, mise sur les produits secs (riz, lentilles, avoine, arachides) et les conserves (sardines, pois chiches, tomates), et achète les légumes frais deux fois par semaine.
+- Il prépare une grande casserole de **lentilles** qu'il fait bouillir chaque jour pour la conserver deux jours, et choisit des légumes qui se gardent bien à température ambiante (carottes, chou, oignons).
+- Il a remplacé les **sodas**, les **boissons énergisantes** et les **biscuits** par de l'eau et des fruits, ce qui a libéré près du quart de son budget.
 
-## Cas n° 3 : une famille de quatre personnes en France ou en Belgique
+## Cas n° 3 : une famille de quatre personnes en ville
 
-*Deux adultes, deux enfants de 8 et 12 ans. Budget visé : environ 120 € par semaine, soit environ 4,30 € par personne et par jour.*
+*Deux adultes qui travaillent à temps plein, deux enfants de 8 et 12 ans qui déjeunent à la cantine en semaine. Peu de temps pour cuisiner.*
 
 ### Le panier de la semaine
 
-| Catégorie | Produits et quantités (prix indicatifs) | Coût |
-|---|---|---|
-| **Céréales et féculents** | Flocons d'avoine 1 kg (1,50), pain complet ×4 (7,20), riz 2 kg (3,50), pâtes complètes 1 kg (1,80), pommes de terre 5 kg (5,00) | 19,00 € |
-| **Légumineuses et oléagineux** | Lentilles 1 kg (2,50), pois chiches secs 1 kg (2,50), haricots rouges, 2 conserves (2,00), arachides 500 g (3,50) | 10,50 € |
-| **Protéines animales** | Œufs ×18 (5,40), sardines ou maquereau, 4 boîtes (6,00), poulet entier 1,8 kg (12,60), poisson blanc surgelé 1 kg (8,00) | 32,00 € |
-| **Produits laitiers** | Lait 4 L (4,40), yaourts nature ×16 (4,00), fromage 300 g (3,50) | 11,90 € |
-| **Légumes** | Légumes frais de saison 8 kg (16,00), légumes surgelés 2 kg (5,00), tomates en conserve ×3 (3,00), oignons, ail, épices (3,00) | 27,00 € |
-| **Fruits** | Fruits de saison 7 kg (15,40) | 15,40 € |
-| **Matières grasses** | Huile de colza 1 L (2,50), huile d'olive 50 cl (4,50) | 7,00 € |
-| **Total** | | **≈ 123 €** |
+| Catégorie | Produits et quantités |
+|---|---|
+| **Céréales et féculents** | Flocons d'avoine 1 kg, pain complet 4 pains, riz 2 kg, pâtes complètes 1 kg, pommes de terre 5 kg |
+| **Légumineuses et oléagineux** | Lentilles 1 kg, pois chiches secs 1 kg, haricots rouges 2 boîtes, arachides 500 g |
+| **Protéines animales** | Œufs 18, sardines ou maquereau 4 boîtes, poulet entier 1,8 kg, poisson blanc surgelé 1 kg |
+| **Produits laitiers** | Lait 4 L, yaourts nature 16, fromage 300 g |
+| **Légumes** | Légumes frais de saison 8 kg, légumes surgelés 2 kg, tomates en conserve 3 boîtes, oignons, ail, épices |
+| **Fruits** | Fruits de saison 7 kg |
+| **Matières grasses** | Huile de colza ou de soja 1 L, huile d'olive 50 cl |
 
 ### Une journée type
 
 - **Petit-déjeuner** : porridge d'avoine au lait, banane et graines, ou pain complet, œuf et fruit.
-- **Déjeuner** (à la cantine pour les enfants) : poulet rôti, pommes de terre au four, haricots verts ; yaourt nature.
+- **Déjeuner** (à la cantine pour les enfants, boîte préparée la veille pour les parents) : poulet rôti, pommes de terre au four, haricots verts ; yaourt nature.
 - **Goûter** : pomme et quelques arachides.
-- **Dîner** : soupe de légumes et de lentilles, pain complet, fromage ; clémentine.
+- **Dîner** : curry de pois chiches, épinards et patate douce, riz ; clémentine.
 
 ### Les choix qui font la différence
 
-- Le **poulet entier** coûte moins cher au kilo que les morceaux, et sa carcasse fait un bouillon pour la soupe.
+- Les **bases préparées le dimanche** (légumineuses cuites, sauce tomate, céréale, légumes coupés) permettent de servir un dîner en 15 minutes (→ chapitre 44).
 - Les **légumineuses** apparaissent au moins trois fois dans la semaine.
 - Les **légumes surgelés** et **en conserve** complètent les légumes frais de saison, sans gaspillage.
-- Les **sodas**, **jus**, **biscuits** et **céréales sucrées** ont disparu du caddie, ce qui représente souvent 15 à 25 € par semaine pour une famille.
+- Les **sodas**, **jus**, **biscuits** et **céréales sucrées** ont disparu du chariot : pour une famille, ils représentent souvent **un cinquième, voire un quart**, du budget des courses.
 
-## Cas n° 4 : une personne seule en Europe
+## Cas n° 4 : une personne seule avec un petit budget
 
-*Sènan, 24 ans, étudiant à Lyon. Budget : 40 € par semaine.*
+*Samuel, 24 ans, le cousin de Marc, étudiant à l'étranger. Il cuisine dans une petite kitchenette, avec un réfrigérateur partagé.*
 
 ### Le panier de la semaine
 
-| Catégorie | Produits et quantités (prix indicatifs) | Coût |
-|---|---|---|
-| **Céréales** | Flocons d'avoine 500 g (0,80), pain complet ×1 (1,80), riz 1 kg (1,80), pâtes complètes 500 g (0,90) | 5,30 € |
-| **Légumineuses et oléagineux** | Lentilles 500 g (1,30), pois chiches, 2 conserves (1,80), arachides 250 g (1,50) | 4,60 € |
-| **Protéines animales** | Œufs ×12 (3,60), sardines, 2 boîtes (2,60), cuisses de poulet 600 g (3,00) | 9,20 € |
-| **Produits laitiers** | Yaourts nature ×8 (1,60), lait 1 L (1,10) | 2,70 € |
-| **Légumes** | Carottes 1 kg (1,30), oignons 1 kg (1,50), chou (1,50), courgettes ou tomates (2,00), épinards surgelés 1 kg (2,00), tomates concassées ×2 (1,80) | 10,10 € |
-| **Fruits** | Bananes, pommes, oranges (6,00) | 6,00 € |
-| **Divers** | Huile, épices, sel iodé (part de la semaine) | 1,50 € |
-| **Total** | | **≈ 39,40 €** |
+| Catégorie | Produits et quantités |
+|---|---|
+| **Céréales** | Flocons d'avoine 500 g, pain complet 1 pain, riz 1 kg, pâtes complètes 500 g |
+| **Légumineuses et oléagineux** | Lentilles 500 g, pois chiches 2 boîtes, arachides 250 g |
+| **Protéines animales** | Œufs 12, sardines 2 boîtes, cuisses de poulet 600 g |
+| **Produits laitiers** | Yaourts nature 8, lait 1 L |
+| **Légumes** | Carottes 1 kg, oignons 1 kg, un chou, courgettes ou tomates, épinards surgelés 1 kg, tomates concassées 2 boîtes |
+| **Fruits** | Bananes, pommes, oranges (environ 2,5 kg) |
+| **Divers** | Huile, épices, sel iodé |
 
 ### Une journée type
 
 - **Petit-déjeuner** : porridge d'avoine, banane et quelques arachides.
-- **Déjeuner** : au restaurant universitaire, qui propose un repas complet à tarif social, souvent moins cher qu'un sandwich ; ou une boîte préparée la veille : riz, lentilles, épinards et sauce tomate.
+- **Déjeuner** : au restaurant universitaire, qui propose souvent un repas complet à tarif réduit, moins cher qu'un sandwich ; ou une boîte préparée la veille : riz, lentilles, épinards et sauce tomate.
 - **Collation** : yaourt nature et pomme.
 - **Dîner** : omelette aux épinards, pâtes complètes, carottes râpées.
 
 ### Les choix qui font la différence
 
-- Sènan cuisine **une grande casserole de lentilles** et **une sauce tomate** le dimanche, pour trois ou quatre repas.
-- Il complète ses courses à l'**épicerie africaine** du quartier, une fois par mois, pour le gari, le fonio et le gombo surgelé, qu'il achète en grand format avec deux amis.
+- Samuel cuisine **une grande casserole de lentilles** et **une sauce tomate** le dimanche, pour trois ou quatre repas.
+- Il fait le tour des **épiceries du quartier**, asiatiques, orientales, africaines ou latino-américaines, où il trouve légumineuses, riz, épices et légumes en grand format, qu'il partage avec deux amis.
 - En supprimant sodas, boissons énergisantes et biscuits, il a **libéré environ la moitié de son budget** pour les légumes, les fruits et les protéines (→ chapitre 41).
+
+## Où va l'argent ?
+
+Dans ces quatre paniers, la répartition des dépenses se ressemble, quel que soit le pays. En ordre de grandeur :
+
+| Poste | Part du budget |
+|---|---|
+| Légumes et fruits | Environ un tiers |
+| Protéines animales (œufs, poisson, volaille, laitages) | Environ un quart à un tiers |
+| Céréales et féculents | Environ un cinquième |
+| Légumineuses et oléagineux | Environ un dixième |
+| Matières grasses, épices et divers | Moins d'un dixième |
+
+*Repères indicatifs, qui varient selon les prix locaux. Les légumineuses fournissent une grande partie des protéines pour une petite part du budget.*
 
 ## Les leçons communes
 
 Malgré des contextes très différents, les quatre foyers appliquent les mêmes principes :
 
 1. **Les légumineuses** sont la base des protéines, complétées par de petites quantités de poisson, d'œufs ou de viande.
-2. **Les céréales et tubercules locaux ou de base** remplacent les produits transformés.
+2. **Les céréales et féculents de base** remplacent les produits transformés.
 3. **Les légumes de saison, surgelés ou en conserve** sont présents à chaque repas principal.
 4. **Les fruits de saison** remplacent les biscuits et les boissons sucrées.
 5. **La cuisine maison**, préparée à l'avance, réduit le coût et le recours aux plats tout prêts.
@@ -141,11 +151,11 @@ Malgré des contextes très différents, les quatre foyers appliquent les mêmes
 
 ### L'essentiel à retenir
 
-- Une famille de cinq personnes à Cotonou peut manger équilibré pour environ **28 000 FCFA par semaine**, et environ **20 000 FCFA** en version serrée.
-- Un étudiant à Lomé, même **sans réfrigérateur**, peut bien manger pour environ **8 500 FCFA par semaine** en misant sur les produits secs, les conserves et des achats fréquents de légumes.
-- En Europe, une famille de quatre personnes peut manger sainement pour environ **120 € par semaine**, et une personne seule pour **40 €**.
+- Une **famille nombreuse** peut manger équilibré avec un budget serré en misant sur les légumineuses, un poulet entier partagé, les sardines, les œufs, les légumes de saison et les fruits.
+- Un **étudiant sans réfrigérateur** peut bien manger en choisissant des produits secs, des conserves et des légumes qui se gardent, achetés deux fois par semaine.
+- Une **famille pressée** gagne du temps et de l'argent en préparant les bases de la semaine le dimanche.
 - Dans tous les cas, **légumineuses, céréales de base, légumes et fruits de saison** forment la base, et la **suppression des boissons sucrées et des snacks** libère une part importante du budget.
-- Ces chiffres sont **indicatifs** : faites votre propre calcul avec vos prix.
+- Les paniers sont donnés en quantités : **faites votre propre calcul** avec vos prix.
 
 ### 3 conseils pour passer à l'action
 

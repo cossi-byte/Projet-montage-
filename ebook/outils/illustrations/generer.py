@@ -51,11 +51,11 @@ def fig_plat_unique():
           f'<ellipse cx="{px - 20:.0f}" cy="{py - 22:.0f}" rx="24" ry="14" fill="#FFFFFF" fill-opacity="0.75"/>']
     fx, fy = cx + 0.36 * r, cy + 0.38 * r
     s.append(poisson_entier(fx, fy, -25, 1.3, "pu-ps"))
-    s += [etiquette(px, py + pr + 34, "Pâte", "un quart : un poing", 178, CORAIL_F),
-          etiquette(cx + 0.36 * r, cy - 0.36 * r, "Sauce aux feuilles", "la moitié", 196),
+    s += [etiquette(px, py + pr + 34, "Féculent", "un quart : un poing", 178, CORAIL_F),
+          etiquette(cx + 0.36 * r, cy - 0.36 * r, "Légumes en sauce", "la moitié", 196),
           etiquette(fx - 6, fy + 76, "Poisson", "un quart", 140, BLEU),
           verre_cote(600, 90), T(631, 238, "De l’eau", 16, 700, "middle"),
-          mangue(640, 352, "pu-mg"), T(640, 420, "Une mangue", 16, 700, "middle"), T(640, 440, "en dessert", 14, 400, "middle", GRIS)]
+          mangue(640, 352, "pu-mg"), T(640, 420, "Un fruit", 16, 700, "middle"), T(640, 440, "en dessert", 14, 400, "middle", GRIS)]
     ecrire("plat-unique", s)
 
 

@@ -87,7 +87,7 @@
 53. Commencer petit : la science des habitudes
 54. Changer sans frustration
 55. Lire les étiquettes alimentaires
-56. Restaurant, maquis, cantine et cuisine de rue
+56. Restaurant, cantine et cuisine de rue
 57. Chaque âge son assiette
 58. Tenir dans la durée : erreurs à éviter et fausses promesses
 59. Le programme de 30 jours

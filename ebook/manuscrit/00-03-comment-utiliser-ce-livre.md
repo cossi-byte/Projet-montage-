@@ -24,7 +24,7 @@ Au fil des chapitres, six types d'encadrés vous aident à repérer l'informatio
 - **🍳 En cuisine** : un geste, une technique ou une astuce de préparation ;
 - **💰 Petit budget** : comment obtenir le même bénéfice en dépensant moins ;
 - **⚠️ Précautions** : les situations où il faut être prudent ou demander un avis médical ;
-- **🌍 Ici et ailleurs** : les équivalents entre l'Afrique de l'Ouest, l'Europe et le reste du monde.
+- **🌍 Dans le monde** : les équivalents d'une cuisine et d'une région du monde à l'autre.
 
 ## La fin de chaque chapitre
 
@@ -36,9 +36,9 @@ Chaque chapitre se termine par trois rubriques qui permettent de passer de la le
 
 Ne cherchez pas à tout appliquer en même temps. Une action par jour suffit. Le programme de 30 jours du chapitre 59 vous propose un ordre de progression.
 
-## La famille Amoussou
+## La famille Martin
 
-Chaque partie s'ouvre sur une courte scène de la vie d'une famille imaginaire. À Lomé vivent **Afi**, 40 ans, comptable ; son mari **Codjo**, 45 ans, originaire de Cotonou, qui travaille dans le transport ; leurs enfants **Elom**, 16 ans, et **Yao**, 11 ans ; et **Mama Ablavi**, 67 ans, la mère d'Afi. À Lyon, en France, **Sènan**, 24 ans, le cousin de Codjo, termine ses études avec un petit budget. Leurs questions sont sans doute aussi les vôtres.
+Chaque partie s'ouvre sur une courte scène de la vie d'une famille imaginaire, qui pourrait vivre dans n'importe quelle grande ville du monde : **Nadia**, 40 ans, comptable ; son mari **Marc**, 45 ans, qui travaille dans le transport ; leurs enfants **Léa**, 16 ans, et **Noah**, 11 ans ; et **grand-mère Rose**, 67 ans, la mère de Nadia, qui vit avec eux. Loin de là, à l'étranger, **Samuel**, 24 ans, le cousin de Marc, termine ses études avec un petit budget. Leurs questions sont sans doute aussi les vôtres.
 
 ## Les renvois
 
@@ -62,4 +62,4 @@ Les chiffres et les affirmations importantes renvoient à des notes numérotées
 - **Vous avez un budget serré** : allez directement à la partie 6.
 - **Un proche est diabétique ou hypertendu** : lisez le chapitre 24 (connaître ses chiffres), puis les chapitres 25 et 26.
 - **Vous cherchez des idées de repas** : rendez-vous dans la partie 7 et ses 37 recettes.
-- **Vous vivez en Europe** : repérez les encadrés 🌍 *Ici et ailleurs* et le menu « Europe et diaspora » du chapitre 52.
+- **Vous vivez seul ou avec un petit budget** : repérez les encadrés 💰 *Budget malin* et la semaine « solo petit budget » du chapitre 52.

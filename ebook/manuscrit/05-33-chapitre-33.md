@@ -1,6 +1,6 @@
 # Chapitre 33 — Le sel et le cube : réapprendre le goût
 
-> Dans beaucoup de cuisines d'Afrique de l'Ouest, une sauce sans cube semble impensable. Le cube est pratique, bon marché, il donne du goût en un instant. Mais il est aussi, avec le sel de cuisine, l'une des premières sources de sel de nos assiettes. Bonne nouvelle : le goût du salé s'éduque, et on peut cuisiner des sauces savoureuses avec beaucoup moins de sel.
+> De l'Afrique à l'Amérique latine, de l'Asie à l'Europe, des milliards de cuisiniers ne conçoivent plus une sauce ou une soupe sans cube de bouillon, sauce soja ou assaisonnement en poudre. C'est pratique, bon marché, et cela donne du goût en un instant. Mais avec le sel de cuisine, le pain et les produits industriels, c'est aussi l'une des premières sources de sel de nos assiettes. Bonne nouvelle : le goût du salé s'éduque, et on peut cuisiner des sauces savoureuses avec beaucoup moins de sel.
 
 ## Pourquoi c'est un problème
 
@@ -25,8 +25,8 @@ Ces 5 g comprennent **tout le sel** de la journée : celui que l'on ajoute en cu
 | **Cube ou tablette de bouillon** | Environ la moitié de son poids en sel : un cube de 4 g contient environ 2 g de sel, soit près de la moitié du repère quotidien | Vérifiez l'étiquette : la teneur varie selon les marques et les formats |
 | **Bouillons en poudre, assaisonnements « tout-en-un »** | Souvent très salés | Même remarque |
 | **Sel de cuisine ajouté** | Une pincée pèse environ 0,5 g ; une cuillère à café rase, environ 5 g | Mesurez au lieu de verser directement |
-| **Poissons salés, séchés, fumés, fermentés** (lanhouin, poisson salé, crevettes séchées) | Très variable, souvent très élevé | Utilisez-les comme condiment, en petite quantité |
-| **Pain** | Environ 1,5 g de sel pour 100 g, soit près de 4 g pour une baguette | Une source importante en Europe et dans les villes d'Afrique |
+| **Poissons et condiments salés, séchés, fumés ou fermentés** (morue salée, anchois, crevettes séchées, sauce de poisson, sauce soja) | Très variable, souvent très élevé | Utilisez-les comme condiment, en petite quantité |
+| **Pain** | Environ 1,5 g de sel pour 100 g, soit près de 4 g pour une baguette | Une source importante dans tous les pays où l'on mange beaucoup de pain |
 | **Conserves, charcuteries, fromages** | Souvent élevé | Rincez les légumes et légumineuses en conserve |
 | **Snacks salés, chips, biscuits apéritifs, nouilles instantanées** | Élevé | Le sachet d'assaisonnement des nouilles instantanées est particulièrement salé |
 | **Sauces industrielles** (soja, ketchup, moutarde, mayonnaise) | Élevé à très élevé | Une cuillère à soupe de sauce soja apporte plus de 2 g de sel |
@@ -48,9 +48,9 @@ La préférence pour le salé n'est pas fixée à vie. Les récepteurs du goût 
 
 **Remplacer le cube, pas le goût.** Le cube apporte du sel, de l'umami (la saveur « bouillon ») et des arômes. On peut recréer ces saveurs autrement :
 
-- **les aromates frais** : oignon, ail, gingembre, échalote, poireau, céleri, persil, basilic africain (*tchiayo*), feuilles de laurier, citronnelle ;
-- **les épices** : piment, poivre, poivre de Guinée (*atakoun*), poivre de Selim, clou de girofle, muscade, *soumbala* ou *afitin* (en petite quantité), curcuma, cumin ;
-- **les ingrédients riches en umami** : tomate concentrée ou tomate bien réduite, champignons, petits poissons séchés moulus ou crevettes séchées (en petite quantité, car ils sont salés), pâte d'arachide, oignon caramélisé ;
+- **les aromates frais** : oignon, ail, gingembre, échalote, poireau, céleri, persil, coriandre, basilic, thym, feuilles de laurier, citronnelle ;
+- **les épices** : piment, poivre, paprika doux ou fumé, cumin, coriandre en graines, curcuma, gingembre en poudre, clou de girofle, muscade, cannelle, mélanges d'épices sans sel (curry, garam masala, ras-el-hanout, zaatar, herbes de Provence) ;
+- **les ingrédients riches en umami** : tomate concentrée ou tomate bien réduite, champignons (frais ou séchés), parmesan ou petits poissons séchés (en petite quantité, car ils sont salés), algues, levure nutritionnelle, oignon caramélisé ;
 - **l'acidité** : un filet de citron ou de citron vert en fin de cuisson réveille les saveurs et réduit le besoin de sel ;
 - **un mélange aromatique maison**, à préparer à l'avance (→ recette au chapitre 47).
 
@@ -67,7 +67,7 @@ La préférence pour le salé n'est pas fixée à vie. Les récepteurs du goût 
 - **Rincer** les légumineuses et les légumes en conserve, et faire tremper les poissons salés avant de les cuisiner.
 - **Choisir des produits moins salés** en comparant les étiquettes (→ chapitre 55).
 - **Limiter les nouilles instantanées**, ou n'utiliser qu'une partie du sachet d'assaisonnement.
-- **Demander moins de sel** au restaurant ou au maquis.
+- **Demander moins de sel** au restaurant ou chez le traiteur.
 
 > **⚠️ Précautions : gardez le sel iodé**
 >

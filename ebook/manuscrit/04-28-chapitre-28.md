@@ -1,12 +1,12 @@
 # Chapitre 28 — Le surpoids et l'obésité
 
-> En une génération, le nombre de personnes vivant avec une obésité a plus que doublé dans le monde. Dans les villes d'Afrique de l'Ouest, il n'est plus rare de voir, dans une même famille, un enfant trop maigre et un adulte en obésité. Ce chapitre parle du poids sans jugement : l'obésité n'est ni une faute, ni un manque de volonté. C'est une maladie aux causes multiples, sur laquelle on peut agir.
+> En une génération, le nombre de personnes vivant avec une obésité a plus que doublé dans le monde. Dans de nombreuses villes du monde, il n'est plus rare de voir, dans une même famille, un enfant trop maigre et un adulte en obésité. Ce chapitre parle du poids sans jugement : l'obésité n'est ni une faute, ni un manque de volonté. C'est une maladie aux causes multiples, sur laquelle on peut agir.
 
 ## Comprendre la maladie
 
 Le **surpoids** et l'**obésité** sont définis par un excès de masse grasse qui présente un risque pour la santé. On les repère par l'**IMC** (surpoids à partir de 25, obésité à partir de 30) et par le **tour de taille** (→ chapitre 24).
 
-Selon l'OMS, en 2022, **2,5 milliards** d'adultes étaient en surpoids dans le monde, dont **890 millions** en obésité, soit un adulte sur huit. Chez les enfants et les adolescents de 5 à 19 ans, la proportion de jeunes en obésité a été multipliée par quatre depuis 1990[^c28-1]. L'Afrique connaît une augmentation rapide, en particulier dans les villes et chez les femmes, alors que la dénutrition y persiste : c'est le **double fardeau de la malnutrition** (→ chapitre 1).
+Selon l'OMS, en 2022, **2,5 milliards** d'adultes étaient en surpoids dans le monde, dont **890 millions** en obésité, soit un adulte sur huit. Chez les enfants et les adolescents de 5 à 19 ans, la proportion de jeunes en obésité a été multipliée par quatre depuis 1990[^c28-1]. Les pays à revenu faible ou intermédiaire connaissent une augmentation rapide, en particulier dans les villes et chez les femmes, alors que la dénutrition y persiste : c'est le **double fardeau de la malnutrition** (→ chapitre 1).
 
 L'excès de graisse, surtout abdominale, augmente le risque de **diabète de type 2**, d'**hypertension**, de **maladies cardiovasculaires**, de **stéatose du foie**, de **plusieurs cancers**, d'**arthrose** du genou, d'**apnées du sommeil** et de complications pendant la grossesse.
 
@@ -26,9 +26,9 @@ Le principe de base est connu : on prend du poids quand les **apports d'énergie
 
 C'est pourquoi l'obésité ne se résume jamais à « manger trop et bouger pas assez ». Culpabiliser les personnes concernées est injuste et contre-productif : la **stigmatisation** liée au poids augmente le stress, fait fuir les consultations et favorise les prises alimentaires émotionnelles.
 
-> **🌍 Ici et ailleurs : les rondeurs, la beauté et la santé**
+> **🌍 Dans le monde : les normes de beauté et la santé**
 >
-> Dans de nombreuses cultures d'Afrique de l'Ouest, les rondeurs ont longtemps été associées à la **prospérité**, à la **beauté** et à la **bonne santé** : une femme « bien en chair » montrait qu'elle était bien nourrie, et un homme au ventre rond, qu'il avait réussi. À l'inverse, la minceur peut être associée à la maladie, notamment depuis l'épidémie de VIH, ou à la pauvreté. Ces représentations méritent le respect, et il ne s'agit pas d'imposer un idéal de minceur venu d'ailleurs. Mais il faut savoir que la graisse **abdominale** est un risque réel pour la santé, quelles que soient les normes de beauté. L'objectif n'est pas d'être mince : c'est d'avoir un **tour de taille** qui protège le cœur, les vaisseaux et le pancréas.
+> Les normes de beauté varient beaucoup d'une culture et d'une époque à l'autre. Dans de nombreuses sociétés, en Afrique, dans les îles du Pacifique, au Moyen-Orient ou dans l'Europe d'autrefois, les rondeurs ont longtemps été associées à la **prospérité**, à la **beauté** et à la **bonne santé**, et la minceur à la maladie ou à la pauvreté. Ailleurs, à l'inverse, la pression vers une minceur extrême pousse à des régimes dangereux et à des troubles du comportement alimentaire. Aucune de ces normes n'est un critère de santé, et il ne s'agit pas d'imposer un idéal de minceur. Mais il faut savoir que la graisse **abdominale** est un risque réel pour la santé, quelles que soient les normes de beauté. L'objectif n'est pas d'être mince : c'est d'avoir un **tour de taille** qui protège le cœur, les vaisseaux et le pancréas.
 
 ## Ce que l'alimentation peut faire
 
@@ -60,7 +60,7 @@ L'activité physique seule fait perdre relativement peu de poids, mais elle est 
 
 ## L'obésité de l'enfant
 
-L'obésité de l'enfant progresse dans les villes d'Afrique de l'Ouest, avec les boissons sucrées, les biscuits, les snacks vendus à la sortie de l'école, les écrans et la diminution des jeux en plein air. Un enfant en obésité a un risque élevé de le rester à l'âge adulte.
+L'obésité de l'enfant progresse dans le monde entier, avec les boissons sucrées, les biscuits, les snacks vendus à la sortie de l'école, les écrans et la diminution des jeux en plein air. Un enfant en obésité a un risque élevé de le rester à l'âge adulte.
 
 Chez l'enfant, on ne parle pas de « régime ». Il s'agit de changer les habitudes de **toute la famille** : de l'eau plutôt que des sodas, des fruits plutôt que des biscuits, des repas pris ensemble, moins d'écrans, plus de jeux actifs, un sommeil suffisant. Ne stigmatisez jamais un enfant à cause de son poids. Parlez-en à un professionnel de santé, qui utilisera les **courbes de croissance**.
 

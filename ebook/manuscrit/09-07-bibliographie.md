@@ -7,7 +7,6 @@ Cette bibliographie rassemble les sources citées en notes tout au long du livre
 - Fédération internationale du diabète (International Diabetes Federation), *IDF Diabetes Atlas*, 11ᵉ édition, Bruxelles, 2025.
 - GBD 2017 Diet Collaborators, « Health effects of dietary risks in 195 countries, 1990–2017: a systematic analysis for the Global Burden of Disease Study 2017 », *The Lancet*, 2019, 393 : 1958-1972.
 - Organisation mondiale de la Santé, *Global report on hypertension: the race against a silent killer*, Genève, 2023.
-- Houinato D. et al., « Prévalence de l'hypertension artérielle et facteurs de risque associés au Bénin », *Revue d'Épidémiologie et de Santé Publique*, 2012, 60(2) : 95-102.
 - Organisation mondiale de la Santé, *Noncommunicable diseases*, fiche d'information, mise à jour du 25 septembre 2025.
 
 ## Partie 1 — Comprendre
@@ -157,5 +156,5 @@ Les recettes et les menus de la partie 7 s'appuient sur les sources des parties 
 ## Tables de composition des aliments (annexe A)
 
 - Anses, *Table de composition nutritionnelle des aliments Ciqual*, Maisons-Alfort, version 2020 et mises à jour.
-- FAO/INFOODS, Vincent A. et al., *FAO/INFOODS Table de composition des aliments pour l'Afrique de l'Ouest (2019)*, Rome, FAO, 2020.
+- FAO/INFOODS, *International Network of Food Data Systems* : tables internationales et régionales de composition des aliments, Rome, FAO, mises à jour régulières.
 - US Department of Agriculture, Agricultural Research Service, *FoodData Central*, Beltsville, mises à jour régulières.

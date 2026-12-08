@@ -18,7 +18,7 @@ Le **système digestif** comprend le tube digestif, de la bouche à l'anus, et d
 - Il **entraîne le système immunitaire** dès la naissance.
 - Il **communique avec le cerveau** par l'intermédiaire de nerfs et de substances chimiques. C'est ce qu'on appelle l'axe intestin-cerveau, un domaine de recherche très actif (●○○).
 
-Un microbiote **diversifié**, composé de nombreuses espèces différentes, est généralement associé à une meilleure santé (●●○). Les populations qui ont une alimentation traditionnelle très riche en fibres, notamment en Afrique, ont souvent un microbiote plus diversifié que les populations urbaines des pays industrialisés.
+Un microbiote **diversifié**, composé de nombreuses espèces différentes, est généralement associé à une meilleure santé (●●○). Les populations qui ont une alimentation traditionnelle très riche en fibres, en Afrique, en Amérique du Sud ou en Asie, ont souvent un microbiote plus diversifié que les populations urbaines des pays industrialisés.
 
 ## Nourrir son microbiote
 
@@ -30,15 +30,16 @@ Un microbiote **diversifié**, composé de nombreuses espèces différentes, est
 >
 > Dans un essai mené à l'université Stanford, des volontaires ont augmenté pendant dix semaines leur consommation d'aliments fermentés (yaourt, kéfir, légumes fermentés, boissons fermentées). La **diversité de leur microbiote** a augmenté et plusieurs **marqueurs d'inflammation** ont diminué. Dans un autre groupe, qui augmentait les fibres, la diversité n'a pas changé pendant cette courte période, mais la composition du microbiote s'est modifiée de façon variable selon les personnes[^c18-2]. Ces résultats encourageants restent à confirmer sur des groupes plus larges.
 
-L'Afrique de l'Ouest possède un patrimoine remarquable d'aliments fermentés :
+Chaque région du monde possède un patrimoine remarquable d'aliments fermentés :
 
 | Aliment fermenté | Origine | Remarques |
 |---|---|---|
-| **Akassa, ogi, mawè** | Pâtes et bouillies de maïs fermenté | Digestion facilitée, phytates réduits |
-| **Gari, attiéké** | Manioc fermenté | La fermentation élimine aussi les composés toxiques du manioc |
-| **Afitin, soumbala, dawadawa** | Graines de néré fermentées | Condiments très aromatiques, utilisés en petite quantité, qui permettent de réduire le cube |
-| **Lanhouin** | Poisson fermenté et salé | Très parfumé, mais riche en sel : en petite quantité |
-| **Lait caillé, yaourt** | Lait fermenté | Bien mieux toléré que le lait en cas d'intolérance au lactose |
+| **Yaourt, kéfir, lait caillé, lassi** | Lait fermenté (Moyen-Orient, Caucase, Inde, Europe, Afrique) | Bien mieux toléré que le lait en cas d'intolérance au lactose |
+| **Choucroute, kimchi, légumes lactofermentés** | Chou et légumes fermentés (Europe, Corée) | Choisissez-les non pasteurisés pour garder les bactéries vivantes ; souvent salés : en quantité modérée |
+| **Pain au levain, injera, dosa, idli, pâtes de maïs fermentées** | Céréales fermentées (Europe, Éthiopie, Inde, Afrique de l'Ouest) | Digestion facilitée, phytates réduits |
+| **Miso, tempeh, natto, soumbala** | Soja ou graines fermentés (Japon, Indonésie, Afrique de l'Ouest) | Condiments très aromatiques, utilisés en petite quantité, qui permettent de réduire le cube ; le miso reste salé |
+| **Sauce soja, sauce de poisson** | Soja ou poisson fermentés et salés (Asie) | Très parfumées, mais très riches en sel : en petite quantité |
+| **Gari, attiéké, tapioca fermenté** | Manioc fermenté (Afrique, Amérique du Sud) | La fermentation élimine aussi les composés toxiques du manioc |
 
 Ailleurs dans le monde, le yaourt, le kéfir, la choucroute, le kimchi coréen, le miso japonais ou le tempeh indonésien jouent un rôle comparable. Attention : la cuisson détruit les micro-organismes vivants, mais les bénéfices de la fermentation sur la digestibilité et les nutriments demeurent.
 
@@ -87,19 +88,19 @@ Consultez **rapidement** en cas de :
 
 - La **paroi intestinale** est une frontière qui abrite une grande partie du système immunitaire.
 - Le **microbiote** compte environ 38 000 milliards de micro-organismes. Il fermente les fibres, fabrique des vitamines, protège contre les microbes et entraîne les défenses.
-- Les **fibres** et la **variété des végétaux** le nourrissent. Les **aliments fermentés** traditionnels (akassa, mawè, gari, afitin, soumbala, lait caillé) sont des alliés.
+- Les **fibres** et la **variété des végétaux** le nourrissent. Les **aliments fermentés** traditionnels (yaourt, kéfir, légumes lactofermentés, pain au levain, miso, tempeh) sont des alliés.
 - Les **probiotiques en gélules** sont utiles dans des cas précis, mais pas indispensables à une personne en bonne santé.
 - Les **cinq clés de l'OMS** protègent des infections digestives. Les cures de « nettoyage » sont inutiles.
 
 ### 3 conseils pour passer à l'action
 
 1. **Comptez les végétaux différents** que vous mangez cette semaine et essayez d'en ajouter deux nouveaux.
-2. **Intégrez un aliment fermenté** dans vos repas plusieurs fois par semaine : akassa, mawè, yaourt nature, lait caillé, afitin dans la sauce.
+2. **Intégrez un aliment fermenté** dans vos repas plusieurs fois par semaine : yaourt nature, kéfir, choucroute ou kimchi, pain au levain, miso dans la soupe.
 3. **Lavez-vous systématiquement les mains au savon** avant de cuisiner et de manger.
 
 ### Mon action pour demain
 
-Demain, **remplacez une partie du cube de votre sauce par un condiment fermenté** traditionnel (afitin, soumbala) : vous gagnerez en goût, et votre sauce sera moins salée.
+Demain, **mangez un aliment fermenté** : un yaourt nature au petit-déjeuner, quelques cuillères de chou fermenté ou de kimchi avec le déjeuner, ou un bol de soupe miso le soir.
 
 ---
 

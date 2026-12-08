@@ -8,7 +8,7 @@
 
 **Planifier les repas.** Même un planning sommaire des repas de la semaine (→ chapitre 44) évite les achats inutiles et les oublis qui obligent à acheter à la dernière minute, souvent plus cher.
 
-**Faire une liste**, classée par rayon ou par vendeuse, et s'y tenir. Les achats impulsifs, souvent des produits sucrés, salés ou emballés, représentent une part importante des dépenses.
+**Faire une liste**, classée par rayon ou par étal, et s'y tenir. Les achats impulsifs, souvent des produits sucrés, salés ou emballés, représentent une part importante des dépenses.
 
 **Fixer un budget** pour la semaine, et emporter la somme exacte en espèces si vous avez tendance à dépasser.
 
@@ -16,14 +16,14 @@
 
 ## Au marché
 
-Les marchés d'Afrique de l'Ouest sont souvent l'endroit le plus économique pour acheter des produits frais et des aliments de base.
+Dans de nombreux pays, les marchés sont souvent l'endroit le plus économique pour acheter des produits frais et des aliments de base.
 
 - **Comparer avant d'acheter** : faites un tour avant de choisir, les prix et la qualité varient d'un étal à l'autre.
 - **Connaître les prix** : notez les prix habituels des produits que vous achetez souvent, pour repérer les bonnes affaires et négocier.
-- **Fidéliser ses vendeuses** : une relation de confiance permet souvent d'obtenir un meilleur prix, une meilleure qualité ou un petit « cadeau ».
+- **Fidéliser ses commerçants** : une relation de confiance permet souvent d'obtenir un meilleur prix, une meilleure qualité ou un petit « cadeau ».
 - **Acheter en fin de marché** : les vendeurs de produits frais préfèrent parfois baisser leurs prix plutôt que de rapporter leur marchandise. Vérifiez la fraîcheur.
-- **Acheter en gros et grouper ses achats** : un sac de maïs, de riz ou de niébé, un bidon d'huile ou un carton de poissons revient moins cher au kilo. Si vous n'avez pas les moyens ou la place, partagez avec des voisins, des collègues ou une tontine alimentaire.
-- **Vérifier les mesures** : le « tas » ou le « bol » varient d'une vendeuse à l'autre. Comparez à quantité égale.
+- **Acheter en gros et grouper ses achats** : un sac de riz, de lentilles ou de haricots, un bidon d'huile ou un carton de conserves revient moins cher au kilo. Si vous n'avez pas les moyens ou la place, partagez avec des voisins, des collègues, des amis ou un groupement d'achat.
+- **Vérifier les quantités** : quand les produits sont vendus au tas, au bol, à la botte ou à la pièce, la quantité varie d'un vendeur à l'autre. Comparez à quantité égale.
 - **Bien choisir** : légumes et fruits fermes et sans moisissure, céréales et légumineuses sans insectes ni grains moisis, arachides propres et non décolorées (→ chapitre 13), poisson aux yeux brillants et aux ouïes rouges.
 
 ## À la boutique de quartier
@@ -32,11 +32,11 @@ Les petites boutiques sont pratiques, proches et vendent à l'unité. Mais les *
 
 > **💰 Petit budget : le piège des sachets**
 >
-> Les **sachets individuels** (lait concentré, mayonnaise, cubes, biscuits, nouilles, boissons en poudre) semblent bon marché, car ils coûtent quelques dizaines de francs. Mais ils sont très chers rapportés au kilo, et ce sont souvent des produits ultra-transformés (→ chapitre 36). Ils sont conçus pour être achetés souvent, par petites sommes.
+> Les **sachets individuels** (lait concentré, mayonnaise, cubes, biscuits, nouilles, boissons en poudre) semblent bon marché, car ils ne coûtent que quelques pièces. Mais ils sont très chers rapportés au kilo, et ce sont souvent des produits ultra-transformés (→ chapitre 36). Ils sont conçus pour être achetés souvent, par petites sommes.
 
 ## Au supermarché
 
-En Europe, et de plus en plus dans les grandes villes africaines, le supermarché est le lieu principal des courses. Il est conçu pour faire dépenser.
+Dans de nombreux pays, et de plus en plus dans les grandes villes du monde entier, le supermarché est le lieu principal des courses. Il est conçu pour faire dépenser.
 
 - **Comparer le prix au kilo ou au litre**, indiqué en petit sur l'étiquette du rayon. C'est le seul moyen de savoir quel produit est vraiment le moins cher.
 - **Choisir les marques de distributeur** et les premiers prix pour les produits de base (farine, riz, pâtes, légumineuses, conserves, surgelés nature) : leur qualité nutritionnelle est souvent comparable à celle des grandes marques.
@@ -45,7 +45,7 @@ En Europe, et de plus en plus dans les grandes villes africaines, le supermarch�
 - **Faire le tour par l'extérieur** : les produits frais (fruits, légumes, poissons, produits laitiers) sont souvent situés sur le pourtour du magasin, les produits ultra-transformés au centre.
 - **Éviter les caisses** chargées de confiseries, notamment avec les enfants.
 - **Profiter des produits « anti-gaspillage »** à date courte, vendus à prix réduit, si on les consomme rapidement.
-- **Explorer les épiceries africaines, asiatiques et orientales** : on y trouve souvent légumineuses, céréales, épices, feuilles et poissons à des prix intéressants, en grands formats.
+- **Explorer les épiceries asiatiques, orientales, africaines ou latino-américaines** : on y trouve souvent légumineuses, céréales, épices, feuilles et poissons à des prix intéressants, en grands formats.
 
 ## Les surgelés et les conserves : des alliés bien choisis
 
@@ -61,17 +61,17 @@ Les **conserves** de légumineuses, de tomates, de poissons (sardines, maquereau
 
 Avoir toujours chez soi quelques **aliments de base** permet de préparer un repas équilibré à tout moment, sans courir à la boutique.
 
-| Catégorie | Afrique de l'Ouest | Europe |
+| Catégorie | Les essentiels du placard | Selon votre cuisine et votre région |
 |---|---|---|
-| **Céréales et féculents** | Maïs ou farine de maïs, riz, gari, fonio, mil, igname, patate douce | Riz, pâtes complètes, flocons d'avoine, pommes de terre, semoule, pain complet |
-| **Légumineuses** | Niébé, haricots, soja, pois d'Angole | Lentilles, pois chiches, haricots secs ou en conserve |
-| **Protéines animales** | Petits poissons séchés, poisson fumé, œufs, sardines en boîte | Œufs, sardines ou maquereau en boîte, poisson surgelé, poulet |
-| **Légumes** | Tomates, oignons, piment, feuilles, gombo frais ou séché | Oignons, carottes, chou, légumes surgelés nature, tomates en conserve |
-| **Fruits** | Fruits de saison : oranges, bananes, papaye, mangues | Fruits de saison, bananes, fruits surgelés |
-| **Oléagineux** | Arachides, pâte d'arachide, sésame | Arachides, noix, graines de tournesol |
-| **Matières grasses** | Huile d'arachide ou de soja, un peu d'huile de palme rouge | Huile de colza, huile d'olive |
-| **Produits laitiers** | Lait caillé, yaourt nature, lait en poudre | Lait, yaourt nature, fromage |
-| **Assaisonnements** | Sel iodé, ail, gingembre, épices, mélange aromatique maison | Sel iodé, ail, épices, herbes |
+| **Céréales et féculents** | Riz (de préférence complet ou étuvé), flocons d'avoine, pâtes, pommes de terre | Semoule ou boulgour, pain complet, farine de maïs, mil, patate douce, plantain, galettes ou tortillas |
+| **Légumineuses** | Lentilles, pois chiches, haricots secs ou en conserve | Pois cassés, niébé, soja, tofu, edamame surgelés |
+| **Protéines animales** | Œufs, sardines ou maquereau en boîte | Poisson surgelé, poulet, petits poissons séchés, thon en conserve |
+| **Légumes** | Oignons, ail, carottes, chou, tomates en conserve | Légumes surgelés nature, feuilles vertes de saison, gombos, courge, poivrons |
+| **Fruits** | Fruits de saison, bananes | Fruits surgelés, compote sans sucre ajouté, agrumes, mangues, papayes selon les régions |
+| **Oléagineux** | Arachides non salées | Purée d'arachide, sésame, noix, graines de tournesol ou de courge |
+| **Matières grasses** | Une huile végétale liquide (colza, soja, arachide, tournesol) | Huile d'olive, un peu de beurre ou d'huile de palme rouge selon les traditions |
+| **Produits laitiers** | Yaourt nature, lait (frais, UHT ou en poudre) | Fromage, lait fermenté, boisson de soja enrichie en calcium |
+| **Assaisonnements** | Sel iodé, poivre, ail, gingembre, mélange aromatique maison | Épices et herbes de votre cuisine : cumin, curry, paprika, origan, coriandre, piment |
 
 Une liste de courses vierge à recopier figure en annexe C.
 
@@ -80,7 +80,7 @@ Une liste de courses vierge à recopier figure en annexe C.
 ### L'essentiel à retenir
 
 - **Inventaire, planning, liste et budget** avant de partir ; jamais de courses **le ventre vide**.
-- **Au marché** : comparer, connaître les prix, fidéliser ses vendeuses, acheter en fin de marché et **grouper ses achats**.
+- **Au marché** : comparer, connaître les prix, fidéliser ses commerçants, acheter en fin de marché et **grouper ses achats**.
 - **À la boutique** : les petits formats et les **sachets** coûtent beaucoup plus cher au kilo.
 - **Au supermarché** : comparer le **prix au kilo**, choisir les **marques de distributeur**, regarder en haut et en bas des rayons, se méfier des **promotions**.
 - Les **surgelés nature** et les **conserves** bien choisies sont des alliés économiques et nutritifs.

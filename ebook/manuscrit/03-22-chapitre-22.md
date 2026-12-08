@@ -19,17 +19,17 @@ Ce système demande beaucoup d'énergie et de nutriments, car ses cellules se mu
 | Nutriment | Rôle | Bonnes sources (→ partie 2) |
 |---|---|---|
 | **Protéines** | Fabrication des anticorps et des cellules immunitaires | Légumineuses, poissons, œufs, viande, produits laitiers (ch. 9, 11) |
-| **Vitamine A** | Intégrité des muqueuses, fonctionnement des globules blancs | Patate douce orange, mangue, papaye, feuilles vert foncé, huile de palme rouge, foie (ch. 7, 8, 15) |
-| **Zinc** | Développement et fonctionnement des cellules immunitaires | Poissons, viande, graines de courge, arachides, niébé |
+| **Vitamine A** | Intégrité des muqueuses, fonctionnement des globules blancs | Carotte, patate douce orange, potiron, mangue, papaye, feuilles vert foncé, foie (ch. 7, 8, 15) |
+| **Zinc** | Développement et fonctionnement des cellules immunitaires | Poissons, viande, fruits de mer, graines de courge, arachides, légumineuses |
 | **Vitamine C** | Fonctionnement des globules blancs, antioxydant | Goyave, agrumes, papaye, piment, feuilles vertes |
-| **Fer** | Multiplication des cellules immunitaires | Petits poissons, viande, foie, niébé, feuilles |
+| **Fer** | Multiplication des cellules immunitaires | Petits poissons, viande, foie, lentilles, feuilles vertes |
 | **Vitamine D** | Régulation de la réponse immunitaire | Soleil, poissons gras, jaune d'œuf |
 | **Sélénium** | Antioxydant | Poissons, œufs, céréales, noix du Brésil |
 | **Fibres** | Nourrissent le microbiote, qui entraîne les défenses | Légumes, légumineuses, céréales peu raffinées (ch. 14) |
 
 > **🔬 Ce que dit la science : vitamine A, zinc et infections de l'enfant ●●●**
 >
-> Chez les enfants des pays où les carences sont fréquentes, deux interventions ont fait la preuve de leur efficacité. La **supplémentation en vitamine A** des enfants de 6 mois à 5 ans réduit la mortalité toutes causes et la mortalité due à la diarrhée et à la rougeole[^c22-1]. Le **zinc**, donné en plus de la solution de réhydratation orale, réduit la durée et la gravité des épisodes de diarrhée. Ces mesures font partie des programmes de santé publique au Bénin, au Togo et dans de nombreux pays africains. Elles complètent une alimentation variée et l'allaitement maternel, elles ne les remplacent pas.
+> Chez les enfants des pays où les carences sont fréquentes, deux interventions ont fait la preuve de leur efficacité. La **supplémentation en vitamine A** des enfants de 6 mois à 5 ans réduit la mortalité toutes causes et la mortalité due à la diarrhée et à la rougeole[^c22-1]. Le **zinc**, donné en plus de la solution de réhydratation orale, réduit la durée et la gravité des épisodes de diarrhée. Ces mesures font partie des programmes de santé publique de nombreux pays d'Afrique, d'Asie et d'Amérique latine. Elles complètent une alimentation variée et l'allaitement maternel, elles ne les remplacent pas.
 
 ## Le lait maternel, première protection
 

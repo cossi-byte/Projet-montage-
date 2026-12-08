@@ -4,7 +4,7 @@
 
 ## 1. Les portions qui grossissent
 
-En quelques décennies, la taille des portions a beaucoup augmenté, en particulier dans la restauration rapide et pour les produits emballés : bouteilles de soda d'un litre, paquets de biscuits « familiaux », assiettes plus grandes. Dans les familles aussi, on sert parfois de très grosses boules de pâte ou des montagnes de riz, signe d'hospitalité et d'abondance.
+En quelques décennies, la taille des portions a beaucoup augmenté, en particulier dans la restauration rapide et pour les produits emballés : bouteilles de soda d'un litre, paquets de biscuits « familiaux », assiettes plus grandes. Dans les familles aussi, on sert parfois des montagnes de riz, de pâtes ou de semoule, signe d'hospitalité et d'abondance.
 
 Or nous mangeons en grande partie **avec les yeux**. De nombreuses études montrent que, plus la portion servie est grande, plus on mange, sans forcément s'en rendre compte et sans manger moins au repas suivant (●●●)[^c40-1]. C'est ce qu'on appelle l'**effet de portion**.
 
@@ -16,9 +16,9 @@ Or nous mangeons en grande partie **avec les yeux**. De nombreuses études montr
 - **Utiliser la méthode de la main** pour estimer les portions (→ chapitre 6 et annexe B).
 - **Acheter des formats individuels** de produits plaisir, plutôt que des formats familiaux.
 
-> **🌍 Ici et ailleurs : le plat commun**
+> **🌍 Dans le monde : le plat commun**
 >
-> Dans de nombreuses familles d'Afrique de l'Ouest, on mange dans un **plat commun**. C'est un moment de partage précieux. Il rend cependant plus difficile de savoir combien on a mangé, et favorise une alimentation rapide. Il ne s'agit pas d'abandonner cette tradition, mais d'y apporter quelques ajustements : un plat commun plus riche en légumes et en sauce, moins chargé en pâte ou en riz, et des enfants qui ont leur propre petite assiette pour apprendre à reconnaître leur faim.
+> Dans de nombreuses familles, en Afrique, au Moyen-Orient, en Asie ou en Amérique latine, on mange dans un **plat commun** ou l'on se sert dans de grands plats posés au centre de la table. C'est un moment de partage précieux. Il rend cependant plus difficile de savoir combien on a mangé, et favorise une alimentation rapide. Il ne s'agit pas d'abandonner cette tradition, mais d'y apporter quelques ajustements : un plat commun plus riche en légumes et en sauce, moins chargé en féculents, et des enfants qui ont leur propre petite assiette pour apprendre à reconnaître leur faim.
 
 ## 2. Manger trop vite
 

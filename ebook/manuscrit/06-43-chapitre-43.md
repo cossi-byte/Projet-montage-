@@ -1,89 +1,65 @@
 # Chapitre 43 — Les champions nutritionnels à petit prix
 
-> Certains aliments offrent un rapport entre ce qu'ils apportent et ce qu'ils coûtent tout simplement imbattable. Ils sont souvent modestes, parfois délaissés au profit de produits plus « modernes ». Ce chapitre les rassemble, en Afrique de l'Ouest et en Europe, avec le calendrier des saisons pour acheter chaque fruit et chaque légume au meilleur moment.
+> Certains aliments offrent un rapport entre ce qu'ils apportent et ce qu'ils coûtent tout simplement imbattable. Ils sont souvent modestes, parfois délaissés au profit de produits plus « modernes ». On les retrouve, sous un nom ou un autre, dans presque tous les pays. Ce chapitre les rassemble, avec des repères de saison pour acheter chaque fruit et chaque légume au meilleur moment, que vous viviez sous un climat tempéré ou tropical.
 
-## Les champions d'Afrique de l'Ouest
+## Les champions universels
 
 | Aliment | Ce qu'il apporte | Pourquoi c'est un bon choix |
 |---|---|---|
-| **Niébé et haricots** | Protéines, fibres, fer, folates, magnésium | La source de protéines la moins chère après le soja (→ chapitre 9) |
-| **Soja** | Protéines complètes, fer, calcium (tofu) | Très bon marché ; en bouillie, en tofu ou en farine pour enrichir les bouillies |
-| **Arachides et pâte d'arachide** | Protéines, bonnes graisses, vitamine E, magnésium | Énergie et protéines pour un coût modeste (→ chapitre 13) |
-| **Petits poissons séchés** | Protéines, calcium des arêtes, fer, zinc, iode, B12 | La protéine animale la plus économique (→ chapitre 11) |
+| **Lentilles, pois chiches, haricots secs** | Protéines, fibres, fer, folates, magnésium | La source de protéines la moins chère presque partout (→ chapitre 9) |
+| **Soja et tofu** | Protéines complètes, fer, calcium (tofu au calcium) | Très bon marché là où il est cultivé ou fabriqué localement |
+| **Flocons d'avoine** | Fibres solubles, magnésium, protéines | Un petit-déjeuner complet pour un prix dérisoire |
+| **Arachides et purée d'arachide** | Protéines, bonnes graisses, vitamine E, magnésium | Énergie et protéines pour un coût modeste (→ chapitre 13) |
 | **Œufs** | Protéines complètes, B12, vitamine D, choline | Polyvalents, rapides, faciles à partager |
-| **Légumes-feuilles** (gboma, amarante, crincrin, feuilles de patate douce, de manioc ou de haricot) | Vitamines A, C, K, folates, fer, calcium | Quelques dizaines de francs la botte, cultivables chez soi (→ chapitre 7) |
-| **Feuilles de moringa et de baobab** (fraîches ou en poudre) | Vitamines, calcium, fer | Concentrés de nutriments pour un prix modique (→ chapitre 15) |
-| **Gombo** (frais ou séché) | Fibres solubles, vitamine C, folates | Se conserve séché toute l'année |
-| **Patate douce à chair orange** | Bêta-carotène, fibres, potassium | Très riche en vitamine A (→ chapitre 15) |
-| **Maïs, mil, sorgho, fonio** | Énergie, fibres, magnésium, fer (sorgho, mil) | Céréales locales, moins chères que le riz importé (→ chapitre 10) |
-| **Igname, manioc, gari** | Énergie, potassium (igname) | Bases économiques à associer aux légumineuses et aux sauces |
-| **Fruits de saison** (oranges, mangues, papaye, goyave, banane) | Vitamine C, vitamine A, fibres, potassium | Très bon marché en pleine saison (→ chapitre 8) |
-| **Tomate, oignon, piment** | Vitamine C, caroténoïdes, composés soufrés | La base des sauces ; piment et tomate améliorent l'absorption du fer |
-| **Huile de palme rouge** (en petite quantité) | Bêta-carotène, vitamine E | Une cuillère suffit à colorer et enrichir une sauce |
-| **Lait caillé, yaourt nature** | Calcium, protéines | Bien tolérés, faciles à préparer à la maison |
-
-## Les champions d'Europe
-
-| Aliment | Ce qu'il apporte | Pourquoi c'est un bon choix |
-|---|---|---|
-| **Lentilles, pois chiches, haricots secs** | Protéines, fibres, fer, folates | La protéine la moins chère du supermarché |
-| **Flocons d'avoine** | Fibres solubles, magnésium, protéines | Petit-déjeuner complet pour quelques centimes |
-| **Œufs** | Protéines complètes, B12, vitamine D | Rapides et polyvalents |
-| **Sardines et maquereau en boîte** | Oméga-3, vitamine D, calcium, protéines | Poisson gras abordable, prêt à l'emploi |
+| **Sardines et maquereau en boîte, petits poissons** | Oméga-3, vitamine D, calcium des arêtes, protéines | Poisson gras abordable, prêt à l'emploi (→ chapitre 11) |
 | **Poulet entier** | Protéines | Moins cher au kilo que les morceaux ; la carcasse fait un bouillon |
-| **Carottes, chou, oignons, betteraves** | Fibres, vitamines, caroténoïdes | Parmi les légumes les moins chers toute l'année |
+| **Légumes-feuilles de saison** (épinards, chou kale, blettes, amarante, *bok choy*, feuilles africaines) | Vitamines A, C, K, folates, fer, calcium | Souvent bon marché, faciles à cultiver chez soi (→ chapitre 7) |
+| **Carottes, chou, oignons, betteraves, courges** | Fibres, vitamines, caroténoïdes | Parmi les légumes les moins chers toute l'année |
 | **Légumes surgelés nature** (épinards, haricots verts, petits pois, brocolis) | Vitamines, fibres | Aussi nutritifs que les frais, sans gaspillage |
 | **Tomates en conserve** | Lycopène, vitamine C | Base de sauces, disponible toute l'année |
+| **Patate douce à chair orange** | Bêta-carotène, fibres, potassium | Très riche en vitamine A (→ chapitre 15) |
 | **Pommes de terre** | Énergie, potassium, vitamine C | Bon marché, rassasiantes, cuites à l'eau ou au four plutôt que frites |
-| **Bananes, pommes, oranges de saison** | Fibres, vitamine C, potassium | Fruits abordables |
-| **Arachides, graines de tournesol** | Bonnes graisses, vitamine E, protéines | Moins chères que les amandes ou les noix de cajou |
-| **Riz et pâtes complètes** | Énergie, fibres | Peu de différence de prix avec les versions raffinées en marque de distributeur |
-| **Yaourt nature, lait** | Calcium, protéines | Moins chers que les yaourts aromatisés |
-| **Huile de colza** | Oméga-3 végétaux, bon équilibre des graisses | Moins chère que l'huile d'olive |
-| **Pain complet ou de seigle** | Fibres | Plus rassasiant que le pain blanc |
+| **Riz étuvé ou complet, pâtes complètes, maïs, mil** | Énergie, fibres, magnésium | Peu de différence de prix avec les versions raffinées en grand format (→ chapitre 10) |
+| **Fruits de saison** (bananes, pommes, agrumes, mangues, papayes selon les régions) | Vitamine C, fibres, potassium | Très bon marché en pleine saison (→ chapitre 8) |
+| **Yaourt nature, lait** | Calcium, protéines | Moins chers que les yaourts aromatisés, faciles à préparer à la maison |
+| **Huile végétale liquide** (colza, soja, tournesol, arachide) | Bonnes graisses, vitamine E | Moins chère que l'huile d'olive, à utiliser en quantité mesurée |
 
-## Le calendrier des saisons au Bénin et au Togo
-
-Le sud du Bénin et du Togo connaît deux saisons des pluies (la grande, d'avril à juillet environ, et la petite, de septembre à novembre), tandis que le nord n'en connaît qu'une, de mai à octobre environ. Les périodes d'abondance varient donc selon les régions et d'une année à l'autre. Le tableau ci-dessous donne des **repères généraux pour le sud**, à compléter avec les conseils des vendeuses de votre marché.
-
-| Produit | Période d'abondance (repères pour le sud) | Remarques |
-|---|---|---|
-| **Mangue** | Mars à juin | Le pic de la saison sèche finissante |
-| **Ananas** | Toute l'année, pic de mars à juin | |
-| **Orange, mandarine** | Novembre à mars | |
-| **Avocat** | Juin à septembre | |
-| **Papaye, banane, noix de coco** | Toute l'année | |
-| **Pastèque** | Saison sèche (décembre à mars) | |
-| **Tomate** | Saison sèche (novembre à mars) | Chère pendant la grande saison des pluies : utilisez alors la tomate concentrée ou séchée |
-| **Légumes-feuilles** | Saisons des pluies | Cultivables toute l'année avec arrosage |
-| **Gombo frais** | Saisons des pluies | Séché, toute l'année |
-| **Maïs frais** | Juillet-août et novembre | Après chaque saison des pluies |
-| **Igname nouvelle** | Août à octobre | La récolte de la nouvelle igname est fêtée en août dans de nombreuses localités |
-| **Arachide fraîche** | Juillet-août et novembre | |
-| **Niébé** (récolte) | Septembre à novembre | Les prix sont souvent plus bas juste après la récolte : un bon moment pour faire des réserves |
-| **Patate douce** | Fin des saisons des pluies | |
-
-> **💰 Petit budget : acheter à la récolte**
->
-> Les prix des céréales et des légumineuses suivent un cycle : ils sont bas juste après la récolte et montent pendant la période de soudure, avant la récolte suivante. Les familles qui le peuvent ont intérêt à constituer des **réserves** de maïs, de niébé ou d'arachides au moment de la récolte, à condition de bien les stocker (→ chapitre 45).
-
-## Le calendrier des saisons en Europe
+## Acheter de saison en climat tempéré
 
 | Saison | Légumes | Fruits |
 |---|---|---|
-| **Hiver** (décembre à février) | Chou, poireau, carotte, navet, betterave, céleri, courges, endive, épinards, mâche | Orange, clémentine, pamplemousse, kiwi, pomme, poire |
-| **Printemps** (mars à mai) | Épinards, radis, asperge, petits pois, salade, oignon nouveau, chou-fleur | Pomme et poire de conservation, rhubarbe, premières fraises en mai |
-| **Été** (juin à août) | Tomate, courgette, aubergine, poivron, concombre, haricot vert, salade, maïs | Fraise, cerise, abricot, pêche, nectarine, melon, pastèque, prune, framboise |
-| **Automne** (septembre à novembre) | Courges, potiron, brocoli, chou, champignons, poireau, patate douce, céleri | Pomme, poire, raisin, figue, prune, coing, châtaigne |
+| **Hiver** | Chou, poireau, carotte, navet, betterave, céleri, courges, endive, épinards, mâche | Orange, clémentine, pamplemousse, kiwi, pomme, poire |
+| **Printemps** | Épinards, radis, asperge, petits pois, salade, oignon nouveau, chou-fleur | Pomme et poire de conservation, rhubarbe, premières fraises |
+| **Été** | Tomate, courgette, aubergine, poivron, concombre, haricot vert, salade, maïs | Fraise, cerise, abricot, pêche, nectarine, melon, pastèque, prune, framboise |
+| **Automne** | Courges, potiron, brocoli, chou, champignons, poireau, patate douce, céleri | Pomme, poire, raisin, figue, prune, coing, châtaigne |
 
-*Repères pour la France et la Belgique. Les légumes surgelés et les conserves permettent de manger varié toute l'année à prix modéré.*
+*Dans l'hémisphère Nord, l'hiver va de décembre à février ; dans l'hémisphère Sud (Australie, Argentine, Chili, Afrique du Sud…), les saisons sont inversées. Les légumes surgelés et les conserves permettent de manger varié toute l'année à prix modéré.*
+
+## Acheter de saison en climat tropical
+
+Sous les tropiques, ce sont les **pluies**, plus que la température, qui rythment les récoltes. Selon les régions, il y a une ou deux saisons des pluies par an, et les périodes d'abondance changent d'un pays à l'autre et d'une année à l'autre. Quelques repères généraux, à compléter avec les conseils des commerçants de votre marché :
+
+| Produit | Période d'abondance habituelle | Remarques |
+|---|---|---|
+| **Mangue** | Fin de la saison sèche | Très bon marché au pic de la saison |
+| **Agrumes** | Selon les régions, souvent en saison sèche | |
+| **Papaye, banane, noix de coco, ananas** | Presque toute l'année | |
+| **Tomate** | Saison sèche, en général | Plus chère et plus fragile pendant les fortes pluies : utilisez alors la tomate en conserve, concentrée ou séchée |
+| **Légumes-feuilles, gombo frais** | Saison des pluies | Cultivables toute l'année avec arrosage ; le gombo se garde séché |
+| **Maïs frais, arachide fraîche** | Fin de la saison des pluies | |
+| **Céréales et légumineuses sèches** | Juste après la récolte | Les prix y sont souvent au plus bas : un bon moment pour faire des réserves |
+| **Tubercules nouveaux** (igname, patate douce, manioc) | Fin de la saison des pluies | |
+
+> **💰 Petit budget : acheter à la récolte**
+>
+> Partout dans le monde, les prix des céréales, des légumineuses et des produits de saison suivent un cycle : ils sont bas juste après la récolte et montent ensuite, jusqu'à la récolte suivante. Les familles qui le peuvent ont intérêt à constituer des **réserves** de riz, de légumineuses ou d'arachides au moment où les prix sont les plus bas, ou de **congeler** les fruits et légumes de saison achetés en grande quantité, à condition de bien les stocker (→ chapitre 45).
 
 ## Cultiver quelques plantes chez soi
 
 Même dans un petit espace, quelques plantes faciles peuvent apporter des légumes frais gratuits toute l'année :
 
-- **en Afrique de l'Ouest** : des **légumes-feuilles** (amarante, gboma, crincrin) dans des sacs ou des bassines, quelques pieds de **piment**, de **tomate**, de **basilic** et de **citronnelle**, et un **moringa**, qui pousse vite et donne des feuilles toute l'année ;
-- **en Europe** : des **herbes aromatiques** sur un rebord de fenêtre (persil, ciboulette, basilic, menthe), des **graines germées** (lentilles, pois chiches, radis) dans un bocal, et, si l'on dispose d'un balcon, des **tomates cerises** et des **salades**.
+- **sur un rebord de fenêtre ou dans une cuisine** : des **herbes aromatiques** (persil, ciboulette, basilic, menthe, coriandre) et des **graines germées** (lentilles, pois chiches, radis) dans un bocal ;
+- **sur un balcon ou dans une cour** : des **tomates cerises**, des **salades**, quelques pieds de **piment** et, sous les climats chauds, des **légumes-feuilles** (amarante, épinards, corète) dans des sacs ou des bassines, de la **citronnelle** ou un **moringa**, qui pousse vite et donne des feuilles toute l'année.
 
 Les **jardins scolaires** et **communautaires** sont aussi un excellent moyen de faire découvrir les légumes aux enfants.
 
@@ -91,18 +67,17 @@ Les **jardins scolaires** et **communautaires** sont aussi un excellent moyen de
 
 ### L'essentiel à retenir
 
-- Les **légumineuses**, le **soja**, les **arachides**, les **petits poissons séchés**, les **œufs**, les **feuilles** et les **fruits de saison** sont les champions nutritionnels à petit prix en Afrique de l'Ouest.
-- En Europe, **lentilles, flocons d'avoine, œufs, sardines en boîte, légumes surgelés et légumes racines** offrent le meilleur rapport nutrition/prix.
+- Les **légumineuses**, les **flocons d'avoine**, les **arachides**, les **œufs**, les **sardines en boîte**, les **légumes-feuilles**, les **légumes racines**, les **légumes surgelés** et les **fruits de saison** sont les champions nutritionnels à petit prix, presque partout dans le monde.
 - Acheter **de saison** permet de payer moins cher des produits plus savoureux.
 - Constituer des **réserves à la récolte** permet de profiter des prix bas, à condition de bien stocker.
 - Quelques **plantes cultivées chez soi** fournissent feuilles, aromates et piment gratuitement.
 
 ### 3 conseils pour passer à l'action
 
-1. **Recopiez le calendrier des saisons** et affichez-le dans votre cuisine.
+1. **Recopiez le calendrier des saisons** de votre région et affichez-le dans votre cuisine.
 2. **Ajoutez à votre liste de courses** trois champions que vous achetez rarement.
 3. **Plantez des feuilles, du piment ou des herbes aromatiques** dans un pot ou un sac.
 
 ### Mon action pour demain
 
-Demain, **demandez à votre vendeuse habituelle** quels sont les légumes et les fruits les moins chers du moment, et achetez-en un que vous ne cuisinez jamais.
+Demain, **demandez à votre commerçant habituel** quels sont les légumes et les fruits les moins chers du moment, et achetez-en un que vous ne cuisinez jamais.

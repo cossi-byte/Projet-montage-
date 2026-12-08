@@ -2,20 +2,20 @@
 
 *Le guide pratique pour réduire vos risques de maladies chroniques grâce à une alimentation simple, locale et abordable.*
 
-Ebook de prévention par l'alimentation. La présentation (couverture, charte graphique, métadonnées de vente) est neutre, sans symbole ni référence à un pays, pour une diffusion internationale ; les exemples du texte s'appuient sur les cuisines d'Afrique de l'Ouest et d'Europe. Le plan validé se trouve dans [`00-plan-editorial.md`](00-plan-editorial.md).
+Ebook de prévention par l'alimentation, pensé pour une diffusion internationale. La présentation (couverture, charte graphique, métadonnées de vente) est neutre, sans symbole ni référence à un pays. Le texte s'adresse à des lecteurs du monde entier : la famille Martin, fil rouge du livre, pourrait vivre dans n'importe quelle grande ville ; les recettes s'inspirent des cuisines de tous les continents ; aucun prix n'est donné en monnaie (les coûts sont exprimés en ordres de grandeur relatifs) ; les données de santé sont mondiales (OMS, Fédération internationale du diabète). Le plan initial se trouve dans [`00-plan-editorial.md`](00-plan-editorial.md).
 
 ## Le livre terminé
 
 | Fichier | Usage |
 |---|---|
-| [`livre/L-Assiette-qui-protege-A4.pdf`](livre/L-Assiette-qui-protege-A4.pdf) | Version imprimable (A4, 315 pages) : impression à domicile, fiches de l'annexe C sur une page chacune |
-| [`livre/L-Assiette-qui-protege-A5.pdf`](livre/L-Assiette-qui-protege-A5.pdf) | Version pour lecture sur écran et smartphone (A5, 473 pages) |
+| [`livre/L-Assiette-qui-protege-A4.pdf`](livre/L-Assiette-qui-protege-A4.pdf) | Version imprimable (A4, 319 pages) : impression à domicile, fiches de l'annexe C sur une page chacune |
+| [`livre/L-Assiette-qui-protege-A5.pdf`](livre/L-Assiette-qui-protege-A5.pdf) | Version pour lecture sur écran et smartphone (A5, 479 pages) |
 | [`livre/L-Assiette-qui-protege.epub`](livre/L-Assiette-qui-protege.epub) | Liseuses et applications de lecture (EPUB 3, validé par epubcheck) |
 | [`livre/L-Assiette-qui-protege-couverture.png`](livre/L-Assiette-qui-protege-couverture.png) | Couverture 1600 × 2560 pixels, pour les plateformes de vente |
 
 Les PDF comportent une table des matières cliquable avec numéros de page, des signets de navigation (parties, chapitres, sections) et un balisage d'accessibilité. Le livre contient 15 infographies (corps humain, digestion, nutriments, assiette, portions avec la main, chiffres de santé, sel, sucre des boissons, habitudes, étiquettes, âges de la vie, programme de 30 jours…) et un pictogramme par partie.
 
-**Contenu :** pages liminaires, introduction, 8 parties et 59 chapitres, 37 recettes, menus sur 7 jours, programme de 30 jours, conclusion, 4 annexes (repères nutritionnels de 40 aliments, guide des portions, 5 fiches imprimables, ressources), glossaire d'environ 65 termes, bibliographie de 127 références. Environ 117 000 mots.
+**Contenu :** pages liminaires, introduction, 8 parties et 59 chapitres, 37 recettes, menus sur 7 jours, programme de 30 jours, conclusion, 4 annexes (repères nutritionnels de 40 aliments, guide des portions, 5 fiches imprimables, ressources), glossaire d'environ 65 termes, bibliographie de 126 références. Environ 120 000 mots.
 
 ## Organisation des fichiers
 
@@ -61,15 +61,14 @@ Prérequis : pandoc 3, Node.js avec Playwright (Chromium), poppler (`pdftotext`)
 
 ## À compléter par l'auteure avant publication
 
-- **Page de droits** (`manuscrit/00-01-...`) : ISBN, dépôt légal, crédits d'illustration et de mise en page, contact.
-- **À propos de l'auteure** (`manuscrit/09-08-a-propos.md`) : biographie, remerciements, contact.
+- **Page de droits** (`manuscrit/00-01-...`) : ajouter l'ISBN, le dépôt légal et un contact si nécessaire (les mentions provisoires ont été retirées).
+- **À propos de l'auteure** (`manuscrit/09-08-a-propos.md`) : un texte neutre est en place ; y ajouter si souhaité une biographie, des remerciements nominatifs et un contact.
 - **Préface** : la personnaliser si besoin avec une anecdote ou un parcours personnel.
 - **Relecture professionnelle** : relecture médicale ou diététique (recommandée pour un ouvrage de santé) et correction orthotypographique.
 
 ## Points à revérifier lors de la relecture finale
 
-- Titre exact en français de l'article Houinato et al. (2012) sur l'hypertension au Bénin.
 - Chiffres OMS et IDF : les mettre à jour si de nouvelles éditions paraissent avant publication.
-- Prix des parties 6 et 7 (indicatifs, fin 2026) : les vérifier sur les marchés au moment de la publication.
-- Valeurs marquées « ≈ » dans l'annexe A (fonio, gari, egusi, amarante, petits poissons séchés) : les confronter à la table FAO/INFOODS d'Afrique de l'Ouest.
+- Coûts relatifs des parties 6 et 7 (indices et ordres de grandeur) : vérifier qu'ils restent valables au moment de la publication.
+- Valeurs marquées « ≈ » dans l'annexe A (pain complet, pâtes complètes, tofu, graines de courge, lait demi-écrémé, foie) : les confronter aux tables Ciqual et USDA.
 - Adresses des sites de l'annexe D : vérifier qu'elles sont toujours actives.

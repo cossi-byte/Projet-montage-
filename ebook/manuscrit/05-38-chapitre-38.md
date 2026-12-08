@@ -1,6 +1,6 @@
 # Chapitre 38 — Viandes transformées, fumage et grillades
 
-> En 2015, une annonce du Centre international de recherche sur le cancer a fait le tour du monde : la charcuterie était classée « cancérogène », dans la même catégorie que le tabac. Beaucoup en ont conclu qu'une saucisse était aussi dangereuse qu'une cigarette. C'est faux, et comprendre pourquoi permet de mieux juger les informations santé. Ce chapitre aborde aussi deux pratiques très répandues en Afrique de l'Ouest : le fumage et la grillade.
+> En 2015, une annonce du Centre international de recherche sur le cancer a fait le tour du monde : la charcuterie était classée « cancérogène », dans la même catégorie que le tabac. Beaucoup en ont conclu qu'une saucisse était aussi dangereuse qu'une cigarette. C'est faux, et comprendre pourquoi permet de mieux juger les informations santé. Ce chapitre aborde aussi deux pratiques très répandues dans le monde : le fumage et la grillade.
 
 ## Les viandes transformées
 
@@ -31,19 +31,19 @@ Selon les données analysées, chaque portion de **50 g** de viande transformée
 
 ### Le repère
 
-Le Fonds mondial de recherche contre le cancer recommande de **consommer très peu, voire pas du tout, de viandes transformées**, et de limiter la **viande rouge** à environ **350 à 500 g de viande cuite par semaine**, soit trois portions environ. En Afrique de l'Ouest, où la viande est souvent utilisée en petite quantité dans les sauces, ce repère est généralement respecté. C'est surtout en ville et en Europe que la charcuterie, le corned-beef et les saucisses prennent une place croissante.
+Le Fonds mondial de recherche contre le cancer recommande de **consommer très peu, voire pas du tout, de viandes transformées**, et de limiter la **viande rouge** à environ **350 à 500 g de viande cuite par semaine**, soit trois portions environ. Dans les cuisines où la viande est utilisée en petite quantité, comme un condiment du plat, ce repère est généralement respecté. C'est surtout dans les pays riches et dans les villes que la viande rouge, la charcuterie et les saucisses prennent une place croissante.
 
 ## Le fumage
 
-Le **fumage** est une technique de conservation ancestrale, très utilisée en Afrique de l'Ouest pour le **poisson** et parfois la viande. Il donne un goût apprécié et permet de conserver des aliments sans réfrigérateur.
+Le **fumage** est une technique de conservation ancestrale, utilisée dans le monde entier pour le **poisson** et la viande, du saumon fumé scandinave au poisson fumé d'Afrique de l'Ouest, en passant par le jambon et le lard fumés. Il donne un goût apprécié et permet de conserver des aliments sans réfrigérateur.
 
-Mais la fumée, surtout lorsqu'elle est épaisse et que l'aliment est en contact direct avec les flammes, dépose à la surface des aliments des **hydrocarbures aromatiques polycycliques** (HAP). L'un d'eux, le **benzo[a]pyrène**, est classé cancérogène pour l'homme. Plusieurs études menées en Afrique de l'Ouest ont mesuré, dans du poisson fumé de façon traditionnelle, des teneurs en HAP bien supérieures aux limites fixées par l'Union européenne[^c38-2]. Leur effet réel sur les cancers chez les consommateurs est encore mal connu (●○○), mais il est raisonnable de limiter l'exposition.
+Mais la fumée, surtout lorsqu'elle est épaisse et que l'aliment est en contact direct avec les flammes, dépose à la surface des aliments des **hydrocarbures aromatiques polycycliques** (HAP). L'un d'eux, le **benzo[a]pyrène**, est classé cancérogène pour l'homme. Plusieurs études ont mesuré, dans du poisson fumé de façon artisanale au-dessus d'un feu ouvert, des teneurs en HAP bien supérieures aux limites fixées par l'Union européenne[^c38-2]. Leur effet réel sur les cancers chez les consommateurs est encore mal connu (●○○), mais il est raisonnable de limiter l'exposition.
 
 La fumée est aussi dangereuse pour les **personnes qui fument le poisson**, le plus souvent des femmes, exposées pendant des heures à la fumée qui irrite les yeux et abîme les poumons.
 
-> **🌍 Ici et ailleurs : des fours de fumage améliorés**
+> **🌍 Dans le monde : des fours de fumage améliorés**
 >
-> Des **fours de fumage améliorés**, promus notamment par la FAO, ont été diffusés dans plusieurs pays d'Afrique de l'Ouest. Ils séparent le foyer de la grille, récupèrent la graisse qui coule du poisson et empêchent qu'elle tombe sur les braises, ce qui réduit fortement la teneur en HAP du poisson fumé. Ils consomment aussi moins de bois, et ils protègent mieux la santé des femmes qui les utilisent.
+> Des **fours de fumage améliorés**, promus notamment par la FAO, ont été diffusés dans plusieurs pays d'Afrique et d'Asie. Dans l'industrie, le fumage se fait dans des fumoirs contrôlés, avec des limites réglementaires de HAP. Ils séparent le foyer de la grille, récupèrent la graisse qui coule du poisson et empêchent qu'elle tombe sur les braises, ce qui réduit fortement la teneur en HAP du poisson fumé. Ils consomment aussi moins de bois, et ils protègent mieux la santé des femmes qui les utilisent.
 
 **Au quotidien :**
 
@@ -53,7 +53,7 @@ La fumée est aussi dangereuse pour les **personnes qui fument le poisson**, le 
 
 ## Les grillades
 
-Brochettes, choukouya, poulet braisé, poisson braisé, suya, barbecue : les grillades sont un plaisir partagé, au maquis comme en famille. Lorsque la viande ou le poisson sont cuits à très haute température, ou au contact direct des flammes, deux familles de composés se forment :
+Barbecue, brochettes, kebabs, churrasco, yakitori, suya, poulet ou poisson braisé : les grillades sont un plaisir partagé dans le monde entier, au restaurant comme en famille. Lorsque la viande ou le poisson sont cuits à très haute température, ou au contact direct des flammes, deux familles de composés se forment :
 
 - les **amines hétérocycliques**, produites quand les protéines de la viande sont chauffées fortement ;
 - les **HAP**, produits quand la graisse coule sur les braises et forme une fumée qui remonte sur l'aliment.
@@ -77,7 +77,7 @@ Ces composés sont cancérogènes chez l'animal. Chez l'humain, la consommation 
 
 ## Les alternatives
 
-- **Remplacer les charcuteries** du petit-déjeuner ou des sandwichs par des **œufs**, des **sardines**, du **thon**, de l'**avocat**, du **houmous** de niébé ou des **légumineuses**.
+- **Remplacer les charcuteries** du petit-déjeuner ou des sandwichs par des **œufs**, des **sardines**, du **thon**, de l'**avocat**, du **houmous** ou des **légumineuses**.
 - **Utiliser la viande comme un condiment** dans une sauce riche en légumes, à la manière traditionnelle, plutôt qu'en grosse portion.
 - **Alterner** les sources de protéines : poisson, œufs, légumineuses, tofu, volaille, viande rouge de temps en temps.
 - **Varier les modes de cuisson** : mijoté, vapeur, papillote, four, braisé sans carbonisation.

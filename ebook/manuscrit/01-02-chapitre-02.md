@@ -38,7 +38,7 @@ Même au repos complet, notre corps dépense beaucoup d'énergie : le cœur bat,
 
 Parmi les nombreuses hormones qui pilotent notre métabolisme, l'une mérite une attention particulière : l'**insuline**. Elle est fabriquée par le **pancréas**, une glande située derrière l'estomac.
 
-Lorsque nous mangeons des aliments contenant des glucides (pâte de maïs, riz, pain, igname, fruits, sucre), ceux-ci sont transformés en **glucose** pendant la digestion. Le glucose passe dans le sang et la **glycémie**, le taux de sucre dans le sang, augmente. Le pancréas libère alors de l'insuline.
+Lorsque nous mangeons des aliments contenant des glucides (riz, pain, pâtes, pommes de terre, maïs, fruits, sucre), ceux-ci sont transformés en **glucose** pendant la digestion. Le glucose passe dans le sang et la **glycémie**, le taux de sucre dans le sang, augmente. Le pancréas libère alors de l'insuline.
 
 On peut imaginer l'insuline comme une **clé**. Elle ouvre les portes des cellules des muscles, du foie et des tissus graisseux pour y faire entrer le glucose, qui sert de carburant ou est mis en réserve. La glycémie redescend alors à son niveau normal.
 

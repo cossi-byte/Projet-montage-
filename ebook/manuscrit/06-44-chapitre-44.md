@@ -14,7 +14,7 @@ Prenez quelques minutes pour remplir un planning simple, en suivant quelques pri
 
 - **varier les sources de protéines** dans la semaine : légumineuses au moins trois fois, poisson deux fois ou plus, œufs, un peu de viande ou de volaille ;
 - **prévoir des légumes à chaque repas** principal ;
-- **alterner les céréales et les tubercules** : maïs, riz, igname, gari, fonio, mil, patate douce, ou riz, pâtes, pommes de terre, semoule ;
+- **alterner les céréales et les tubercules** : riz, pâtes, pain complet, pommes de terre, semoule, boulgour, maïs, patate douce ;
 - **prévoir des plats « doubles »** : une grande marmite de sauce ou de légumineuses pour deux repas ;
 - **prévoir un repas « restes »** en fin de semaine ;
 - **tenir compte de l'emploi du temps** : les plats longs pour les jours de repos, les plats rapides pour les soirs chargés.
@@ -33,9 +33,9 @@ En consacrant environ **deux heures** à la cuisine un jour de repos, on peut pr
 
 > **🍳 En cuisine : le programme type de deux heures**
 >
-> 1. **Mettre à cuire les légumineuses** (niébé, haricots ou lentilles) trempées la veille : elles cuisent pendant que vous faites le reste.
+> 1. **Mettre à cuire les légumineuses** (haricots ou pois chiches trempés la veille, ou lentilles) : elles cuisent pendant que vous faites le reste.
 > 2. **Préparer une grande marmite de sauce tomate de base** (→ chapitre 47), qui servira de point de départ à plusieurs sauces.
-> 3. **Cuire une céréale** pour deux ou trois jours : riz, fonio ou mil.
+> 3. **Cuire une céréale** pour deux ou trois jours : riz, boulgour, orge ou quinoa.
 > 4. **Laver, couper et ranger les légumes** de la semaine : oignons émincés, légumes découpés, feuilles lavées et essorées.
 > 5. **Préparer le mélange aromatique maison** pour remplacer le cube (→ chapitre 47).
 > 6. **Cuire des œufs durs** pour les petits-déjeuners et les collations.
@@ -44,11 +44,12 @@ En consacrant environ **deux heures** à la cuisine un jour de repos, on peut pr
 
 Avec ces bases, un repas complet se prépare en **15 à 20 minutes** :
 
-- sauce tomate + légumineuses + riz = **riz-haricot complet** ;
-- sauce tomate + poisson + feuilles = **sauce feuilles au poisson**, avec une pâte ;
+- sauce tomate + légumineuses + riz = **riz et haricots complet** ;
+- sauce tomate + lentilles + pâtes = **pâtes à la bolognaise de lentilles** ;
+- sauce tomate + poisson + épinards = **poisson à la tomate et aux épinards**, avec du riz ;
 - sauce tomate + œufs = **œufs pochés à la tomate** (shakshuka) ;
 - légumineuses + légumes crus + vinaigrette = **salade complète** ;
-- légumineuses mixées + citron + ail = **houmous de niébé** pour les collations.
+- pois chiches mixés + citron + ail = **houmous** pour les collations.
 
 ## Bien conserver les préparations
 
@@ -66,19 +67,19 @@ Avec ces bases, un repas complet se prépare en **15 à 20 minutes** :
 
 | Jour | Petit-déjeuner | Déjeuner | Dîner | Préparation à prévoir |
 |---|---|---|---|---|
-| **Lundi** | Bouillie de mil enrichie à l'arachide | Riz-haricot, sauce tomate, crudités | Soupe de légumes et haricots | Légumineuses cuites dimanche |
-| **Mardi** | Œuf dur, pain complet, fruit | Pâte de maïs, sauce gombo au poisson | Restes de riz-haricot | Sauce gombo pour deux jours |
-| **Mercredi** | Yaourt nature, mangue, arachides | Pâte de maïs, sauce gombo (restes) | Omelette aux feuilles, igname | |
-| **Jeudi** | Bouillie de maïs, fruit | Sauce feuilles aux petits poissons, riz | Salade complète niébé, maïs, avocat | Feuilles lavées dimanche |
-| **Vendredi** | Fonio au lait et banane | Attiéké, poisson braisé, crudités | Tofu sauté aux légumes, riz | |
-| **Samedi** | Akara au four, bouillie | Sauce arachide légère au poulet, riz | Patate douce, haricots, moyo | |
+| **Lundi** | Porridge d'avoine aux fruits | Riz et haricots rouges, sauce tomate, crudités | Soupe de légumes et haricots blancs | Légumineuses cuites dimanche |
+| **Mardi** | Œuf dur, pain complet, fruit | Ragoût de poisson aux gombos, riz | Restes de riz et haricots | Ragoût pour deux jours |
+| **Mercredi** | Yaourt nature, fruit de saison, arachides | Ragoût de poisson aux gombos (restes), polenta | Omelette aux épinards, pommes de terre | |
+| **Jeudi** | Bouillie de céréales, fruit | Dal de lentilles corail aux légumes, riz | Salade complète haricots, maïs, avocat | Légumes lavés dimanche |
+| **Vendredi** | Tartine complète, œuf et tomate | Couscous complet, poisson grillé, crudités | Tofu sauté aux légumes, riz | |
+| **Samedi** | Falafels au four, yaourt | Poulet sauce arachide légère, riz | Patate douce rôtie, haricots noirs, salsa | |
 | **Dimanche** | Œufs, pain complet, fruit | Repas « restes » ou plat familial | Soupe de légumes | **Préparation des bases** |
 
 *Ce planning n'est qu'un exemple, à adapter à vos goûts, à votre budget et à la saison. Deux semaines de menus complets, avec les listes de courses, figurent au chapitre 52, et un planning vierge en annexe C.*
 
 > **💰 Petit budget**
 >
-> Planifier ses repas permet d'acheter **seulement ce dont on a besoin**, d'utiliser les restes et de résister aux achats impulsifs. Les familles qui planifient leurs repas dépensent souvent moins et gaspillent moins. Cuisiner en grande quantité permet aussi d'économiser du gaz ou du charbon.
+> Planifier ses repas permet d'acheter **seulement ce dont on a besoin**, d'utiliser les restes et de résister aux achats impulsifs. Les familles qui planifient leurs repas dépensent souvent moins et gaspillent moins. Cuisiner en grande quantité permet aussi d'économiser l'énergie de cuisson (gaz, électricité ou charbon).
 
 ---
 

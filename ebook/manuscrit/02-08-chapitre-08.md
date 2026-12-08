@@ -1,10 +1,10 @@
 # Chapitre 8 — Les fruits : la douceur qui protège
 
-> Mangue juteuse en pleine saison, orange pressée au coin de la rue, papaye du jardin, banane du goûter : l'Afrique de l'Ouest est un verger. Les fruits apportent une douceur naturelle, accompagnée de fibres, de vitamines et d'eau. Ils méritent une place quotidienne, sous leur forme la plus simple : entiers.
+> Pomme croquante, orange d'hiver, mangue juteuse en pleine saison, banane du goûter, fraises de juin : chaque région du monde a son verger. Les fruits apportent une douceur naturelle, accompagnée de fibres, de vitamines et d'eau. Ils méritent une place quotidienne, sous leur forme la plus simple : entiers.
 
 ## 1. Les principaux nutriments
 
-- **Vitamine C** : goyave, orange, pulpe de baobab, papaye, mangue, ananas en sont d'excellentes sources. Une goyave moyenne couvre à elle seule largement les besoins quotidiens d'un adulte.
+- **Vitamine C** : goyave, kiwi, orange, fraise, papaye, mangue, ananas en sont d'excellentes sources. Une goyave moyenne couvre à elle seule largement les besoins quotidiens d'un adulte.
 - **Caroténoïdes** (provitamine A) : mangue, papaye, melon.
 - **Potassium** : banane, avocat, orange, pastèque.
 - **Fibres**, notamment des fibres solubles (pectines) : goyave, orange, mangue, pomme.
@@ -36,20 +36,20 @@ Pour les personnes diabétiques, les fruits entiers restent recommandés, en por
 
 | Fruit | Atouts principaux | Remarque |
 |---|---|---|
-| **Goyave** | Vitamine C exceptionnelle, fibres | L'un des fruits les plus nutritifs et les moins chers en saison |
+| **Pomme, poire** | Fibres (pectine), polyphénols | Se conservent longtemps ; à manger avec la peau, bien lavée |
 | **Orange, mandarine** | Vitamine C, fibres, potassium | À manger en quartiers plutôt qu'en jus |
 | **Mangue** | Caroténoïdes, vitamine C | Très abondante en saison, à bas prix |
 | **Papaye** | Vitamine C, caroténoïdes, fibres | Disponible presque toute l'année |
 | **Ananas** | Vitamine C, manganèse | Délicieux nature, sans sucre ajouté |
 | **Banane** | Potassium, énergie, fibres | Pratique à emporter ; plus elle est verte, plus elle contient d'amidon résistant |
 | **Avocat** | Graisses insaturées, fibres, potassium | Plus énergétique : un demi-avocat par portion |
-| **Pulpe de baobab (pain de singe)** | Vitamine C, fibres très abondantes | En boisson (sans trop de sucre) ou en poudre dans les bouillies |
+| **Goyave, kiwi** | Vitamine C exceptionnelle, fibres | Un seul fruit couvre largement les besoins quotidiens en vitamine C |
 | **Pastèque, melon** | Eau, caroténoïdes | Très hydratants par forte chaleur |
-| **Pomme, poire, kiwi, baies** (Europe) | Fibres, vitamine C, polyphénols | Les baies surgelées sont plus abordables que fraîches |
+| **Fraises, myrtilles et autres baies** | Fibres, vitamine C, polyphénols | Les baies surgelées sont plus abordables que fraîches |
 
-> **🌍 Ici et ailleurs**
+> **🌍 Dans le monde**
 >
-> En Europe, les fruits tropicaux sont importés et chers. Il est plus avantageux de s'appuyer sur les fruits de saison locaux : pommes, poires, agrumes en hiver ; fraises, cerises, abricots, pêches en été. Les bananes restent l'un des fruits les moins chers toute l'année. Les fruits surgelés nature et les compotes sans sucre ajouté sont de bonnes solutions de dépannage.
+> Un fruit qui vient de loin est presque toujours plus cher qu'un fruit cultivé près de chez soi. Dans les pays tempérés, mieux vaut s'appuyer sur les fruits de saison : pommes, poires, agrumes en hiver ; fraises, cerises, abricots, pêches en été. Dans les pays chauds, mangues, papayes, goyaves, ananas et agrumes sont souvent bon marché en saison. Les bananes restent l'un des fruits les moins chers presque partout, toute l'année. Les fruits surgelés nature et les compotes sans sucre ajouté sont de bonnes solutions de dépannage.
 
 ## 5. Bien les choisir et les consommer
 
@@ -89,7 +89,7 @@ Pour les personnes diabétiques, les fruits entiers restent recommandés, en por
 - Les fruits apportent **vitamine C, caroténoïdes, potassium, fibres et eau**.
 - Les **fruits entiers** sont associés à un risque **plus faible** de diabète de type 2, contrairement aux **jus**, associés à un risque plus élevé.
 - **Deux à trois fruits par jour** complètent les légumes pour atteindre les repères de l'OMS.
-- La **goyave**, la **mangue**, la **papaye**, l'**orange** et la **pulpe de baobab** sont des champions locaux, très bon marché en saison.
+- Les **fruits de saison** cultivés près de chez soi (pommes, agrumes, mangues, goyaves, papayes selon les régions) et la **banane** sont souvent les plus nutritifs pour leur prix.
 - Le **corossol** ne guérit pas le cancer, et sa consommation excessive n'est pas sans risque. Le **pamplemousse** interagit avec de nombreux médicaments.
 
 ### 3 conseils pour passer à l'action

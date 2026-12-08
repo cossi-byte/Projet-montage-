@@ -22,7 +22,7 @@ Sur les étiquettes, elles se cachent derrière la mention « **huile partiellem
 
 ### Le repère officiel
 
-L'OMS recommande de limiter les graisses trans à **moins de 1 % des apports énergétiques**, soit moins de 2 g par jour pour un adulte, et appelle depuis 2018 tous les pays à **éliminer les graisses trans industrielles** de l'alimentation, par une interdiction des huiles partiellement hydrogénées ou une limite de 2 g pour 100 g de matières grasses. Un nombre croissant de pays ont adopté de telles règles, dont l'Afrique du Sud et le Nigeria. Dans les pays où elles n'existent pas encore, la vigilance reste de mise.
+L'OMS recommande de limiter les graisses trans à **moins de 1 % des apports énergétiques**, soit moins de 2 g par jour pour un adulte, et appelle depuis 2018 tous les pays à **éliminer les graisses trans industrielles** de l'alimentation, par une interdiction des huiles partiellement hydrogénées ou une limite de 2 g pour 100 g de matières grasses. Un nombre croissant de pays ont adopté de telles règles, en Europe, en Amérique, en Asie et en Afrique. Dans les pays où elles n'existent pas encore, la vigilance reste de mise.
 
 ## Les graisses saturées : à limiter
 
@@ -30,19 +30,19 @@ Les **graisses saturées** se trouvent surtout dans les graisses animales (beurr
 
 En excès, elles font monter le LDL-cholestérol (●●●). L'OMS recommande de les limiter à **moins de 10 % des apports énergétiques** et de les **remplacer** de préférence par des graisses insaturées (huiles végétales liquides, oléagineux, poissons) ou par des glucides riches en fibres (céréales complètes, légumineuses, légumes), et non par des sucres ou des céréales raffinées[^c37-2].
 
-> **🌍 Ici et ailleurs : et l'huile de palme ?**
+> **🌍 Dans le monde : et l'huile de palme ?**
 >
-> L'huile de palme est au cœur de nombreuses cuisines d'Afrique de l'Ouest. L'**huile de palme rouge**, non raffinée, est riche en bêta-carotène et en vitamine E, et contribue à prévenir la carence en vitamine A (→ chapitre 15). Elle contient environ 50 % de graisses saturées, moins que le beurre ou l'huile de palmiste, mais beaucoup plus que les huiles d'arachide ou de soja. Le bon usage est celui des cuisines traditionnelles : **en petite quantité**, pour colorer et parfumer une sauce, en alternance avec des huiles végétales liquides. Le problème vient surtout de l'huile de palme **raffinée**, sans caroténoïdes, utilisée en grande quantité par l'industrie dans les biscuits, les nouilles instantanées et les fritures (→ chapitre 12).
+> L'huile de palme est l'huile la plus produite au monde, et elle est au cœur de plusieurs cuisines traditionnelles, en Afrique de l'Ouest et centrale, au Brésil ou en Asie du Sud-Est. L'**huile de palme rouge**, non raffinée, est riche en bêta-carotène et en vitamine E, et contribue à prévenir la carence en vitamine A (→ chapitre 15). Elle contient environ 50 % de graisses saturées, moins que le beurre ou l'huile de palmiste, mais beaucoup plus que les huiles d'arachide ou de soja. Le bon usage est celui des cuisines traditionnelles : **en petite quantité**, pour colorer et parfumer une sauce, en alternance avec des huiles végétales liquides. Le problème vient surtout de l'huile de palme **raffinée**, sans caroténoïdes, utilisée en grande quantité par l'industrie dans les biscuits, les nouilles instantanées et les fritures (→ chapitre 12).
 
 ## Les fritures et les huiles réutilisées
 
-Beignets, akara, alloco, frites d'igname, poisson frit, poulet frit : la friture est omniprésente dans la cuisine de rue d'Afrique de l'Ouest comme dans la restauration rapide en Europe.
+Frites, beignets, falafels, samoussas, tempura, empanadas, poisson et poulet frits : la friture est omniprésente dans la cuisine de rue du monde entier comme dans la restauration rapide.
 
 ### Pourquoi c'est un problème
 
 - **Beaucoup de calories** : un aliment frit absorbe une quantité importante d'huile, surtout s'il est pané, coupé finement ou frit à une température trop basse.
 - **L'huile réutilisée se dégrade** : chauffée à haute température, encore et encore, elle s'oxyde, s'épaissit, noircit et forme des **composés de dégradation** potentiellement nocifs. Des études sur l'animal et quelques études chez l'humain suggèrent que la consommation régulière d'huiles très dégradées pourrait favoriser l'inflammation, l'hypertension et l'athérosclérose (●○○ à ●●○)[^c37-3].
-- **L'acrylamide** : lorsque les aliments riches en amidon (pomme de terre, igname, plantain, manioc) sont frits ou grillés à très haute température jusqu'à brunir, il se forme de l'**acrylamide**, une substance classée « probablement cancérogène » par le CIRC.
+- **L'acrylamide** : lorsque les aliments riches en amidon (pomme de terre, plantain, manioc, pain, céréales) sont frits ou grillés à très haute température jusqu'à brunir, il se forme de l'**acrylamide**, une substance classée « probablement cancérogène » par le CIRC.
 
 > **⚠️ Précautions : reconnaître une huile de friture trop usagée**
 >
@@ -60,13 +60,13 @@ Beignets, akara, alloco, frites d'igname, poisson frit, poulet frit : la friture
 
 | Technique | Pour quoi ? | Astuce |
 |---|---|---|
-| **Vapeur** | Poissons, légumes, igname, patate douce, plantain | Préserve les vitamines et n'ajoute aucune matière grasse |
-| **Four** | Akara, alloco, frites de patate douce, poisson, poulet | Badigeonner légèrement d'huile au pinceau (→ recettes aux chapitres 48 et 51) |
+| **Vapeur** | Poissons, légumes, pommes de terre, patate douce, plantain, raviolis asiatiques | Préserve les vitamines et n'ajoute aucune matière grasse |
+| **Four** | Falafels, frites de pommes de terre ou de patate douce, plantain, poisson, poulet | Badigeonner légèrement d'huile au pinceau (→ recettes aux chapitres 48 et 51) |
 | **Papillote** | Poisson et légumes | Dans une feuille de bananier ou de papier cuisson, avec des aromates |
 | **À l'étouffée** | Sauces, ragoûts de légumineuses, légumes | Cuisson lente à couvert, avec peu d'huile et un peu d'eau |
 | **Sauté rapide** | Légumes, feuilles, tofu | Une cuillère d'huile dans une poêle bien chaude, en remuant |
 | **Braisé ou grillé** | Poisson, poulet, brochettes | Sans carboniser (→ chapitre 38) |
-| **Friteuse à air** | Frites, akara, plantain | Une option intéressante en Europe, si l'on dispose de l'équipement |
+| **Friteuse à air** | Frites, falafels, beignets de légumes, plantain | Une option intéressante, si l'on dispose de l'équipement |
 
 > **✕ Idée reçue : « La margarine est toujours meilleure que le beurre. »**
 >
@@ -85,7 +85,7 @@ Beignets, akara, alloco, frites d'igname, poisson frit, poulet frit : la friture
 ### 3 conseils pour passer à l'action
 
 1. **Vérifiez les étiquettes** de vos margarines, biscuits et pâtes à tartiner : traquez la mention « partiellement hydrogénée ».
-2. **Préparez vos akara ou vos alloco au four** une fois cette semaine (→ chapitre 48).
+2. **Préparez vos frites, falafels ou beignets au four** une fois cette semaine (→ chapitres 48 et 51).
 3. **Mesurez l'huile** de vos sauces avec une cuillère à soupe, au lieu de la verser directement de la bouteille.
 
 ### Mon action pour demain

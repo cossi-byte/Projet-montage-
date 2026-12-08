@@ -9,29 +9,23 @@ Voici une sélection de sources **fiables, gratuites et régulièrement mises à
 | Organisme | Ce que vous y trouverez | Adresse |
 |---|---|---|
 | **Organisation mondiale de la Santé (OMS)** | Aide-mémoire sur l'alimentation saine, le sel, le sucre, l'hypertension, le diabète, les maladies non transmissibles ; recommandations officielles | who.int/fr |
-| **Bureau régional de l'OMS pour l'Afrique** | Informations et données sur la santé en Afrique, campagnes de prévention | afro.who.int/fr |
-| **FAO** (Organisation des Nations unies pour l'alimentation et l'agriculture) | Guides alimentaires des pays, tables de composition des aliments, conservation des aliments | fao.org |
+| **Bureaux régionaux de l'OMS** (Afrique, Amériques, Asie du Sud-Est, Europe, Méditerranée orientale, Pacifique occidental) | Données, recommandations et campagnes de prévention adaptées à chaque région du monde | accessibles depuis who.int |
+| **FAO** (Organisation des Nations unies pour l'alimentation et l'agriculture) | Guides alimentaires officiels de plus de 100 pays, tables de composition des aliments, conservation des aliments | fao.org |
 | **UNICEF** | Alimentation du nourrisson et du jeune enfant, allaitement, diversification | unicef.org/fr |
-| **Centre international de recherche sur le cancer (CIRC)** | Classements des agents cancérogènes, Code européen contre le cancer | iarc.who.int/fr |
+| **Centre international de recherche sur le cancer (CIRC)** | Classements des agents cancérogènes, codes de prévention du cancer | iarc.who.int/fr |
 
-## Afrique de l'Ouest
+## Dans votre pays
 
-| Organisme | Ce que vous y trouverez | Adresse |
-|---|---|---|
-| **Ministère de la Santé du Bénin** | Programmes nationaux, campagnes de dépistage, centres de santé | sante.gouv.bj |
-| **Ministère de la Santé du Togo** | Programmes nationaux, informations sanitaires | sante.gouv.tg |
-| **Organisation ouest-africaine de la santé (OOAS)** | Politiques de santé et de nutrition dans la région CEDEAO | wahooas.org |
-| **Table de composition des aliments d'Afrique de l'Ouest** (FAO/INFOODS, 2019) | Composition nutritionnelle de plus de 1 000 aliments de la région | fao.org/infoods |
+Presque tous les pays disposent de **repères alimentaires officiels**, souvent présentés sous la forme d'une assiette, d'une pyramide ou d'un autre symbole : la FAO en recense plus d'une centaine sur son site (rubrique *Food-based dietary guidelines*). Consultez aussi le site de votre **ministère de la Santé** ou de votre **agence nationale de santé publique**.
 
-Dans votre pays, les **centres de santé**, les **agents de santé communautaires**, les **sages-femmes** et les **pharmaciens** sont vos premiers interlocuteurs pour mesurer votre tension et votre glycémie, et pour vous orienter.
+Partout, les **médecins généralistes**, les **centres de santé**, les **agents de santé communautaires**, les **sages-femmes**, les **diététiciens** et les **pharmaciens** sont vos premiers interlocuteurs pour mesurer votre tension et votre glycémie, et pour vous orienter.
 
-## France, Belgique, Suisse, Canada
+## Quelques ressources nationales en français
 
 | Organisme | Ce que vous y trouverez | Adresse |
 |---|---|---|
 | **Manger Bouger** (Santé publique France) | Repères du Programme national nutrition santé, recettes, conseils pratiques, outils pour les familles | mangerbouger.fr |
-| **Table Ciqual** (Anses) | Composition nutritionnelle de plus de 3 000 aliments | ciqual.anses.fr |
-| **Ameli** (Assurance maladie) | Fiches santé sur l'hypertension, le diabète, le cholestérol, examens de prévention | ameli.fr |
+| **Table Ciqual** (Anses, France) | Composition nutritionnelle de plus de 3 000 aliments | ciqual.anses.fr |
 | **SPF Santé publique** (Belgique) | Recommandations alimentaires belges, avis du Conseil supérieur de la santé | health.belgium.be |
 | **Société suisse de nutrition** | Pyramide alimentaire suisse, fiches pratiques | sge-ssn.ch/fr |
 | **Guide alimentaire canadien** | Recommandations, recettes et conseils en français | guide-alimentaire.canada.ca |
@@ -53,13 +47,14 @@ Dans votre pays, les **centres de santé**, les **agents de santé communautaire
 | **Diabète Québec** | Informations et outils en français | diabete.qc.ca |
 | **Fédération française de cardiologie** | Prévention des maladies cardiovasculaires, clubs Cœur et Santé | fedecardio.org |
 | **Cœur + AVC** (Canada) | Prévention des maladies du cœur et des AVC | coeuretavc.ca |
-| **Ligue contre le cancer** | Prévention, accompagnement des malades et des proches | ligue-cancer.net |
+| **Ligue contre le cancer** (France) | Prévention, accompagnement des malades et des proches | ligue-cancer.net |
+| **World Heart Federation** | Prévention des maladies cardiovasculaires dans le monde, campagnes de la Journée mondiale du cœur (en anglais) | world-heart-federation.org |
 
 ## Outils pratiques
 
 | Outil | À quoi il sert | Adresse |
 |---|---|---|
-| **Open Food Facts** | Base de données collaborative et application gratuite pour scanner les produits emballés : liste des ingrédients, Nutri-Score, degré de transformation | fr.openfoodfacts.org |
+| **Open Food Facts** | Base de données collaborative et mondiale, et application gratuite pour scanner les produits emballés : liste des ingrédients, scores nutritionnels, degré de transformation | openfoodfacts.org |
 | **Tensiomètres validés** | Listes de tensiomètres validés pour l'automesure à domicile (→ chapitre 26) | stridebp.org (en anglais) |
 
 ## Vérifier une information santé

@@ -4,7 +4,7 @@
 
 ## 51.1 — Arachides grillées maison, sans sel, et un fruit
 
-*Afrique de l'Ouest · 8 portions d'arachides · Préparation 5 min · Cuisson 15 min · Coût : 💰*
+*Partout dans le monde · 8 portions d'arachides · Préparation 5 min · Cuisson 15 min · Coût : 💰*
 
 **Ingrédients**
 
@@ -20,9 +20,9 @@
 
 **Intérêt nutritionnel.** Les arachides apportent des **protéines**, des **bonnes graisses**, de la vitamine E, du magnésium et des fibres, qui rassasient durablement (→ chapitre 13). Grillées à la maison, elles ne contiennent ni sel ni huile ajoutés. Le fruit ajoute vitamines et fibres. **Points forts :** protéines, bonnes graisses, sans sel ajouté.
 
-**Astuce budget.** Achetez les arachides crues en grande quantité au moment de la récolte et grillez-en une petite quantité chaque semaine.
+**Astuce budget.** Achetez les arachides crues en vrac, en plus grande quantité, et grillez-en une petite quantité chaque semaine.
 
-**Variante.** Mélangez avec des noix de cajou, des graines de courge ou du maïs grillé. En Europe, choisissez des arachides non salées.
+**Variante.** Mélangez avec des noix de cajou, des amandes, des graines de courge ou du maïs grillé. Si vous les achetez toutes prêtes, choisissez-les non salées.
 
 ## 51.2 — Pois chiches croustillants au four
 
@@ -43,36 +43,36 @@
 
 **Intérêt nutritionnel.** Une alternative croquante aux chips, riche en **protéines** et en **fibres**, avec très peu de matières grasses et de sel. **Points forts :** protéines végétales, fibres, peu salé.
 
-**Astuce budget.** Le niébé cuit se prépare de la même façon.
+**Astuce budget.** Les haricots à œil noir ou les fèves cuits se préparent de la même façon.
 
-**Variante.** Essayez d'autres épices : curry, poivre de Guinée, ail en poudre, herbes.
+**Variante.** Essayez d'autres épices : curry, cumin, ail en poudre, herbes de Provence, zaatar.
 
-## 51.3 — Houmous de niébé et bâtonnets de légumes
+## 51.3 — Houmous et bâtonnets de légumes
 
-*Inspiré du Proche-Orient, version ouest-africaine · 6 portions · Préparation 10 min · Sans cuisson (avec du niébé déjà cuit) · Coût : 💰*
+*Proche-Orient · 6 portions · Préparation 10 min · Sans cuisson (avec des pois chiches déjà cuits) · Coût : 💰*
 
 **Ingrédients**
 
-- 400 g de niébé cuit (recette 47.2)
-- 2 c. à s. de pâte de sésame (tahini) ou de pâte d'arachide
+- 400 g de pois chiches cuits (recette 47.2, ou 1 grande boîte rincée)
+- 2 c. à s. de purée de sésame (tahini) ou de purée d'arachide
 - Le jus d'un citron
 - 1 gousse d'ail
 - 2 c. à s. d'huile
 - ½ c. à c. de cumin, paprika ou piment
-- 3 à 5 c. à s. d'eau de cuisson du niébé ou d'eau
+- 3 à 5 c. à s. d'eau de cuisson des pois chiches ou d'eau
 - Légumes : carottes, concombre, poivron, coupés en bâtonnets
 
 **Préparation**
 
-1. Mixez le niébé, la pâte de sésame ou d'arachide, le citron, l'ail, l'huile et le cumin, en ajoutant de l'eau petit à petit, jusqu'à obtenir une purée lisse et onctueuse.
+1. Mixez les pois chiches, la purée de sésame ou d'arachide, le citron, l'ail, l'huile et le cumin, en ajoutant de l'eau petit à petit, jusqu'à obtenir une purée lisse et onctueuse.
 2. Goûtez, ajoutez une petite pincée de sel si nécessaire.
 3. Servez avec les bâtonnets de légumes, du pain complet ou des galettes. Se conserve 3 jours au réfrigérateur.
 
 **Intérêt nutritionnel.** Une tartinade riche en **protéines**, en **fibres** et en **fer**, accompagnée de légumes crus riches en vitamines. Elle remplace avantageusement la mayonnaise ou le beurre dans les sandwichs. **Points forts :** protéines végétales, fibres, légumes crus.
 
-**Astuce budget.** Le niébé coûte bien moins cher que les pois chiches traditionnellement utilisés.
+**Astuce budget.** Fait maison avec des pois chiches secs, le houmous revient beaucoup moins cher que celui du commerce, et il est moins salé. La purée d'arachide, souvent moins chère que le tahini, le remplace très bien.
 
-**Variante.** En Europe, préparez la version classique aux pois chiches. Ajoutez des betteraves cuites ou des poivrons grillés pour changer de couleur et de goût.
+**Variante.** Préparez-le avec des haricots blancs, des lentilles ou des haricots à œil noir. Ajoutez des betteraves cuites ou des poivrons grillés pour changer de couleur et de goût.
 
 ## 51.4 — Biscuits avoine-banane sans sucre ajouté
 
@@ -118,11 +118,11 @@
 3. Mélangez-les avec l'huile et les épices, étalez-les sur une plaque recouverte de papier cuisson, sans les superposer.
 4. Faites cuire 25 à 30 minutes, en les retournant à mi-cuisson. Arrêtez la cuisson quand elles sont **dorées**, pas brunes (→ chapitre 37).
 
-**Intérêt nutritionnel.** Une alternative aux frites et à l'alloco frits, avec beaucoup moins d'huile. La patate douce orange apporte du **bêta-carotène** en quantité et des **fibres**. **Points forts :** vitamine A, fibres, peu de matières grasses.
+**Intérêt nutritionnel.** Une alternative aux frites et aux bananes plantains frites, avec beaucoup moins d'huile. La patate douce orange apporte du **bêta-carotène** en quantité et des **fibres**. **Points forts :** vitamine A, fibres, peu de matières grasses.
 
-**Astuce budget.** La même recette fonctionne avec l'igname, le plantain ou les pommes de terre.
+**Astuce budget.** La même recette fonctionne avec les pommes de terre, le potiron, le panais, l'igname ou le plantain.
 
-**Variante.** Servez avec le moyo (recette 50.2) ou le houmous de niébé (recette 51.3).
+**Variante.** Servez avec la sauce tomate crue (recette 50.2) ou le houmous (recette 51.3).
 
 ## 51.6 — Salade de fruits de saison au citron vert et à la menthe
 
@@ -130,7 +130,7 @@
 
 **Ingrédients**
 
-- Environ 1 kg de fruits de saison : mangue, papaye, ananas, orange, banane, goyave, pastèque
+- Environ 1 kg de fruits de saison : pommes, poires, oranges, kiwis, fruits rouges, ou mangue, papaye, ananas, banane, pastèque
 - Le jus et le zeste d'un citron vert
 - Quelques feuilles de menthe
 
@@ -144,15 +144,15 @@
 
 **Astuce budget.** Utilisez les fruits les moins chers du moment et ceux qui sont très mûrs.
 
-**Variante.** Servez avec un yaourt nature ou du lait caillé, et quelques arachides concassées. En Europe, utilisez pommes, poires, oranges, kiwis ou fruits rouges, selon la saison.
+**Variante.** Servez avec un yaourt nature ou du lait fermenté, et quelques noix ou arachides concassées. Choisissez toujours les fruits de saison, les moins chers et les plus savoureux.
 
-## 51.7 — Bissap maison peu sucré
+## 51.7 — Infusion glacée d'hibiscus peu sucrée
 
-*Sénégal, Bénin, Togo, Burkina Faso et toute l'Afrique de l'Ouest · 1,5 litre (6 verres) · Préparation 10 min · Infusion 15 min · Refroidissement 1 h · Coût : 💰*
+*Afrique de l'Ouest (bissap), Mexique (agua de jamaica), Égypte (karkadé) · 1,5 litre (6 verres) · Préparation 10 min · Infusion 15 min · Refroidissement 1 h · Coût : 💰*
 
 **Ingrédients**
 
-- 50 g de fleurs d'hibiscus séchées (bissap)
+- 50 g de fleurs d'hibiscus séchées
 - 1,5 litre d'eau
 - 1 bouquet de menthe fraîche
 - 1 morceau de gingembre, ou quelques écorces d'ananas bien lavées (facultatif)
@@ -164,21 +164,21 @@
 1. Rincez rapidement les fleurs à l'eau froide.
 2. Portez l'eau à ébullition, ajoutez les fleurs, le gingembre ou les écorces d'ananas, et laissez frémir 5 minutes. Retirez du feu, ajoutez la menthe et laissez infuser 10 minutes.
 3. Filtrez. Ajoutez le sucre tant que la boisson est chaude, et la vanille ou la fleur d'oranger.
-4. Laissez refroidir, puis conservez au réfrigérateur ou dans un canari. Consommez dans les 2 à 3 jours.
+4. Laissez refroidir, puis conservez au réfrigérateur. Consommez dans les 2 à 3 jours.
 
-**Intérêt nutritionnel.** Préparé ainsi, ce bissap contient environ **quatre fois moins de sucre** qu'un soda. Il est riche en polyphénols, et de petits essais suggèrent un léger effet favorable sur la tension artérielle (→ chapitre 16), à condition qu'il soit peu sucré. C'est une boisson agréable, pas un traitement. **Points forts :** peu sucré, polyphénols, désaltérant.
+**Intérêt nutritionnel.** Préparée ainsi, cette infusion contient environ **quatre fois moins de sucre** qu'un soda. Il est riche en polyphénols, et de petits essais suggèrent un léger effet favorable sur la tension artérielle (→ chapitre 16), à condition qu'il soit peu sucré. C'est une boisson agréable, pas un traitement. **Points forts :** peu sucré, polyphénols, désaltérant.
 
-**Astuce budget.** Les fleurs séchées sont très bon marché et se conservent longtemps. Les fleurs peuvent être infusées une seconde fois pour une boisson plus légère.
+**Astuce budget.** Les fleurs séchées sont bon marché et se conservent longtemps. Les fleurs peuvent être infusées une seconde fois pour une boisson plus légère.
 
-**Variante.** Réduisez le sucre d'une cuillère chaque semaine, jusqu'à le supprimer. En Europe, les fleurs d'hibiscus se trouvent dans les épiceries africaines et en herboristerie.
+**Variante.** Réduisez le sucre d'une cuillère chaque semaine, jusqu'à le supprimer. Les fleurs d'hibiscus se trouvent en épicerie exotique, en magasin bio et en herboristerie. Servie chaude, c'est une tisane agréable en hiver.
 
 > **⚠️ Précautions**
 >
-> Les femmes enceintes et les personnes qui prennent un traitement contre l'hypertension ou le diabète peuvent boire du bissap comme boisson occasionnelle, mais elles ne doivent pas l'utiliser en grande quantité comme un « remède », et doivent en parler à leur médecin.
+> Les femmes enceintes et les personnes qui prennent un traitement contre l'hypertension ou le diabète peuvent boire de l'infusion d'hibiscus comme boisson occasionnelle, mais elles ne doivent pas l'utiliser en grande quantité comme un « remède », et doivent en parler à leur médecin.
 
 ## 51.8 — Jus de gingembre maison peu sucré
 
-*Afrique de l'Ouest · 1,5 litre (6 verres) · Préparation 15 min · Repos 1 h · Coût : 💰*
+*Afrique de l'Ouest, Caraïbes, Asie · 1,5 litre (6 verres) · Préparation 15 min · Repos 1 h · Coût : 💰*
 
 **Ingrédients**
 
@@ -197,11 +197,11 @@
 4. Filtrez dans un tamis fin ou un linge propre, en pressant bien. Ajoutez le jus de citron et sucrez légèrement.
 5. Conservez au frais et consommez dans les 2 jours.
 
-**Intérêt nutritionnel.** Une boisson tonique et rafraîchissante, beaucoup moins sucrée que les jus de gingembre vendus dans la rue. Le gingembre contribue au goût et peut soulager certaines nausées (●●○), mais il ne « booste » pas l'immunité et ne soigne aucune maladie (→ chapitre 22). **Points forts :** peu sucré, désaltérant.
+**Intérêt nutritionnel.** Une boisson tonique et rafraîchissante, beaucoup moins sucrée que les jus de gingembre et les *ginger beers* du commerce. Le gingembre contribue au goût et peut soulager certaines nausées (●●○), mais il ne « booste » pas l'immunité et ne soigne aucune maladie (→ chapitre 22). **Points forts :** peu sucré, désaltérant.
 
-**Astuce budget.** Le gingembre frais est bon marché sur les marchés d'Afrique de l'Ouest. Dilué avec davantage d'eau, il désaltère toute la famille.
+**Astuce budget.** Le gingembre frais se trouve partout et se conserve plusieurs semaines au réfrigérateur, ou des mois au congélateur. Dilué avec davantage d'eau, il désaltère toute la famille.
 
-**Variante.** Mélangez moitié jus de gingembre, moitié bissap. En Europe, le gingembre frais se trouve partout.
+**Variante.** Mélangez moitié jus de gingembre, moitié infusion d'hibiscus. En hiver, servez-le chaud, avec du citron et une cuillère de miel.
 
 ---
 
@@ -210,13 +210,13 @@
 - Une bonne collation associe souvent **un fruit** et **une source de protéines** : arachides, yaourt, houmous, pois chiches.
 - **Arachides grillées maison**, **pois chiches croustillants** et **frites de patate douce au four** remplacent avantageusement chips et fritures.
 - Les **bananes très mûres** sucrent naturellement les biscuits.
-- Le **bissap** et le **jus de gingembre** faits maison, **peu sucrés**, sont d'excellentes alternatives aux sodas.
+- L'**infusion d'hibiscus** et le **jus de gingembre** faits maison, **peu sucrés**, sont d'excellentes alternatives aux sodas.
 - Réduisez le sucre des boissons maison **progressivement**, d'une cuillère à la fois.
 
 ### 3 conseils pour passer à l'action
 
 1. **Grillez un bocal d'arachides** pour la semaine.
-2. **Préparez une carafe de bissap** avec deux fois moins de sucre que d'habitude.
+2. **Préparez une carafe d'infusion d'hibiscus** avec deux fois moins de sucre que d'habitude.
 3. **Remplacez les biscuits du goûter** des enfants par des biscuits avoine-banane.
 
 ### Mon action pour demain

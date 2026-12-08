@@ -42,7 +42,7 @@ Associez le nouveau geste à une routine déjà bien installée, qui servira de 
 
 ### 3. La stratégie du « si… alors… »
 
-Les psychologues appellent cela les **intentions d'implémentation**. Il s'agit de prévoir à l'avance sa réaction dans une situation précise : « **Si** j'ai faim à 16 heures au bureau, **alors** je mange la banane et les arachides que j'ai apportées. » « **Si** on me propose un soda au maquis, **alors** je demande de l'eau ou un bissap. » Une grande synthèse de près de cent études a montré que cette technique simple augmente nettement les chances d'atteindre ses objectifs (●●○)[^c53-2].
+Les psychologues appellent cela les **intentions d'implémentation**. Il s'agit de prévoir à l'avance sa réaction dans une situation précise : « **Si** j'ai faim à 16 heures au bureau, **alors** je mange la banane et les arachides que j'ai apportées. » « **Si** on me propose un soda au restaurant, **alors** je demande de l'eau ou une infusion. » Une grande synthèse de près de cent études a montré que cette technique simple augmente nettement les chances d'atteindre ses objectifs (●●○)[^c53-2].
 
 ### 4. Ajouter avant d'enlever
 
@@ -53,7 +53,7 @@ Il est plus facile et plus motivant d'**ajouter** des aliments favorables que de
 Nous mangeons en grande partie ce qui est **visible**, **accessible** et **pratique**. Plutôt que de compter sur sa volonté, il est plus efficace d'organiser son environnement :
 
 - mettre une **corbeille de fruits** sur la table et ranger les biscuits hors de vue, ou ne pas en acheter ;
-- garder une **carafe d'eau fraîche** au réfrigérateur ou dans le canari ;
+- garder une **carafe d'eau fraîche** au réfrigérateur ou sur la table ;
 - préparer des **légumes lavés et coupés** à l'avance ;
 - emporter une **bouteille d'eau** et une **collation** quand on sort ;
 - ne pas garder de **sodas** en réserve à la maison ;

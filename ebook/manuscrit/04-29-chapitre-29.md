@@ -57,21 +57,21 @@ Ce diagnostic ne peut être posé que par un médecin, après avoir écarté d'a
 
 ## L'intolérance au lactose
 
-Le **lactose** est le sucre du lait. Pour le digérer, l'intestin a besoin d'une enzyme, la **lactase**. Chez la plupart des adultes dans le monde, et en particulier en Afrique de l'Ouest et en Asie, la production de lactase diminue après l'enfance. Le lactose non digéré fermente alors dans le côlon et peut provoquer ballonnements, douleurs et diarrhée.
+Le **lactose** est le sucre du lait. Pour le digérer, l'intestin a besoin d'une enzyme, la **lactase**. Chez la plupart des adultes dans le monde, et en particulier en Asie, en Afrique et en Amérique latine, la production de lactase diminue après l'enfance. Le lactose non digéré fermente alors dans le côlon et peut provoquer ballonnements, douleurs et diarrhée.
 
 **Ce qui aide :**
 
 - Il n'est généralement **pas nécessaire de supprimer** tous les produits laitiers : la plupart des personnes intolérantes supportent une petite quantité de lait (un verre), surtout au cours d'un repas.
-- Les produits **fermentés**, comme le **yaourt**, le **lait caillé** et les fromages affinés, sont bien mieux tolérés (→ chapitre 18).
+- Les produits **fermentés**, comme le **yaourt**, le **lait fermenté** et les fromages affinés, sont bien mieux tolérés (→ chapitre 18).
 - Le calcium peut aussi venir d'autres sources : petits poissons avec arêtes, sésame, feuilles vertes (→ chapitre 21).
 
 ## L'ulcère et la gastrite
 
-Un **ulcère** est une plaie de la paroi de l'estomac ou du duodénum. La **gastrite** est une inflammation de la muqueuse de l'estomac. Leurs deux principales causes sont la bactérie ***Helicobacter pylori***, très répandue en Afrique de l'Ouest, et la prise d'**anti-inflammatoires** ou d'aspirine. Le tabac et l'alcool aggravent la situation. La découverte du rôle d'*Helicobacter pylori* a valu le prix Nobel de médecine 2005 à deux chercheurs australiens. Cette infection se diagnostique et se traite par antibiotiques.
+Un **ulcère** est une plaie de la paroi de l'estomac ou du duodénum. La **gastrite** est une inflammation de la muqueuse de l'estomac. Leurs deux principales causes sont la bactérie ***Helicobacter pylori***, qui infecte environ la moitié de l'humanité, et la prise d'**anti-inflammatoires** ou d'aspirine. Le tabac et l'alcool aggravent la situation. La découverte du rôle d'*Helicobacter pylori* a valu le prix Nobel de médecine 2005 à deux chercheurs australiens. Cette infection se diagnostique et se traite par antibiotiques.
 
 > **✕ Idée reçue : « Le piment donne des ulcères. »**
 >
-> Le piment, si présent dans les cuisines d'Afrique de l'Ouest, est souvent accusé de « trouer l'estomac ». Les études ne montrent pas que le piment provoque des ulcères (✕). Certains travaux suggèrent même que la capsaïcine, la substance qui donne son piquant au piment, pourrait avoir un effet protecteur sur la muqueuse de l'estomac (●○○). En revanche, chez une personne qui a déjà un reflux, une gastrite ou un ulcère, le piment peut **aggraver les brûlures** : il est alors raisonnable de le réduire, le temps que la muqueuse cicatrise. Si vous avez des douleurs d'estomac persistantes, ne vous contentez pas de supprimer le piment : consultez, pour rechercher *Helicobacter pylori*.
+> Le piment, si présent dans les cuisines d'Asie, d'Afrique et d'Amérique latine, est souvent accusé de « trouer l'estomac ». Les études ne montrent pas que le piment provoque des ulcères (✕). Certains travaux suggèrent même que la capsaïcine, la substance qui donne son piquant au piment, pourrait avoir un effet protecteur sur la muqueuse de l'estomac (●○○). En revanche, chez une personne qui a déjà un reflux, une gastrite ou un ulcère, le piment peut **aggraver les brûlures** : il est alors raisonnable de le réduire, le temps que la muqueuse cicatrise. Si vous avez des douleurs d'estomac persistantes, ne vous contentez pas de supprimer le piment : consultez, pour rechercher *Helicobacter pylori*.
 
 ## Les diarrhées infectieuses
 
@@ -111,7 +111,7 @@ En cas de diarrhée, consultez **en urgence** devant des signes de **déshydrata
 
 - **Constipation** : fibres augmentées progressivement, eau, activité physique, régularité.
 - **Reflux** : repas moins copieux, dîner tôt, perte de poids, moins d'alcool et de tabac, tête du lit surélevée.
-- **Intolérance au lactose** : très fréquente chez l'adulte en Afrique de l'Ouest ; les **produits fermentés** (yaourt, lait caillé) sont bien tolérés.
+- **Intolérance au lactose** : très fréquente chez l'adulte dans la plupart des régions du monde ; les **produits fermentés** (yaourt, lait fermenté) sont bien tolérés.
 - Les ulcères sont surtout dus à ***Helicobacter pylori*** et aux **anti-inflammatoires**, pas au piment.
 - **Diarrhée** : la **solution de réhydratation orale**, le **zinc** chez l'enfant et la poursuite de l'alimentation sauvent des vies.
 
@@ -119,7 +119,7 @@ En cas de diarrhée, consultez **en urgence** devant des signes de **déshydrata
 
 1. **Gardez des sachets de SRO** dans votre pharmacie familiale.
 2. **Dînez au moins deux heures avant de vous coucher**, surtout si vous avez des brûlures d'estomac.
-3. **Remplacez le lait par du yaourt ou du lait caillé** si le lait vous provoque des ballonnements.
+3. **Remplacez le lait par du yaourt ou du lait fermenté** si le lait vous provoque des ballonnements.
 
 ### Mon action pour demain
 

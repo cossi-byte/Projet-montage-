@@ -1,6 +1,6 @@
 # Chapitre 25 — Le diabète de type 2
 
-> Le diabète touche aujourd'hui près de 600 millions d'adultes dans le monde, et l'Afrique est la région où il progresse le plus vite. Il peut abîmer le cœur, les reins, les yeux, les nerfs et les pieds. Pourtant, c'est aussi l'une des maladies chroniques pour lesquelles la prévention par l'alimentation et l'activité physique a été le mieux démontrée.
+> Le diabète touche aujourd'hui près de 600 millions d'adultes dans le monde, et il progresse le plus vite dans les pays à revenu faible ou intermédiaire. Il peut abîmer le cœur, les reins, les yeux, les nerfs et les pieds. Pourtant, c'est aussi l'une des maladies chroniques pour lesquelles la prévention par l'alimentation et l'activité physique a été le mieux démontrée.
 
 ## Comprendre la maladie
 
@@ -12,7 +12,7 @@ Il existe plusieurs formes de diabète :
 - le **diabète de type 2** représente environ 90 % des cas. C'est de lui que traite ce chapitre ;
 - le **diabète gestationnel** apparaît pendant la grossesse. Il disparaît généralement après l'accouchement, mais augmente fortement le risque de diabète de type 2 plus tard, pour la mère comme pour l'enfant.
 
-Selon la Fédération internationale du diabète, environ **589 millions d'adultes** vivaient avec un diabète dans le monde en 2024, et en Afrique, près de trois personnes diabétiques sur quatre ne savent pas qu'elles le sont[^c25-1].
+Selon la Fédération internationale du diabète, environ **589 millions d'adultes** vivaient avec un diabète dans le monde en 2024, et environ quatre sur dix ne savaient pas qu'elles l'étaient[^c25-1].
 
 ## Comment il s'installe
 
@@ -20,7 +20,7 @@ Le diabète de type 2 se développe lentement, souvent sur une dizaine d'années
 
 1. **La résistance à l'insuline.** Les cellules répondent de moins en moins bien à l'insuline. La « clé » tourne mal dans la serrure. L'excès de graisse **abdominale** et de graisse dans le **foie**, ainsi que l'inactivité physique, en sont les principales causes.
 2. **Le pancréas compense.** Pour maintenir une glycémie normale, il fabrique davantage d'insuline. Pendant des années, la glycémie reste normale ou presque.
-3. **Le prédiabète.** Le pancréas commence à s'épuiser. La glycémie à jeun ou après les repas s'élève un peu, sans atteindre les seuils du diabète (→ chapitre 24). C'est le stade où se trouve Afi.
+3. **Le prédiabète.** Le pancréas commence à s'épuiser. La glycémie à jeun ou après les repas s'élève un peu, sans atteindre les seuils du diabète (→ chapitre 24). C'est le stade où se trouve Nadia.
 4. **Le diabète.** La production d'insuline ne suffit plus. La glycémie reste élevée en permanence et abîme progressivement les vaisseaux et les nerfs.
 
 Les symptômes (soif intense, envie fréquente d'uriner, fatigue, amaigrissement, infections à répétition, vision trouble) apparaissent tardivement, ou pas du tout. **On peut être diabétique depuis des années sans le savoir.**
@@ -48,16 +48,16 @@ Une perte de poids de 5 à 7 %, c'est 4 à 5 kg pour une personne de 70 kg : un 
 ### Les choix alimentaires qui comptent
 
 - **Les boissons sucrées** : leur consommation régulière est associée à une augmentation nette du risque de diabète, en partie indépendamment du poids (●●●)[^c25-3]. C'est le premier levier (→ chapitre 35).
-- **Les céréales complètes et peu raffinées** (fonio, mil, sorgho, maïs entier, riz complet ou étuvé, pain complet) plutôt que les céréales très raffinées : associées à un risque plus faible (●●○) (→ chapitre 10).
-- **Les fibres et les légumineuses** (niébé, haricots, lentilles, pois d'Angole) : elles ralentissent l'absorption du glucose et améliorent la sensibilité à l'insuline (●●○) (→ chapitres 9 et 14).
+- **Les céréales complètes et peu raffinées** (flocons d'avoine, orge, boulgour, riz complet ou étuvé, pain complet, maïs entier, mil) plutôt que les céréales très raffinées : associées à un risque plus faible (●●○) (→ chapitre 10).
+- **Les fibres et les légumineuses** (lentilles, pois chiches, haricots, pois cassés) : elles ralentissent l'absorption du glucose et améliorent la sensibilité à l'insuline (●●○) (→ chapitres 9 et 14).
 - **Les légumes, en particulier les légumes-feuilles**, associés à un risque plus faible (●●○).
 - **Les oléagineux** (arachides, noix de cajou) à la place de grignotages sucrés ou salés (●●○).
-- **La quantité de féculents** : une boule de pâte ou une montagne de riz, même de céréale traditionnelle, apporte beaucoup de glucose. La règle de l'assiette (→ chapitre 6) aide à rééquilibrer : moins de pâte, plus de sauce aux légumes, une source de protéines.
+- **La quantité de féculents** : une montagne de riz, de pâtes ou de pain, même de céréale complète, apporte beaucoup de glucose. La règle de l'assiette (→ chapitre 6) aide à rééquilibrer : moins de féculent, plus de légumes, une source de protéines.
 - **Les viandes transformées et la viande rouge en excès** sont associées à un risque plus élevé (●●○).
 
-> **🌍 Ici et ailleurs : l'index glycémique, un outil utile mais imparfait ●●○**
+> **🌍 Dans le monde : l'index glycémique, un outil utile mais imparfait ●●○**
 >
-> L'**index glycémique** (IG) indique la vitesse à laquelle un aliment fait monter la glycémie. Le pain blanc, le riz blanc très cuit, la purée et les sodas ont un IG élevé ; les légumineuses, la plupart des fruits entiers, l'avoine, le pain complet au levain ou l'igname ont un IG plus bas. L'IG varie toutefois beaucoup selon la variété, la cuisson et ce qu'on mange en même temps. Une **pâte de maïs accompagnée d'une sauce gombo aux légumes et au poisson** n'a pas le même effet sur la glycémie que la pâte seule. Plutôt que de calculer des index, retenez trois principes : **des céréales peu raffinées, des fibres à chaque repas, des portions de féculents raisonnables**.
+> L'**index glycémique** (IG) indique la vitesse à laquelle un aliment fait monter la glycémie. Le pain blanc, le riz blanc très cuit, la purée et les sodas ont un IG élevé ; les légumineuses, la plupart des fruits entiers, l'avoine, le pain complet au levain ou les pâtes *al dente* ont un IG plus bas. L'IG varie toutefois beaucoup selon la variété, la cuisson et ce qu'on mange en même temps. Un **riz accompagné de légumes, de lentilles et d'un filet d'huile** n'a pas le même effet sur la glycémie que le riz seul. Plutôt que de calculer des index, retenez trois principes : **des céréales peu raffinées, des fibres à chaque repas, des portions de féculents raisonnables**.
 
 ### Le sucre donne-t-il le diabète ?
 
@@ -75,14 +75,14 @@ L'alimentation est l'un des piliers du traitement du diabète de type 2, avec l'
 
 > **⚠️ Précautions : plantes, tisanes et « traitements naturels » du diabète**
 >
-> Tata Akossiwa a un jour arrêté ses comprimés pour une tisane « qui soigne le diabète » vendue au marché. Trois semaines plus tard, elle a été hospitalisée avec une glycémie très élevée. Le gombo, le moringa, la cannelle, le kinkéliba ou le vinaigre de cidre sont parfois présentés comme des traitements du diabète. Ce sont de bons aliments ou des boissons agréables, mais leurs effets sur la glycémie, quand ils existent, sont **faibles et inconstants** (●○○). **N'arrêtez jamais un traitement contre le diabète sans avis médical**, et signalez à votre médecin toute plante que vous prenez, car certaines peuvent aussi interagir avec les médicaments.
+> Tante Sophie a un jour arrêté ses comprimés pour une tisane « qui soigne le diabète » achetée sur internet. Trois semaines plus tard, elle a été hospitalisée avec une glycémie très élevée. La cannelle, le fenugrec, le melon amer, le gombo, le moringa ou le vinaigre de cidre sont parfois présentés comme des traitements du diabète. Ce sont de bons aliments ou des boissons agréables, mais leurs effets sur la glycémie, quand ils existent, sont **faibles et inconstants** (●○○). **N'arrêtez jamais un traitement contre le diabète sans avis médical**, et signalez à votre médecin toute plante que vous prenez, car certaines peuvent aussi interagir avec les médicaments.
 
 ## Les habitudes à améliorer
 
 - **Supprimer ou réduire fortement les boissons sucrées**, y compris les jus industriels.
 - **Remplacer une partie des céréales raffinées** par des céréales complètes ou traditionnelles.
 - **Manger des légumineuses** au moins trois fois par semaine.
-- **Remplir la moitié de l'assiette de légumes** et réduire la portion de pâte, de riz ou de foutou.
+- **Remplir la moitié de l'assiette de légumes** et réduire la portion de riz, de pâtes, de pain ou de pommes de terre.
 - **Marcher d'un bon pas** au moins 30 minutes par jour, cinq jours par semaine, et **interrompre les longues périodes assises**. Une marche de dix à quinze minutes après le repas aide à faire baisser la glycémie.
 - **Viser une perte de poids modeste** en cas de surpoids : 5 à 7 % du poids.
 - **Dormir suffisamment** et **ne pas fumer**.
@@ -109,13 +109,13 @@ Consultez **en urgence** si une personne diabétique présente des troubles de l
 
 ### 3 conseils pour passer à l'action
 
-1. **Remplacez chaque boisson sucrée** de la journée par de l'eau, du bissap ou de la citronnelle non sucrés.
+1. **Remplacez chaque boisson sucrée** de la journée par de l'eau ou des infusions non sucrées.
 2. **Ajoutez une légumineuse** à au moins trois repas cette semaine.
 3. **Marchez dix minutes après le dîner**, chaque jour.
 
 ### Mon action pour demain
 
-Demain, **réduisez d'un quart votre portion de pâte, de riz ou de foutou** au déjeuner, et ajoutez à la place une louche de sauce aux légumes.
+Demain, **réduisez d'un quart votre portion de riz, de pâtes ou de pain** au déjeuner, et ajoutez à la place une portion de légumes.
 
 ---
 

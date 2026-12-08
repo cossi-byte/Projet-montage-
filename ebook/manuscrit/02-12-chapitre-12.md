@@ -1,6 +1,6 @@
 # Chapitre 12 — Les bonnes matières grasses
 
-> L'huile est partout dans nos cuisines : dans la sauce, dans la friture, dans la pâte d'arachide. Pendant des années, on a conseillé de manger le moins gras possible. On sait aujourd'hui que la qualité des graisses compte davantage que leur quantité totale. Certaines protègent le cœur, d'autres l'abîment. Encore faut-il savoir les reconnaître.
+> L'huile et le beurre sont partout dans nos cuisines : dans la sauce, dans la friture, dans la pâtisserie, dans les plats tout prêts. Pendant des années, on a conseillé de manger le moins gras possible. On sait aujourd'hui que la qualité des graisses compte davantage que leur quantité totale. Certaines protègent le cœur, d'autres l'abîment. Encore faut-il savoir les reconnaître.
 
 ## 1. Les graisses expliquées simplement
 
@@ -62,7 +62,7 @@ Suggestion d'infographie : barres horizontales empilées pour chaque matière gr
 
 ### Le cas de l'huile de palme rouge
 
-L'**huile de palme rouge** non raffinée occupe une place importante dans les cuisines du golfe de Guinée. Elle est souvent au cœur de débats passionnés. La science invite à la nuance.
+L'huile de palme est l'huile la plus produite au monde. Raffinée, elle se cache dans d'innombrables produits industriels. Non raffinée, l'**huile de palme rouge** occupe une place importante dans les cuisines d'Afrique de l'Ouest et centrale, du nord-est du Brésil (huile de *dendê*) et de certaines régions d'Asie du Sud-Est. Elle est souvent au cœur de débats passionnés. La science invite à la nuance.
 
 - **Ses atouts** : non raffinée, elle est l'une des sources naturelles les plus riches en **bêta-carotène** (provitamine A), ce qui lui donne sa couleur rouge, ainsi qu'en vitamine E. Dans des régions où la carence en vitamine A est fréquente, de petites quantités ont un intérêt nutritionnel réel (●●○).
 - **Ses limites** : elle contient environ **50 % de graisses saturées**, surtout de l'acide palmitique, qui fait monter le LDL-cholestérol lorsqu'on en consomme beaucoup, par comparaison avec les huiles liquides (●●●).
@@ -95,8 +95,8 @@ L'**huile de palme rouge** non raffinée occupe une place importante dans les cu
 
 > **⚠️ Précautions**
 >
-> - **Huiles vendues en vrac** : choisissez des huiles claires, sans odeur de rance, conservées à l'abri du soleil. Méfiez-vous des huiles de couleur anormale ou de provenance douteuse. Des fraudes, comme l'ajout de colorants dans l'huile de palme, ont été signalées dans la région.
-> - **Huiles « enrichies en vitamine A »** : dans plusieurs pays d'Afrique de l'Ouest, des huiles de cuisson enrichies en vitamine A sont proposées pour lutter contre la carence. Ce sont de bons choix (→ chapitre 15).
+> - **Huiles vendues en vrac** : choisissez des huiles claires, sans odeur de rance, conservées à l'abri du soleil. Méfiez-vous des huiles de couleur anormale ou de provenance douteuse. Des fraudes, comme l'ajout de colorants dans l'huile de palme ou le coupage d'huiles d'olive avec des huiles moins chères, ont été signalées dans plusieurs pays.
+> - **Huiles « enrichies en vitamine A »** : dans plusieurs pays d'Afrique et d'Asie, des huiles de cuisson enrichies en vitamine A sont proposées pour lutter contre la carence. Ce sont de bons choix (→ chapitre 15).
 > - **Personnes ayant un cholestérol élevé** : les conseils de ce chapitre s'appliquent avec encore plus d'importance. Ils complètent, sans le remplacer, le traitement éventuellement prescrit (→ chapitre 27).
 
 ---
@@ -112,7 +112,7 @@ L'**huile de palme rouge** non raffinée occupe une place importante dans les cu
 
 1. **Mesurez l'huile** de chaque plat avec une cuillère à soupe pendant une semaine.
 2. **Retirez à la louche l'huile qui remonte** à la surface des sauces avant de servir.
-3. **Achetez une huile riche en insaturés** (colza, soja ou olive) pour les crudités et les cuissons douces, si vous utilisez surtout de l'huile de palme ou du karité.
+3. **Achetez une huile riche en insaturés** (colza, soja ou olive) pour les crudités et les cuissons douces, si vous utilisez surtout du beurre, de l'huile de palme ou de l'huile de coco.
 
 ### Mon action pour demain
 

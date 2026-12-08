@@ -19,19 +19,19 @@ Quand cette pression est trop élevée en permanence, les artères s'abîment, s
 
 | Nutriment | Rôle pour le cœur et les vaisseaux | Bonnes sources (→ partie 2) |
 |---|---|---|
-| **Potassium** | Aide à éliminer le sodium, détend la paroi des vaisseaux, contribue à faire baisser la tension | Légumes-feuilles, haricots, banane, avocat, patate douce, igname (ch. 7 à 10) |
+| **Potassium** | Aide à éliminer le sodium, détend la paroi des vaisseaux, contribue à faire baisser la tension | Légumes-feuilles, haricots, banane, avocat, pomme de terre, patate douce (ch. 7 à 10) |
 | **Magnésium** | Participe à la contraction du muscle cardiaque et au rythme | Céréales complètes, légumineuses, arachides, noix de cajou, feuilles vertes |
 | **Fibres solubles** | Font baisser le LDL-cholestérol | Gombo, légumineuses, avoine, fruits (ch. 14) |
 | **Graisses insaturées** | Font baisser le LDL lorsqu'elles remplacent les graisses saturées | Huiles végétales liquides, oléagineux, poissons (ch. 12, 13) |
 | **Oméga-3 (EPA, DHA)** | Régulent le rythme cardiaque et l'inflammation, abaissent les triglycérides | Sardines, maquereau, petits poissons gras (ch. 11) |
 | **Nitrates végétaux** | Transformés dans le corps en monoxyde d'azote, qui dilate les vaisseaux | Légumes-feuilles, betterave (●●○) |
-| **Polyphénols** | Effets favorables sur l'endothélium, encore à l'étude | Fruits, légumes, thé, cacao, bissap (●○○ à ●●○) |
+| **Polyphénols** | Effets favorables sur l'endothélium, encore à l'étude | Fruits, légumes, thé, cacao, infusion d'hibiscus (●○○ à ●●○) |
 
 Plus que tel ou tel nutriment, c'est **l'ensemble de l'alimentation** qui protège le cœur. Les deux modèles alimentaires les mieux étudiés, le **régime méditerranéen** et le **régime DASH**, ont en commun beaucoup de légumes, de fruits, de légumineuses, de céréales complètes et d'oléagineux, des huiles végétales, du poisson, peu de viande rouge et transformée, peu de sel et peu de sucres ajoutés. Leurs effets démontrés sur la tension artérielle et les événements cardiovasculaires sont présentés aux chapitres 26 et 27.
 
-> **🔬 Ce que dit la science : le bissap ●●○**
+> **🔬 Ce que dit la science : l'infusion d'hibiscus ●●○**
 >
-> Le bissap, infusion de fleurs d'hibiscus (*Hibiscus sabdariffa*), est très populaire en Afrique de l'Ouest. Plusieurs petits essais cliniques suggèrent qu'il fait légèrement baisser la tension artérielle, de quelques millimètres de mercure[^c16-1]. C'est un résultat intéressant, mais les essais sont de petite taille et de durée courte. Surtout, le bénéfice disparaît si le bissap est chargé de sucre. Buvez-le **peu sucré**, comme une boisson agréable, et non comme un traitement de l'hypertension (→ recette au chapitre 51).
+> L'infusion de fleurs d'hibiscus (*Hibiscus sabdariffa*) est très populaire dans de nombreuses régions du monde : bissap en Afrique de l'Ouest, karkadé en Égypte et au Soudan, *agua de jamaica* au Mexique et en Amérique centrale, *sorrel* dans les Caraïbes. Plusieurs petits essais cliniques suggèrent qu'il fait légèrement baisser la tension artérielle, de quelques millimètres de mercure[^c16-1]. C'est un résultat intéressant, mais les essais sont de petite taille et de durée courte. Surtout, le bénéfice disparaît si l'infusion est chargée de sucre. Buvez-le **peu sucré**, comme une boisson agréable, et non comme un traitement de l'hypertension (→ recette au chapitre 51).
 
 ## Les habitudes favorables
 
@@ -71,7 +71,7 @@ Et dans tous les cas, faites **mesurer votre tension artérielle** régulièreme
 
 1. **Réduisez d'un cube** la quantité de bouillon dans vos sauces, et compensez avec de l'ail, de l'oignon et du piment.
 2. **Marchez d'un bon pas 30 minutes** au moins cinq jours par semaine.
-3. **Remplacez une boisson sucrée ou alcoolisée** par un bissap maison peu sucré ou de l'eau.
+3. **Remplacez une boisson sucrée ou alcoolisée** par une infusion d'hibiscus maison peu sucrée ou de l'eau.
 
 ### Mon action pour demain
 

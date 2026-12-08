@@ -1,10 +1,10 @@
 # Chapitre 9 — Les légumineuses : les protéines oubliées
 
-> Le niébé, les haricots, le voandzou, le soja : ces graines modestes nourrissent l'humanité depuis des millénaires. Elles apportent des protéines, des fibres et des minéraux pour un prix imbattable. Pourtant, en ville, elles reculent au profit de la viande et des produits transformés. Ce chapitre plaide pour leur retour au centre de l'assiette.
+> Les lentilles, les pois chiches, les haricots, le soja : ces graines modestes nourrissent l'humanité depuis des millénaires. Elles apportent des protéines, des fibres et des minéraux pour un prix imbattable. Pourtant, en ville, elles reculent au profit de la viande et des produits transformés. Ce chapitre plaide pour leur retour au centre de l'assiette.
 
 ## 1. Les principaux nutriments
 
-Les **légumineuses** sont les graines de plantes de la famille des fabacées, récoltées sèches : haricots, niébé, lentilles, pois chiches, pois, fèves, soja, voandzou. On les appelle aussi **légumes secs**.
+Les **légumineuses** sont les graines de plantes de la famille des fabacées, récoltées sèches : lentilles, pois chiches, haricots (dont le niébé), pois, fèves, soja. On les appelle aussi **légumes secs**.
 
 Pour 100 g de graines sèches, elles apportent en moyenne :
 
@@ -14,7 +14,7 @@ Pour 100 g de graines sèches, elles apportent en moyenne :
 - du **fer**, du **zinc**, du **magnésium**, du **potassium** et des **folates** ;
 - très peu de matières grasses, sauf le soja et l'arachide.
 
-Une fois cuites, elles absorbent beaucoup d'eau : 100 g de niébé sec donnent environ 250 g de niébé cuit.
+Une fois cuites, elles absorbent beaucoup d'eau : 100 g de haricots secs donnent environ 250 g de haricots cuits.
 
 ## 2. Leur rôle dans l'organisme
 
@@ -24,7 +24,7 @@ Les protéines des légumineuses servent, comme toutes les protéines, à constr
 
 Les protéines des légumineuses sont riches en **lysine**, un acide aminé essentiel dont les céréales manquent. Les céréales apportent les acides aminés **soufrés**, dont les légumineuses sont moins pourvues. Associées au cours de la journée, elles forment une **protéine complète**, comparable à celle de la viande.
 
-Les cuisines traditionnelles l'ont compris bien avant les nutritionnistes : **riz-haricot** (ayimolou au Togo, atassi au Bénin, waakye au Ghana), **maïs et niébé**, **pâte et sauce au niébé**, **pain et haricots**, ou ailleurs **dal et riz** en Inde, **houmous et pain** au Proche-Orient. Il n'est pas nécessaire de les associer dans le même repas : sur l'ensemble de la journée, cela suffit.
+Les cuisines traditionnelles l'ont compris bien avant les nutritionnistes : **dal et riz** en Inde, **houmous et pain** ou **falafels** au Proche-Orient, **couscous aux pois chiches** au Maghreb, **tortillas de maïs et haricots** au Mexique, **riz et haricots** au Brésil, dans les Caraïbes et en Afrique de l'Ouest, **soupe miso et riz** au Japon, **pâtes aux lentilles ou aux haricots** en Italie. Il n'est pas nécessaire de les associer dans le même repas : sur l'ensemble de la journée, cela suffit.
 
 ## 3. Les bénéfices pour la santé
 
@@ -40,17 +40,16 @@ Elles ont enfin un avantage décisif : **elles coûtent beaucoup moins cher que 
 
 | Légumineuse | Particularités | Idées d'utilisation |
 |---|---|---|
-| **Niébé** (haricot à œil noir) | Très répandu en Afrique de l'Ouest, riche en protéines, folates et fer | Akara, sauce au niébé, riz-haricot, salade, purée |
-| **Haricots rouges, blancs, bruns** | Riches en fibres et en potassium | Ragoûts, soupes, riz-haricot |
-| **Voandzou** (pois bambara, pois de terre) | Culture locale résistante à la sécheresse, bonne teneur en protéines | Bouilli, en purée, en farine |
-| **Soja** | Le plus riche en protéines (environ 35 %), contient aussi de bonnes graisses | **Tofu béninois** (fromage de soja), lait de soja, farine pour enrichir les bouillies |
-| **Lentilles** (vertes, corail) | Cuisson rapide, sans trempage | Dal, soupes, salades |
-| **Pois chiches** | Très polyvalents | Houmous, ragoûts, grillés en collation |
+| **Lentilles** (vertes, brunes, corail) | Cuisson rapide, sans trempage | Dal, soupes, salades, sauce bolognaise végétale |
+| **Pois chiches** | Très polyvalents | Houmous, falafels, couscous, curry, grillés en collation |
+| **Haricots rouges, noirs, blancs** | Riches en fibres et en potassium | Chili, ragoûts, soupes, riz et haricots |
+| **Niébé** (haricot à œil noir) | Riche en protéines, folates et fer, très cultivé en Afrique, en Asie et dans le sud des États-Unis | Akara, ragoûts, riz et haricots, salade |
+| **Soja** | Le plus riche en protéines (environ 35 %), contient aussi de bonnes graisses | **Tofu**, tempeh, edamame, lait de soja, miso |
 | **Fèves, petits pois, pois cassés** | Bonnes sources de protéines et de fibres | Soupes, purées |
 
-> **🍳 En cuisine : le tofu béninois**
+> **🍳 En cuisine : le tofu, une protéine du monde entier**
 >
-> Au Bénin, le **fromage de soja** (tofu) est fabriqué artisanalement et vendu frit au bord des routes. C'est une protéine complète, bon marché et polyvalente. Pour une version plus légère, achetez-le non frit et faites-le sauter à la poêle avec très peu d'huile, des oignons, de la tomate et du piment, ou ajoutez-le en dés dans une sauce aux légumes (→ recette au chapitre 50).
+> Né en Chine il y a deux mille ans, le **tofu** (fromage de soja) est aujourd'hui fabriqué partout, de l'Asie à l'Afrique de l'Ouest, où il est souvent vendu frit au bord des routes, jusqu'aux supermarchés d'Europe et des Amériques. C'est une protéine complète, bon marché et polyvalente. Pour une version plus légère, achetez-le non frit et faites-le sauter à la poêle avec très peu d'huile, des oignons, de la tomate et du piment, ou ajoutez-le en dés dans une sauce aux légumes (→ recette au chapitre 50).
 
 L'**arachide** est botaniquement une légumineuse. Mais sa richesse en matières grasses la rapproche des oléagineux : elle est traitée au chapitre 13.
 
@@ -85,7 +84,7 @@ L'**arachide** est botaniquement une légumineuse. Mais sa richesse en matières
 > **⚠️ Précautions**
 >
 > - **Ne jamais consommer de haricots rouges crus ou insuffisamment cuits.** Ils contiennent une lectine, la phytohémagglutinine, qui peut provoquer en quelques heures des vomissements et des diarrhées importants. Elle est détruite par une **ébullition franche d'au moins 10 minutes**, puis une cuisson complète. Une cuisson douce prolongée à basse température, comme dans certaines mijoteuses, ne suffit pas.
-> - **Fèves et déficit en G6PD.** Le déficit en G6PD est une anomalie héréditaire des globules rouges, fréquente en Afrique de l'Ouest. Chez les personnes concernées, la consommation de **fèves** (*Vicia faba*) peut déclencher une destruction brutale des globules rouges, le favisme. Les autres légumineuses (niébé, haricots, lentilles, soja) ne sont pas concernées. Si vous ou vos enfants avez ce déficit, évitez les fèves.
+> - **Fèves et déficit en G6PD.** Le déficit en G6PD est une anomalie héréditaire des globules rouges, fréquente en Afrique, autour de la Méditerranée, au Moyen-Orient et en Asie. Chez les personnes concernées, la consommation de **fèves** (*Vicia faba*) peut déclencher une destruction brutale des globules rouges, le favisme. Les autres légumineuses (lentilles, pois chiches, haricots, soja) ne sont pas concernées. Si vous ou vos enfants avez ce déficit, évitez les fèves.
 > - **Goutte.** Les légumineuses contiennent des purines, mais les études ne montrent pas qu'elles augmentent le risque de crise de goutte, contrairement à la viande, à la bière et aux boissons sucrées (→ chapitre 21). Elles n'ont pas à être supprimées.
 > - **Maladies rénales avancées.** Elles peuvent imposer de limiter le potassium et le phosphore, abondants dans les légumineuses. Suivez les consignes de votre médecin.
 > - **Allergies.** L'allergie au soja existe, surtout chez l'enfant. L'arachide est une allergie fréquente et potentiellement grave (→ chapitre 13).
@@ -103,12 +102,12 @@ L'**arachide** est botaniquement une légumineuse. Mais sa richesse en matières
 ### 3 conseils pour passer à l'action
 
 1. **Mangez des légumineuses au moins trois fois par semaine**, puis visez une portion par jour.
-2. **Remplacez une fois par semaine la viande** de votre sauce par du niébé, des haricots ou du tofu.
+2. **Remplacez une fois par semaine la viande** de votre sauce par des lentilles, des haricots ou du tofu.
 3. **Cuisez une grande quantité** de haricots le week-end et congelez-les en portions.
 
 ### Mon action pour demain
 
-Ce soir, **mettez à tremper une tasse de niébé ou de haricots**. Demain, cuisinez-les en sauce ou en salade.
+Ce soir, **mettez à tremper une tasse de pois chiches ou de haricots** (ou achetez des lentilles, qui n'ont pas besoin de trempage). Demain, cuisinez-les en sauce ou en salade.
 
 ---
 

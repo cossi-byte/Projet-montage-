@@ -17,14 +17,14 @@ Le cerveau se construit très tôt. Pendant la grossesse et les deux premières 
 | **Glucose** (issu des glucides) | Carburant principal du cerveau | Céréales peu raffinées, tubercules, légumineuses, fruits (ch. 8 à 10) |
 | **Oméga-3 (DHA)** | Structure des membranes des neurones, développement du cerveau et de la rétine | Sardines, maquereau, petits poissons gras, œufs (ch. 11) |
 | **Iode** | Fabrication des hormones thyroïdiennes, indispensables au développement du cerveau | Sel iodé, poissons de mer (ch. 15) |
-| **Fer** | Transport de l'oxygène, fabrication des neurotransmetteurs | Petits poissons, viande, foie, niébé, feuilles (ch. 15) |
+| **Fer** | Transport de l'oxygène, fabrication des neurotransmetteurs | Petits poissons, viande, foie, lentilles, feuilles vertes (ch. 15) |
 | **Vitamine B12 et folates** | Fonctionnement des nerfs, fabrication de la gaine qui protège les fibres nerveuses | B12 : produits animaux. Folates : feuilles vertes, légumineuses |
 | **Choline** | Fabrication d'un neurotransmetteur important pour la mémoire | Œufs, foie, poisson, soja |
 | **Eau** | Une déshydratation, même légère, peut réduire l'attention et provoquer des maux de tête | Eau, fruits, soupes (ch. 3) |
 
 > **🔬 Ce que dit la science : l'iode et le cerveau ●●●**
 >
-> Selon l'OMS, la carence en iode est la **première cause évitable de lésions cérébrales** et de retard intellectuel dans le monde. Pendant la grossesse, une carence sévère peut entraîner chez l'enfant des troubles graves et irréversibles du développement. Des carences plus modérées peuvent réduire les capacités intellectuelles de toute une population. L'iodation universelle du sel, en place dans de nombreux pays d'Afrique de l'Ouest, est l'une des interventions de santé publique les plus efficaces et les moins coûteuses jamais mises en œuvre[^c17-1].
+> Selon l'OMS, la carence en iode est la **première cause évitable de lésions cérébrales** et de retard intellectuel dans le monde. Pendant la grossesse, une carence sévère peut entraîner chez l'enfant des troubles graves et irréversibles du développement. Des carences plus modérées peuvent réduire les capacités intellectuelles de toute une population. L'iodation universelle du sel, en place aujourd'hui dans plus de 120 pays, est l'une des interventions de santé publique les plus efficaces et les moins coûteuses jamais mises en œuvre[^c17-1].
 
 ## Alimentation, mémoire et humeur
 

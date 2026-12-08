@@ -8,9 +8,9 @@ Il n'existe **pas d'aliment interdit**, sauf en cas d'allergie ou de prescriptio
 
 Les interdits stricts ont souvent l'effet inverse de celui recherché : ils rendent l'aliment encore plus désirable, et lorsqu'on « craque », on en mange beaucoup, avec un sentiment de culpabilité qui pousse à abandonner tous ses efforts. Mieux vaut **savourer pleinement** un plaisir choisi, en quantité raisonnable, que de lutter contre une envie qui finira par l'emporter.
 
-> **🌍 Ici et ailleurs : nos cuisines sont déjà une richesse**
+> **🌍 Dans le monde : les cuisines traditionnelles sont déjà une richesse**
 >
-> Bien manger ne signifie pas abandonner sa cuisine pour adopter des plats venus d'ailleurs. Les cuisines d'Afrique de l'Ouest, avec leurs sauces aux feuilles et au gombo, leurs légumineuses, leurs céréales traditionnelles, leurs petits poissons et leurs fruits, contiennent déjà tous les éléments d'une alimentation protectrice. Ce sont surtout l'excès d'huile, de cube et de sucre, et l'arrivée des produits ultra-transformés, qui posent problème. Revisiter ses recettes plutôt que les abandonner permet de garder le plaisir, l'identité et le lien avec les anciens, comme Afi et sa mère l'ont fait avec la sauce gombo.
+> Bien manger ne signifie pas abandonner sa cuisine pour adopter des plats venus d'ailleurs. Presque toutes les cuisines traditionnelles du monde, qu'elles soient méditerranéennes, asiatiques, africaines, latino-américaines ou d'Europe du Nord, reposent sur des légumes, des légumineuses, des céréales simples, un peu de poisson ou de viande et des fruits : elles contiennent déjà tous les éléments d'une alimentation protectrice. Ce sont surtout l'excès d'huile, de sel, de cube et de sucre, et l'arrivée des produits ultra-transformés, qui posent problème. Revisiter ses recettes plutôt que les abandonner permet de garder le plaisir, l'identité et le lien avec les anciens, comme Nadia et sa mère l'ont fait avec leur ragoût du dimanche.
 
 ## Écouter sa faim et sa satiété
 
@@ -39,10 +39,10 @@ Les changements sont plus faciles et plus durables quand **toute la famille** y 
 
 ## Fêtes, cérémonies, mariages et funérailles
 
-En Afrique de l'Ouest, les cérémonies familiales et religieuses sont nombreuses, et la nourriture y occupe une place centrale. Refuser un plat peut être perçu comme un manque de respect. Quelques stratégies permettent d'y participer pleinement sans tout remettre en cause :
+Dans toutes les cultures, les fêtes familiales et religieuses, les mariages, les anniversaires et les funérailles se célèbrent autour de la table, et la nourriture y occupe une place centrale. Dans bien des familles, refuser un plat peut être perçu comme un manque de respect. Quelques stratégies permettent d'y participer pleinement sans tout remettre en cause :
 
 - **Ne pas arriver affamé** : mangez un fruit ou une petite collation avant de partir.
-- **Commencer par les légumes**, les salades, les sauces aux feuilles ou le poisson.
+- **Commencer par les légumes**, les salades, les plats de légumes ou le poisson.
 - **Se servir une petite portion** de chaque plat, plutôt qu'une grande portion de quelques-uns.
 - **Alterner** les boissons alcoolisées ou sucrées avec de l'eau.
 - **Bouger** : danser est une excellente activité physique.
@@ -74,7 +74,7 @@ Un repère simple : si vos choix sont favorables **la plupart du temps**, par ex
 ### L'essentiel à retenir
 
 - Il n'existe **pas d'aliment interdit** : c'est l'ensemble de l'alimentation, sur la durée, qui compte. Le **plaisir** fait partie de la santé.
-- Nos **cuisines traditionnelles** sont une richesse à revisiter, pas à abandonner.
+- Les **cuisines traditionnelles** sont une richesse à revisiter, pas à abandonner.
 - **Écouter sa faim et sa satiété** aide à manger la quantité qui nous convient : on s'arrête quand on est rassasié, pas quand l'assiette est vide.
 - Les changements durent plus longtemps quand **toute la famille** y participe ; un enfant peut avoir besoin de goûter un aliment **8 à 15 fois** avant de l'accepter.
 - Les **fêtes** et les **écarts** font partie de la vie : l'important est de **reprendre ses habitudes** ensuite, sans culpabilité.

@@ -1,6 +1,6 @@
 # Chapitre 13 — Oléagineux et graines : petites portions, grands apports
 
-> Une poignée d'arachides grillées, quelques noix de cajou, une cuillère de sésame, une sauce aux graines de courge : les oléagineux et les graines concentrent dans un petit volume de bonnes graisses, des protéines, des fibres et des minéraux. Le Bénin et le Togo en produisent d'excellents. Il suffit de les choisir nature, bien conservés, et d'en manger une poignée par jour.
+> Une poignée d'arachides grillées, quelques noix ou amandes, une cuillère de sésame, des graines de courge sur une salade : les oléagineux et les graines concentrent dans un petit volume de bonnes graisses, des protéines, des fibres et des minéraux. Inutile de les choisir rares ou chers. Il suffit de les choisir nature, bien conservés, et d'en manger une poignée par jour.
 
 ## 1. Les principaux nutriments
 
@@ -33,17 +33,17 @@ Malgré leur richesse en calories, les études ne montrent pas que les oléagine
 
 | Aliment | Atouts | Idées d'utilisation |
 |---|---|---|
-| **Arachides** | Protéines (environ 25 %), graisses mono-insaturées, niacine, folates ; très bon marché | Grillées nature, pâte d'arachide maison, sauce, dans les bouillies |
+| **Arachides** | Protéines (environ 25 %), graisses mono-insaturées, niacine, folates ; très bon marché | Grillées nature, purée d'arachide maison, sauces (mafé, satay), dans le porridge |
 | **Noix de cajou** | Magnésium, zinc, cuivre, graisses mono-insaturées | Nature en collation, concassées sur un plat ou une salade |
-| **Sésame** | **Calcium** (dans les graines entières), fer, magnésium | Graines grillées sur les plats, pâte de sésame, bonbons maison peu sucrés |
-| **Graines de courge (egusi, gussi)** | Protéines, zinc, magnésium, fer | Sauce egusi, épaississant des sauces |
+| **Sésame** | **Calcium** (dans les graines entières), fer, magnésium | Graines grillées sur les plats, tahini (purée de sésame) dans le houmous |
+| **Graines de courge et de tournesol** | Protéines, zinc, magnésium, fer | Sur les salades et les soupes, dans les sauces (sauce egusi en Afrique de l'Ouest, pipián au Mexique) |
 | **Noix de coco** | Fibres ; graisses surtout saturées | Râpée en petite quantité ; le lait de coco reste occasionnel |
-| **Noix, amandes, noisettes** (Europe) | Oméga-3 (noix), vitamine E, calcium (amandes) | Collations, salades, porridge |
-| **Graines de lin, de chia** | Oméga-3 végétaux, fibres | Moulues pour le lin ; à remplacer par le sésame ou l'egusi si le budget est serré |
+| **Noix, amandes, noisettes** | Oméga-3 (noix), vitamine E, calcium (amandes) | Collations, salades, porridge |
+| **Graines de lin, de chia** | Oméga-3 végétaux, fibres | Moulues pour le lin ; à remplacer par le sésame ou les graines de courge si le budget est serré |
 
-> **🌍 Ici et ailleurs**
+> **🌍 Dans le monde**
 >
-> Le Bénin compte parmi les grands producteurs africains de **noix de cajou**, et l'arachide est cultivée dans toute la région. Ces produits sont parfois exportés sans être valorisés localement. Pourtant, une poignée de noix de cajou ou d'arachides apporte des bénéfices comparables à ceux des amandes et des noix vantées dans les livres occidentaux. Inutile d'acheter des graines de chia importées.
+> Chaque région a ses oléagineux bon marché : l'arachide en Afrique, en Asie et dans les Amériques, la noix de cajou en Inde, au Viêt Nam et en Afrique de l'Ouest, la noix et la noisette en Europe, le sésame au Moyen-Orient, les graines de courge en Amérique latine. Une poignée d'arachides ou de graines de tournesol apporte des bénéfices comparables à ceux des amandes, des pistaches ou des noix de pécan, souvent bien plus chères. Inutile d'acheter des graines exotiques importées.
 
 ## 5. Bien les préparer et les consommer
 
@@ -51,21 +51,21 @@ Malgré leur richesse en calories, les études ne montrent pas que les oléagine
 
 **Nature avant tout.** Choisissez des arachides et des noix de cajou grillées à sec, non salées, non sucrées et non frites. Les versions salées, caramélisées, frites ou enrobées perdent une partie de leur intérêt.
 
-**La pâte d'arachide maison.** Torréfiez les arachides, retirez la peau, broyez-les longuement jusqu'à obtenir une pâte. Sans sucre, sans huile ajoutée et sans sel, elle est bien meilleure que de nombreuses pâtes industrielles. Utilisez-la avec modération dans les sauces : une sauce arachide se fait très bien avec moins de pâte et davantage de légumes (→ recette au chapitre 49).
+**La purée d'arachide maison.** Torréfiez les arachides, retirez la peau, broyez-les longuement jusqu'à obtenir une pâte. Sans sucre, sans huile ajoutée et sans sel, elle est bien meilleure que de nombreux « beurres de cacahuète » industriels. Utilisez-la avec modération dans les sauces : une sauce arachide se fait très bien avec moins de pâte et davantage de légumes (→ recette au chapitre 49).
 
 **Griller les graines.** Quelques minutes à sec dans une poêle suffisent à révéler l'arôme du sésame et des graines de courge.
 
 **Remplacer, pas ajouter.** Pour profiter des bienfaits sans excès de calories, mangez les oléagineux **à la place** des biscuits, des beignets ou des chips, pas en plus.
 
-> **🍳 En cuisine : le klouikloui et les arachides caramélisées**
+> **🍳 En cuisine : les noix enrobées et caramélisées**
 >
-> Le klouikloui, ces bâtonnets d'arachide frits très appréciés au Bénin, et les arachides enrobées de sucre font partie du patrimoine gourmand. Ils sont toutefois riches en huile de friture ou en sucre. Gardez-les comme plaisir occasionnel et préférez au quotidien les arachides simplement grillées.
+> Les cacahuètes enrobées ou caramélisées, les noix de cajou grillées au miel, les pralines et les bâtonnets d'arachide frits font partie du patrimoine gourmand de nombreux pays. Ils sont toutefois riches en huile de friture ou en sucre. Gardez-les comme plaisir occasionnel et préférez au quotidien les arachides simplement grillées.
 
 ## 6. Précautions
 
 > **⚠️ Précautions : les aflatoxines**
 >
-> Les arachides, le maïs, le sorgho et certaines autres graines peuvent être contaminés par des moisissures, en particulier *Aspergillus flavus*, qui produisent des **aflatoxines**. Ces toxines sont classées **cancérogènes certains pour l'homme** par le Centre international de recherche sur le cancer (CIRC)[^c13-3]. Elles s'attaquent surtout au foie. Le risque de cancer du foie est **fortement multiplié** chez les personnes qui sont à la fois exposées aux aflatoxines et porteuses du virus de l'hépatite B, fréquent en Afrique de l'Ouest (●●●). Chez l'enfant, l'exposition chronique est aussi associée à un retard de croissance (●●○).
+> Les arachides, le maïs, le sorgho et certaines autres graines peuvent être contaminés par des moisissures, en particulier *Aspergillus flavus*, qui produisent des **aflatoxines**. Ces toxines sont classées **cancérogènes certains pour l'homme** par le Centre international de recherche sur le cancer (CIRC)[^c13-3]. Elles s'attaquent surtout au foie. Le risque de cancer du foie est **fortement multiplié** chez les personnes qui sont à la fois exposées aux aflatoxines et porteuses du virus de l'hépatite B, fréquent en Afrique subsaharienne et en Asie de l'Est (●●●). Chez l'enfant, l'exposition chronique est aussi associée à un retard de croissance (●●○).
 >
 > **Comment se protéger :**
 >
@@ -90,7 +90,7 @@ Malgré leur richesse en calories, les études ne montrent pas que les oléagine
 
 - Les oléagineux et les graines apportent **graisses insaturées, protéines, fibres, vitamine E, magnésium et zinc**.
 - Une **poignée quotidienne** (environ 30 g) est associée à moins de maladies cardiovasculaires. L'essai PREDIMED l'a confirmé dans le cadre d'une alimentation méditerranéenne (●●●).
-- **Arachides, noix de cajou, sésame et egusi** valent largement les amandes et les graines de chia importées.
+- **Arachides, graines de tournesol et de courge, sésame** valent largement les amandes et les graines exotiques importées.
 - Choisissez-les **nature**, sans sel, sans sucre et sans friture, et mangez-les **à la place** d'autres collations.
 - **Aflatoxines** : triez, séchez et stockez au sec. Faites-vous **vacciner contre l'hépatite B**.
 

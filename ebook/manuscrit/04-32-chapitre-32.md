@@ -6,7 +6,7 @@
 
 Un **cancer** se développe quand des cellules accumulent des **anomalies de leur ADN** qui les font se multiplier de façon incontrôlée. Elles forment une tumeur, envahissent les tissus voisins et peuvent essaimer à distance (métastases). Ces anomalies s'accumulent au fil des années, sous l'effet de l'âge, du hasard, de l'hérédité et de facteurs extérieurs : tabac, alcool, certaines infections, certains polluants, rayonnements, alimentation et surpoids.
 
-En Afrique subsaharienne, les cancers les plus fréquents sont ceux du **sein**, du **col de l'utérus** et de la **prostate**, puis ceux du **foie** et du **côlon-rectum**. Une part importante d'entre eux est liée à des **infections** : le papillomavirus pour le col de l'utérus, les virus des hépatites B et C pour le foie. Ils sont souvent diagnostiqués tard, quand les traitements sont moins efficaces.
+Dans le monde, les cancers les plus fréquents sont ceux du **poumon**, du **sein**, du **côlon-rectum** et de la **prostate**. Dans les pays à revenu faible ou intermédiaire, une part importante des cancers est liée à des **infections** : le papillomavirus pour le col de l'utérus, les virus des hépatites B et C pour le foie, *Helicobacter pylori* pour l'estomac. Ils y sont souvent diagnostiqués tard, quand les traitements sont moins efficaces.
 
 ## Les niveaux de preuve : un sujet où la prudence s'impose
 
@@ -80,7 +80,7 @@ Le dépistage permet de repérer certains cancers à un stade précoce, quand il
 
 - **col de l'utérus** : examen par inspection visuelle ou test de détection du papillomavirus, proposé aux femmes à partir de 25-30 ans selon les pays ;
 - **sein** : examen clinique des seins par un professionnel, et mammographie selon l'âge et les pays ; consultez rapidement en cas de boule, de rétraction du mamelon ou d'écoulement ;
-- **côlon-rectum** : en Europe, un test de recherche de sang dans les selles est proposé tous les deux ans à partir de 50 ans ;
+- **côlon-rectum** : dans de nombreux pays, un test de recherche de sang dans les selles est proposé tous les deux ans à partir de 50 ans (parfois dès 45 ans), ou une coloscopie selon les recommandations locales ;
 - **foie** : surveillance régulière des personnes porteuses de l'hépatite B ;
 - **prostate** : le dépistage se discute avec le médecin, à partir de 50 ans, ou de 45 ans pour les hommes d'ascendance africaine, plus exposés.
 

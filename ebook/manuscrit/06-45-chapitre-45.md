@@ -1,21 +1,21 @@
 # Chapitre 45 — Zéro gaspillage : conserver, avec ou sans réfrigérateur
 
-> Une tomate qui pourrit dans le panier, un reste de sauce oublié, un sac de niébé envahi par les insectes : chaque aliment perdu, c'est de l'argent, du travail et des nutriments qui disparaissent. Nos grands-mères savaient conserver sans réfrigérateur. Ces savoir-faire, associés à quelques règles modernes, permettent de gaspiller beaucoup moins.
+> Une tomate qui pourrit dans le panier, un reste de sauce oublié au fond du réfrigérateur, un paquet de riz envahi par les insectes : chaque aliment perdu, c'est de l'argent, du travail et des nutriments qui disparaissent. Nos grands-mères, partout dans le monde, savaient conserver sans réfrigérateur. Ces savoir-faire, associés à quelques règles modernes, permettent de gaspiller beaucoup moins.
 
 ## L'ampleur du problème
 
-Selon le Programme des Nations unies pour l'environnement, environ **1 milliard de tonnes** de nourriture ont été gaspillées dans le monde en 2022, soit près d'un cinquième des aliments disponibles pour les consommateurs. Plus de la moitié de ce gaspillage a lieu **dans les foyers**[^c45-1]. En Afrique de l'Ouest, une grande partie des pertes survient aussi après la récolte, faute de moyens de séchage, de stockage et de transport adaptés.
+Selon le Programme des Nations unies pour l'environnement, environ **1 milliard de tonnes** de nourriture ont été gaspillées dans le monde en 2022, soit près d'un cinquième des aliments disponibles pour les consommateurs. Plus de la moitié de ce gaspillage a lieu **dans les foyers**[^c45-1]. Dans les pays à revenu faible, une grande partie des pertes survient aussi après la récolte, faute de moyens de séchage, de stockage et de transport adaptés.
 
 ## Conserver sans réfrigérateur
 
 ### Les céréales, les légumineuses et les arachides
 
-Les grains mal stockés sont attaqués par les **insectes** (charançons, bruches du niébé), les **rongeurs** et les **moisissures**, qui peuvent produire des **aflatoxines** dangereuses pour le foie (→ chapitre 13).
+Les grains mal stockés sont attaqués par les **insectes** (charançons, mites alimentaires, bruches des haricots), les **rongeurs** et les **moisissures**, qui peuvent produire des **aflatoxines** dangereuses pour le foie (→ chapitre 13).
 
 - **Bien sécher** les grains avant de les stocker : ils doivent craquer sous la dent.
 - **Trier** et éliminer les grains moisis, décolorés, ratatinés ou percés.
 - **Stocker au sec, au frais et à l'abri de la lumière**, dans des récipients **hermétiques** (fûts, bidons ou bocaux bien fermés), surélevés du sol et éloignés des murs humides.
-- **Utiliser les sacs hermétiques à triple paroi** : en privant les insectes d'oxygène, ils protègent le niébé et les céréales pendant plusieurs mois sans insecticide. Ces sacs, mis au point pour l'Afrique et diffusés dans de nombreux pays de la région, ont montré leur efficacité pour réduire les pertes de niébé[^c45-2].
+- **Utiliser les sacs hermétiques à triple paroi** : en privant les insectes d'oxygène, ils protègent les légumineuses et les céréales pendant plusieurs mois sans insecticide. Ces sacs, mis au point pour les petits producteurs et diffusés dans de nombreux pays d'Afrique et d'Asie, ont montré leur efficacité pour réduire les pertes de haricots[^c45-2]. À la maison, des bocaux en verre bien fermés font très bien l'affaire.
 - **Ne jamais utiliser de pesticides** non destinés au stockage des aliments, ni de produits chimiques vendus sans étiquette.
 - **Appliquer la règle « premier entré, premier sorti »** : consommer d'abord les stocks les plus anciens.
 
@@ -24,16 +24,16 @@ Les grains mal stockés sont attaqués par les **insectes** (charançons, bruche
 - **Conserver à l'ombre et au frais**, dans un endroit aéré, sur une claie ou dans un panier, plutôt que dans un sac plastique fermé.
 - **Séparer** les fruits qui mûrissent vite (bananes, mangues, avocats, tomates) des légumes, car ils dégagent un gaz qui accélère le mûrissement de leurs voisins.
 - **Trier régulièrement** et utiliser en priorité les produits les plus mûrs ou abîmés.
-- **Le pot-canari réfrigérant** : un pot en terre placé dans un pot plus grand, l'espace entre les deux étant rempli de sable humide, recouvert d'un linge mouillé. L'évaporation de l'eau rafraîchit l'intérieur et permet de conserver les légumes plusieurs jours de plus, surtout en climat sec.
+- **Le réfrigérateur en terre cuite (« pot dans le pot »)** : un pot en terre placé dans un pot plus grand, l'espace entre les deux étant rempli de sable humide, recouvert d'un linge mouillé. L'évaporation de l'eau rafraîchit l'intérieur et permet de conserver les légumes plusieurs jours de plus, surtout en climat sec.
 
 ### Les méthodes traditionnelles
 
 | Technique | Exemples | Atouts |
 |---|---|---|
-| **Séchage au soleil** | Gombo, piment, feuilles (baobab, moringa), tomates, mangues, poisson | Conservation de plusieurs mois ; séchez sur une claie propre, à l'abri de la poussière et des animaux |
-| **Fermentation** | Akassa, mawè, gari, afitin, lait caillé | Conservation, digestibilité et nutriments améliorés (→ chapitre 18) |
-| **Fumage** | Poisson | Préférez les fours améliorés (→ chapitre 38) |
-| **Transformation** | Pâte d'arachide, purée de tomate cuite, confitures peu sucrées | Valorise les surplus de saison |
+| **Séchage au soleil** | Herbes, piment, tomates, champignons, fruits (raisins, abricots, mangues), légumineuses, poisson | Conservation de plusieurs mois ; séchez sur une claie propre, à l'abri de la poussière et des animaux |
+| **Fermentation** | Choucroute, kimchi, légumes lactofermentés, yaourt, lait fermenté, kéfir, miso | Conservation, digestibilité et nutriments améliorés (→ chapitre 18) |
+| **Fumage** | Poisson, viande | Avec modération (→ chapitre 38) |
+| **Transformation** | Coulis de tomate en bocaux, purée d'arachide, compotes et confitures peu sucrées, légumes au vinaigre | Valorise les surplus de saison |
 
 ### Les plats cuits
 
@@ -103,8 +103,8 @@ En cas de doute, ne prenez pas de risque, en particulier pour les jeunes enfants
 ### L'essentiel à retenir
 
 - Près d'**un cinquième** de la nourriture est gaspillée dans le monde, dont plus de la moitié **dans les foyers**.
-- Les grains se conservent **secs, triés et dans des récipients hermétiques** ; les **sacs à triple paroi** protègent le niébé des insectes sans pesticide.
-- **Séchage, fermentation, pot-canari réfrigérant** : des solutions efficaces sans réfrigérateur.
+- Les grains se conservent **secs, triés et dans des récipients hermétiques** ; les **bocaux hermétiques** et les **sacs à triple paroi** protègent les grains des insectes sans pesticide.
+- **Séchage, fermentation, réfrigérateur en terre cuite** : des solutions efficaces sans réfrigérateur.
 - **« À consommer jusqu'au »** = ne plus manger après ; **« de préférence avant »** = encore consommable après si bien conservé.
 - Les **restes** se transforment facilement ; les **grains moisis**, les **conserves bombées** et les **plats oubliés à la chaleur** se jettent.
 

@@ -1,6 +1,6 @@
 # Chapitre 14 — Les fibres : le nutriment que presque tout le monde oublie
 
-> On ne les voit pas, on ne les goûte pas, on ne les digère même pas. Et pourtant, les fibres comptent parmi les nutriments les plus étroitement liés à une bonne santé. Les régimes traditionnels à base de mil, de sorgho, de niébé et de feuilles en étaient riches. L'alimentation urbaine moderne les a fait fondre.
+> On ne les voit pas, on ne les goûte pas, on ne les digère même pas. Et pourtant, les fibres comptent parmi les nutriments les plus étroitement liés à une bonne santé. Les régimes traditionnels du monde entier, à base de céréales peu raffinées, de légumineuses, de légumes et de fruits, en étaient riches. L'alimentation urbaine moderne les a fait fondre.
 
 ## 1. Qu'est-ce qu'une fibre ?
 
@@ -10,7 +10,7 @@ On distingue plusieurs types de fibres, aux effets complémentaires.
 
 | Type | Caractéristiques | Principales sources |
 |---|---|---|
-| **Fibres solubles** | Forment un gel au contact de l'eau ; ralentissent la digestion | Gombo, crincrin, légumineuses, avoine, orge, fruits (pectines), pulpe de baobab |
+| **Fibres solubles** | Forment un gel au contact de l'eau ; ralentissent la digestion | Légumineuses, avoine, orge, gombo, fruits (pectines), graines de lin et de chia |
 | **Fibres insolubles** | Ne se dissolvent pas ; augmentent le volume des selles et accélèrent le transit | Son des céréales complètes, peau des fruits et légumes, légumes-feuilles, graines |
 | **Fibres fermentescibles** | Servent de nourriture aux bactéries du côlon | Légumineuses, oignons, ail, banane, céréales complètes |
 | **Amidon résistant** | Amidon qui échappe à la digestion et se comporte comme une fibre | Banane plantain verte, légumineuses, féculents cuits puis refroidis |
@@ -46,16 +46,16 @@ Sur la base de ces travaux, l'OMS recommande aux adultes de consommer **au moins
 | Goyave | 1 grosse (100 g) | 5 g |
 | Avocat | ½ (75 g) | 5 g |
 | Patate douce cuite | 150 g | 5 g |
-| Pulpe de baobab en poudre | 1 cuillère à soupe (10 g) | 4 à 5 g |
+| Poire avec la peau | 1 moyenne | 5 g |
 | Pomme avec la peau | 1 moyenne | 4 g |
-| Pâte de maïs à base de farine complète | 250 g | 4 à 5 g |
+| Polenta ou pâte de maïs à base de farine complète | 250 g | 4 à 5 g |
 | Flocons d'avoine | 40 g | 4 g |
 | Pain complet | 2 tranches (60 g) | 4 g |
 | Mangue | 1 moyenne | 3 g |
 | Orange | 1 moyenne | 3 g |
 | Banane | 1 moyenne | 3 g |
 | Riz complet cuit | 150 g | 3 g |
-| Feuilles vertes cuites (épinards, gboma…) | 100 g | 2 à 3 g |
+| Feuilles vertes cuites (épinards, chou kale…) | 100 g | 2 à 3 g |
 | Gombo cuit | 100 g | 2,5 g |
 | Arachides | 30 g (une poignée) | 2,5 g |
 | Carotte crue | 1 moyenne | 2 g |
@@ -65,16 +65,16 @@ Sur la base de ces travaux, l'OMS recommande aux adultes de consommer **au moins
 
 *Valeurs moyennes arrondies, d'après les tables de composition des aliments (USDA, Ciqual, FAO/INFOODS). Elles varient selon les variétés et les préparations.*
 
-Ce tableau révèle un fait frappant : **une seule portion de légumineuses apporte autant de fibres que dix portions de riz blanc**. C'est pourquoi le riz-haricot est nutritionnellement bien supérieur au riz seul.
+Ce tableau révèle un fait frappant : **une seule portion de légumineuses apporte autant de fibres que dix portions de riz blanc**. C'est pourquoi un plat de riz et de haricots, ou de riz et de dal, est nutritionnellement bien supérieur au riz seul.
 
 ### Une journée type à plus de 30 g de fibres
 
-| Moment | Version Afrique de l'Ouest | Version Europe |
+| Moment | Exemple 1 | Exemple 2 |
 |---|---|---|
-| Petit-déjeuner | Bouillie de mil à la pâte d'arachide + 1 banane (≈ 7 g) | Porridge d'avoine + 1 pomme (≈ 8 g) |
-| Déjeuner | Riz-haricot (moitié riz, moitié niébé) + sauce tomate aux oignons (≈ 12 g) | Salade de lentilles, carottes râpées + 1 tranche de pain complet (≈ 16 g) |
+| Petit-déjeuner | Bouillie de céréales complètes (mil, maïs ou avoine) à la purée d'arachide + 1 banane (≈ 7 g) | Porridge d'avoine + 1 pomme (≈ 8 g) |
+| Déjeuner | Dal de lentilles et riz (moitié dal, moitié riz) + tomates en salade (≈ 12 g) | Salade de lentilles, carottes râpées + 1 tranche de pain complet (≈ 16 g) |
 | Collation | 1 orange + 1 poignée d'arachides (≈ 5,5 g) | 1 banane (≈ 3 g) |
-| Dîner | Pâte de maïs complet + sauce gboma et gombo au poisson (≈ 8 g) | Riz complet + légumes sautés (≈ 8 g) |
+| Dîner | Ragoût de poisson aux gombos et aux épinards + riz complet (≈ 8 g) | Riz complet + légumes sautés (≈ 8 g) |
 | **Total** | **≈ 32 g** | **≈ 35 g** |
 
 ## 5. Augmenter sans inconfort
@@ -88,7 +88,7 @@ Passer brusquement d'une alimentation pauvre en fibres à une alimentation très
 
 > **💰 Petit budget**
 >
-> Les aliments les plus riches en fibres, comme le niébé, les haricots, le mil, le sorgho, les feuilles et les fruits de saison, sont aussi parmi les moins chers du marché. Manger plus de fibres coûte en général moins cher que d'en manger peu.
+> Les aliments les plus riches en fibres, comme les lentilles, les haricots, les pois chiches, les flocons d'avoine, le chou et les fruits de saison, sont aussi parmi les moins chers du marché. Manger plus de fibres coûte en général moins cher que d'en manger peu.
 
 > **✕ Idée reçue : « Il suffit de prendre des fibres en poudre ou en gélules. »**
 >
@@ -114,7 +114,7 @@ Passer brusquement d'une alimentation pauvre en fibres à une alimentation très
 
 ### 3 conseils pour passer à l'action
 
-1. **Ajoutez des légumineuses** à au moins un repas par jour : riz-haricot, sauce au niébé, salade de lentilles.
+1. **Ajoutez des légumineuses** à au moins un repas par jour : riz et haricots, dal, houmous, salade de lentilles.
 2. **Choisissez une version complète** de votre féculent habituel : riz étuvé ou complet, pain complet, farine de maïs moins tamisée.
 3. **Gardez la peau** des fruits et légumes qui se mangent avec (pomme, concombre, patate douce bien lavée).
 

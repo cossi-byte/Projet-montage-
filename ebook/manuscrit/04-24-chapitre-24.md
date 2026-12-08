@@ -4,7 +4,7 @@
 
 ## Pourquoi mesurer quand on se sent bien
 
-Au Bénin, l'enquête nationale de 2008 a montré que plus des trois quarts des personnes hypertendues **ignoraient** leur maladie (→ chapitre 1). En Afrique, on estime qu'environ trois quarts des adultes diabétiques ne sont **pas diagnostiqués**. Beaucoup découvrent leur maladie au moment d'une complication : un AVC, un infarctus, une plaie du pied qui ne guérit pas, une insuffisance rénale.
+Dans le monde, près de la moitié des personnes hypertendues **ignorent** leur maladie (→ chapitre 1), et environ quatre adultes diabétiques sur dix ne sont **pas diagnostiqués**. Dans les pays où l'accès aux soins est limité, ces proportions sont encore plus élevées. Beaucoup découvrent leur maladie au moment d'une complication : un AVC, un infarctus, une plaie du pied qui ne guérit pas, une insuffisance rénale.
 
 Pourtant, ces maladies se dépistent facilement, avec un tensiomètre, une goutte de sang, un mètre ruban et une balance. Plus elles sont repérées tôt, plus l'alimentation et l'activité physique peuvent jouer un rôle important, et plus les traitements, lorsqu'ils sont nécessaires, sont efficaces.
 
@@ -21,7 +21,7 @@ Les seuils ci-dessous sont des repères généraux, issus des recommandations de
 | **140/90 ou plus**, confirmée lors de plusieurs mesures | **Hypertension artérielle**[^c24-1] |
 | 180/110 ou plus | Très élevée : consulter rapidement |
 
-*En France et en Afrique francophone, la tension est souvent exprimée en centimètres de mercure : 14/9 correspond à 140/90 mmHg.*
+*Dans plusieurs pays francophones, la tension est souvent exprimée en centimètres de mercure : 14/9 correspond à 140/90 mmHg.*
 
 Une seule mesure élevée ne suffit pas pour parler d'hypertension : la tension varie au cours de la journée, avec le stress, l'effort ou le café. Le diagnostic repose sur **plusieurs mesures**, au repos, lors de consultations différentes, ou par **automesure** à domicile (→ chapitre 26).
 
@@ -34,7 +34,7 @@ Une seule mesure élevée ne suffit pas pour parler d'hypertension : la tension 
 
 *\* À confirmer par un second examen. Les seuils du prédiabète varient légèrement selon les organismes : l'OMS retient 1,10 g/L à jeun, l'Association américaine du diabète 1,00 g/L[^c24-2].*
 
-L'HbA1c n'est pas toujours disponible ni fiable partout : certaines anémies et certaines maladies de l'hémoglobine, fréquentes en Afrique de l'Ouest, comme la drépanocytose, peuvent fausser le résultat. Le médecin choisira l'examen le plus adapté.
+L'HbA1c n'est pas toujours disponible ni fiable partout : certaines anémies et certaines maladies de l'hémoglobine, comme la drépanocytose ou les thalassémies, fréquentes en Afrique, autour de la Méditerranée, au Moyen-Orient et en Asie, peuvent fausser le résultat. Le médecin choisira l'examen le plus adapté.
 
 ### 3. Le tour de taille
 
@@ -45,7 +45,7 @@ Le **tour de taille** se mesure debout, à mi-distance entre la dernière côte 
 | **Femmes** | Plus de 80 cm | **Plus de 88 cm** |
 | **Hommes** | Plus de 94 cm | **Plus de 102 cm** |
 
-*Seuils de l'OMS, établis principalement sur des populations européennes ; des seuils propres aux populations africaines sont encore à l'étude*[^c24-3]*. Un autre repère simple : le tour de taille ne devrait pas dépasser la moitié de la taille (par exemple, 85 cm pour une personne de 1,70 m).*
+*Seuils de l'OMS, établis principalement sur des populations d'origine européenne. Des seuils plus bas sont souvent recommandés pour les populations d'Asie du Sud et de l'Est (par exemple 80 cm pour les femmes et 90 cm pour les hommes), et des seuils propres à d'autres populations sont encore à l'étude*[^c24-3]*. Un autre repère simple : le tour de taille ne devrait pas dépasser la moitié de la taille (par exemple, 85 cm pour une personne de 1,70 m).*
 
 ### 4. L'indice de masse corporelle (IMC)
 
@@ -93,7 +93,7 @@ Les recommandations varient selon les pays et les ressources disponibles. À tit
 | **Bilan lipidique** | Dès 40 ans, plus tôt en cas de facteurs de risque | Selon l'avis médical, souvent tous les 3 à 5 ans |
 | **Bilan rénal** | En cas d'hypertension ou de diabète | Chaque année |
 
-Dans de nombreuses villes d'Afrique de l'Ouest, des **campagnes de dépistage gratuit** sont organisées régulièrement, par exemple lors de journées mondiales de lutte contre le diabète (14 novembre) ou l'hypertension (17 mai). Les pharmacies proposent souvent la prise de tension et la mesure de la glycémie capillaire à faible coût. Ces mesures ponctuelles sont utiles pour repérer un problème, mais un résultat anormal doit toujours être **confirmé** par un professionnel de santé.
+Dans de nombreux pays, des **campagnes de dépistage gratuit** sont organisées régulièrement, par exemple lors de journées mondiales de lutte contre le diabète (14 novembre) ou l'hypertension (17 mai). Les pharmacies proposent souvent la prise de tension et la mesure de la glycémie capillaire à faible coût. Ces mesures ponctuelles sont utiles pour repérer un problème, mais un résultat anormal doit toujours être **confirmé** par un professionnel de santé.
 
 > **💰 Petit budget**
 >
@@ -123,7 +123,7 @@ Recopiez ce tableau, ou utilisez la fiche imprimable de l'annexe C, et compléte
 
 1. **Faites mesurer votre tension** lors de votre prochain passage en pharmacie ou au centre de santé.
 2. **Mesurez votre tour de taille** avec un mètre ruban et notez-le.
-3. **Proposez à un membre de votre famille** de faire son bilan avec vous, comme Afi avec sa mère.
+3. **Proposez à un membre de votre famille** de faire son bilan avec vous, comme Nadia avec sa mère.
 
 ### Mon action pour demain
 

@@ -10,7 +10,7 @@ Le fonctionnement des os, des muscles et des articulations, ainsi que les nutrim
 
 L'**ostéoporose** est une diminution de la densité et une détérioration de la structure des os, qui deviennent **fragiles** et se cassent facilement, parfois à la suite d'un choc minime. Les fractures les plus caractéristiques touchent le **poignet**, les **vertèbres** (avec une perte de taille et un dos qui se voûte) et le **col du fémur**, à la hanche.
 
-Dans le monde, on estime qu'après 50 ans, environ **une femme sur trois** et **un homme sur cinq** feront une fracture liée à l'ostéoporose[^c31-1]. En Afrique subsaharienne, les données sont encore limitées. La densité osseuse est en moyenne plus élevée chez les personnes d'ascendance africaine, mais l'allongement de l'espérance de vie, l'urbanisation et la sédentarité font progresser le nombre de fractures.
+Dans le monde, on estime qu'après 50 ans, environ **une femme sur trois** et **un homme sur cinq** feront une fracture liée à l'ostéoporose[^c31-1]. Le risque varie selon les régions et les origines : la densité osseuse est par exemple en moyenne plus élevée chez les personnes d'ascendance africaine. Mais partout, l'allongement de l'espérance de vie, l'urbanisation et la sédentarité font progresser le nombre de fractures.
 
 ### Comment elle s'installe
 
@@ -44,9 +44,9 @@ Le dépistage repose sur l'évaluation des facteurs de risque et, quand c'est po
 
 Le **rachitisme** est un défaut de minéralisation des os chez l'enfant en croissance. Les os, trop mous, se déforment : jambes arquées, poignets épaissis, retard de croissance et de la marche. Chez l'adulte, le même défaut s'appelle l'**ostéomalacie** et provoque des douleurs osseuses et une faiblesse musculaire.
 
-Il est dû à un manque de **vitamine D** et, en Afrique de l'Ouest, souvent aussi à un manque de **calcium**. Des études menées notamment au Nigeria ont montré que des enfants pouvaient développer un rachitisme malgré un ensoleillement abondant, parce que leur alimentation était très pauvre en calcium ; un apport supplémentaire en calcium améliorait leur état[^c31-3].
+Il est dû à un manque de **vitamine D** et, dans certaines régions où l'alimentation est très pauvre en calcium, à un manque de **calcium**. Des études menées notamment au Nigeria ont montré que des enfants pouvaient développer un rachitisme malgré un ensoleillement abondant, parce que leur alimentation était très pauvre en calcium ; un apport supplémentaire en calcium améliorait leur état[^c31-3].
 
-**Prévention :** des aliments riches en calcium (petits poissons séchés écrasés avec leurs arêtes, sésame, feuilles vertes, lait caillé, yaourt) ; une exposition raisonnable au soleil ; l'allaitement maternel, puis une alimentation de complément variée.
+**Prévention :** des aliments riches en calcium (petits poissons séchés écrasés avec leurs arêtes, sésame, feuilles vertes, lait fermenté, yaourt) ; une exposition raisonnable au soleil ; l'allaitement maternel, puis une alimentation de complément variée.
 
 ## La fonte musculaire et les chutes chez la personne âgée
 
@@ -56,13 +56,13 @@ Avec l'âge, la masse et la force musculaires diminuent. Lorsque cette perte dev
 
 - des **exercices de renforcement musculaire** au moins deux fois par semaine, adaptés à ses capacités (●●●) ;
 - des **exercices d'équilibre** : se tenir sur un pied en se tenant à une table, marcher en ligne droite, danser (●●●) ;
-- des **protéines à chaque repas** : œuf, poisson, légumineuses, lait caillé. Les besoins en protéines augmentent légèrement avec l'âge, alors que l'appétit diminue souvent (●●○) ;
+- des **protéines à chaque repas** : œuf, poisson, légumineuses, lait fermenté. Les besoins en protéines augmentent légèrement avec l'âge, alors que l'appétit diminue souvent (●●○) ;
 - suffisamment de **vitamine D** ;
 - un **logement sécurisé** : éclairage la nuit, sol dégagé, barres d'appui, chaussures stables.
 
 > **✕ Idée reçue : « À mon âge, il est trop tard pour faire du sport. »**
 >
-> Il n'est jamais trop tard. Des essais menés chez des personnes de plus de 80 ans, y compris en maison de retraite, ont montré que des exercices de renforcement musculaire adaptés amélioraient la force, la vitesse de marche et l'équilibre en quelques semaines (●●●). Mama Ablavi, qui a 67 ans, peut commencer par se lever et s'asseoir dix fois de suite sur une chaise, deux fois par jour.
+> Il n'est jamais trop tard. Des essais menés chez des personnes de plus de 80 ans, y compris en maison de retraite, ont montré que des exercices de renforcement musculaire adaptés amélioraient la force, la vitesse de marche et l'équilibre en quelques semaines (●●●). Grand-mère Rose, qui a 67 ans, peut commencer par se lever et s'asseoir dix fois de suite sur une chaise, deux fois par jour.
 
 ## Quand consulter
 
@@ -74,14 +74,14 @@ Consultez après **toute fracture survenue lors d'un choc léger**, en cas de **
 
 - L'**ostéoporose** fragilise les os et expose aux fractures du poignet, des vertèbres et de la hanche. Elle se prépare dès la **jeunesse**, avec le capital osseux.
 - **Calcium, vitamine D, protéines** et surtout **activité physique** sont les piliers de la prévention ; **tabac, alcool, maigreur et sédentarité** sont à éviter.
-- Le **rachitisme** de l'enfant peut être dû au manque de vitamine D, mais aussi, en Afrique de l'Ouest, au manque de **calcium**.
+- Le **rachitisme** de l'enfant peut être dû au manque de vitamine D, mais aussi, quand l'alimentation en est très pauvre, au manque de **calcium**.
 - Chez la personne âgée, le **renforcement musculaire**, l'**équilibre** et des **protéines** à chaque repas préviennent la fonte musculaire et les chutes.
 - Il n'est **jamais trop tard** pour renforcer ses muscles.
 
 ### 3 conseils pour passer à l'action
 
 1. **Encouragez vos enfants à courir, sauter et jouer dehors** chaque jour.
-2. **Ajoutez une source de calcium à chaque repas** : petits poissons écrasés, sésame, feuilles vertes, lait caillé.
+2. **Ajoutez une source de calcium à chaque repas** : petits poissons écrasés, sésame, feuilles vertes, lait fermenté.
 3. **Sécurisez le logement d'un parent âgé** : éclairage, sol dégagé, tapis fixés.
 
 ### Mon action pour demain

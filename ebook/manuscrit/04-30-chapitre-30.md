@@ -4,7 +4,7 @@
 
 ## Comprendre les carences
 
-Une **carence** survient quand l'organisme ne reçoit pas assez d'un nutriment, ou ne parvient pas à l'absorber ou à l'utiliser, pendant une période suffisamment longue pour que ses réserves s'épuisent. Les carences en **micronutriments** (vitamines et minéraux) sont particulièrement fréquentes en Afrique de l'Ouest, du fait d'une alimentation parfois peu variée, très centrée sur les céréales et les tubercules, des infections et des parasites intestinaux, et des besoins élevés pendant la grossesse et la croissance.
+Une **carence** survient quand l'organisme ne reçoit pas assez d'un nutriment, ou ne parvient pas à l'absorber ou à l'utiliser, pendant une période suffisamment longue pour que ses réserves s'épuisent. Les carences en **micronutriments** (vitamines et minéraux) touchent environ deux milliards de personnes dans le monde. Elles sont particulièrement fréquentes dans les pays à revenu faible ou intermédiaire, du fait d'une alimentation parfois peu variée, très centrée sur les céréales et les tubercules, mais elles existent aussi dans les pays riches, chez les personnes qui mangent beaucoup de produits ultra-transformés, qui suivent des régimes restrictifs ou qui vivent dans la précarité. Elles s'expliquent aussi par des infections, des parasites intestinaux ou des besoins élevés pendant la grossesse et la croissance.
 
 **Les personnes les plus exposées :**
 
@@ -21,15 +21,15 @@ Une **carence** survient quand l'organisme ne reçoit pas assez d'un nutriment, 
 
 L'**anémie** est un manque d'hémoglobine, la protéine des globules rouges qui transporte l'oxygène. La carence en **fer** en est la première cause, mais pas la seule : le paludisme, les vers intestinaux, la drépanocytose et les carences en vitamine B12 ou en folates peuvent aussi en être responsables.
 
-L'anémie est très fréquente : en 2019, elle touchait **55 %** des femmes en âge d'avoir des enfants au Bénin et **46 %** au Togo, contre 30 % dans le monde[^c30-1]. Elle se manifeste par une **fatigue**, un essoufflement à l'effort, une pâleur (visible à l'intérieur des paupières et sur les paumes), des vertiges et une baisse de concentration. Pendant la grossesse, elle augmente le risque d'accouchement prématuré, de petit poids de naissance et de complications pour la mère.
+L'anémie est très fréquente : en 2019, elle touchait près d'**une femme sur trois** en âge d'avoir des enfants dans le monde, et plus d'une sur deux dans certains pays d'Asie du Sud et d'Afrique de l'Ouest[^c30-1]. Elle se manifeste par une **fatigue**, un essoufflement à l'effort, une pâleur (visible à l'intérieur des paupières et sur les paumes), des vertiges et une baisse de concentration. Pendant la grossesse, elle augmente le risque d'accouchement prématuré, de petit poids de naissance et de complications pour la mère.
 
-**Prévention :** des aliments riches en fer (foie, viande, petits poissons, niébé, haricots, feuilles vert foncé, sorgho), associés à de la **vitamine C** au même repas, avec le thé et le café à distance des repas (→ chapitre 15). Pendant la grossesse, la supplémentation en **fer et acide folique** recommandée par l'OMS. Le **déparasitage** régulier des enfants et la **lutte contre le paludisme** (moustiquaires) font aussi partie de la prévention.
+**Prévention :** des aliments riches en fer (foie, viande, petits poissons, lentilles, haricots, feuilles vert foncé, céréales enrichies), associés à de la **vitamine C** au même repas, avec le thé et le café à distance des repas (→ chapitre 15). Pendant la grossesse, la supplémentation en **fer et acide folique** recommandée par l'OMS. Le **déparasitage** régulier des enfants et, dans les régions concernées, la **lutte contre le paludisme** (moustiquaires) font aussi partie de la prévention.
 
 ### La carence en vitamine A
 
 Elle provoque d'abord une **cécité crépusculaire** (on voit mal quand la lumière baisse), puis des lésions de la cornée pouvant aller jusqu'à la cécité. Elle affaiblit les défenses et augmente la gravité de la rougeole et des diarrhées (→ chapitres 22 et 23).
 
-**Prévention :** patate douce à chair orange, mangue, papaye, carotte, feuilles vert foncé, **huile de palme rouge**, foie et œufs ; huile de cuisson enrichie en vitamine A ; supplémentation des enfants de 6 mois à 5 ans dans le cadre des programmes nationaux.
+**Prévention :** carotte, patate douce à chair orange, potiron, mangue, papaye, feuilles vert foncé, foie et œufs ; huile de cuisson enrichie en vitamine A ; supplémentation des enfants de 6 mois à 5 ans dans le cadre des programmes nationaux.
 
 ### La carence en iode
 
@@ -41,7 +41,7 @@ L'iode est indispensable à la fabrication des hormones de la thyroïde. Sa care
 
 Le zinc est nécessaire à la croissance, à l'immunité et à la cicatrisation. Sa carence, fréquente chez les enfants, favorise le **retard de croissance**, les infections et les diarrhées.
 
-**Prévention :** poissons, viande, graines de courge, arachides, niébé ; fermentation et trempage des céréales et des légumineuses, qui améliorent son absorption ; zinc en cas de diarrhée chez l'enfant (→ chapitre 29).
+**Prévention :** poissons, viande, fruits de mer, graines de courge, arachides, légumineuses ; fermentation et trempage des céréales et des légumineuses, qui améliorent son absorption ; zinc en cas de diarrhée chez l'enfant (→ chapitre 29).
 
 ### La carence en vitamine B12
 
@@ -53,20 +53,20 @@ La vitamine B12 se trouve **uniquement dans les produits animaux** (poissons, vi
 
 Les folates sont indispensables à la multiplication des cellules. Leur carence au tout début de la grossesse augmente le risque de **malformations graves de la colonne vertébrale et du cerveau** du bébé (spina bifida). Comme ces malformations se forment dans les premières semaines, souvent avant même que la femme sache qu'elle est enceinte, l'OMS recommande un complément d'**acide folique** dès que l'on envisage une grossesse (●●●).
 
-**Prévention :** légumes-feuilles, niébé, haricots, lentilles, arachides ; farine de blé enrichie ; acide folique avant et pendant la grossesse.
+**Prévention :** légumes-feuilles, lentilles, pois chiches, haricots, arachides ; farine de blé enrichie ; acide folique avant et pendant la grossesse.
 
 ### La carence en vitamine D
 
-Rare chez les personnes qui s'exposent régulièrement au soleil, elle concerne les personnes qui restent à l'intérieur ou sont entièrement couvertes, les personnes âgées, et les personnes à la peau foncée qui vivent en Europe (→ chapitre 21). Elle provoque un **rachitisme** chez l'enfant et une **ostéomalacie** chez l'adulte (→ chapitre 31).
+Rare chez les personnes qui s'exposent régulièrement au soleil, elle concerne les personnes qui restent à l'intérieur ou sont entièrement couvertes, les personnes âgées, et les personnes à la peau foncée qui vivent loin de l'équateur (→ chapitre 21). Elle provoque un **rachitisme** chez l'enfant et une **ostéomalacie** chez l'adulte (→ chapitre 31).
 
 ## Tableau récapitulatif
 
 | Carence | Signes possibles | Personnes à risque | Sources principales |
 |---|---|---|---|
-| **Fer** | Fatigue, pâleur, essoufflement | Femmes, enfants, adolescentes, femmes enceintes | Foie, viande, petits poissons, niébé, feuilles + vitamine C |
-| **Vitamine A** | Mauvaise vision la nuit, infections | Jeunes enfants, femmes enceintes | Patate douce orange, mangue, feuilles, huile de palme rouge |
+| **Fer** | Fatigue, pâleur, essoufflement | Femmes, enfants, adolescentes, femmes enceintes | Foie, viande, petits poissons, lentilles, feuilles + vitamine C |
+| **Vitamine A** | Mauvaise vision la nuit, infections | Jeunes enfants, femmes enceintes | Carotte, patate douce orange, mangue, feuilles vert foncé |
 | **Iode** | Goitre, fatigue, troubles du développement de l'enfant | Femmes enceintes, enfants | Sel iodé, poissons de mer |
-| **Zinc** | Retard de croissance, infections, mauvaise cicatrisation | Enfants, personnes âgées | Poissons, viande, graines, niébé |
+| **Zinc** | Retard de croissance, infections, mauvaise cicatrisation | Enfants, personnes âgées | Poissons, viande, graines, légumineuses |
 | **Vitamine B12** | Fatigue, fourmillements, troubles de la mémoire | Végétaliens, personnes âgées, metformine | Poissons, viande, œufs, lait |
 | **Folates** | Anémie ; malformations du bébé | Femmes qui envisagent une grossesse | Feuilles vertes, légumineuses |
 | **Vitamine D** | Douleurs osseuses, faiblesse musculaire | Personnes peu exposées au soleil | Soleil, poissons gras, jaune d'œuf |
@@ -96,7 +96,7 @@ Consultez en cas de **fatigue persistante**, d'**essoufflement inhabituel**, de 
 ### L'essentiel à retenir
 
 - La « **faim invisible** », le manque de vitamines et de minéraux, touche plus de deux milliards de personnes, y compris des personnes en surpoids.
-- L'**anémie** touche plus de la moitié des femmes en âge d'avoir des enfants au Bénin et près de la moitié au Togo. Ses causes sont multiples : fer, paludisme, vers, drépanocytose.
+- L'**anémie** touche près d'une femme sur trois en âge d'avoir des enfants dans le monde. Ses causes sont multiples : manque de fer, règles abondantes, parasites, paludisme, maladies de l'hémoglobine.
 - Les carences les plus fréquentes concernent le **fer**, la **vitamine A**, l'**iode**, le **zinc**, les **folates**, la **vitamine B12** et la **vitamine D**.
 - Une alimentation **variée**, avec des légumes-feuilles, des légumineuses, des petits poissons, des œufs et des fruits colorés, du **sel iodé** et les **compléments recommandés** par les programmes de santé, permet de les prévenir.
 - Pas d'**automédication** par compléments : certains sont dangereux à forte dose.

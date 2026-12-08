@@ -22,11 +22,11 @@ Avec l'âge, deux maladies menacent la vue : la **cataracte**, une opacification
 
 | Nutriment | Rôle | Bonnes sources (→ partie 2) |
 |---|---|---|
-| **Vitamine A** (et bêta-carotène) | Vision dans la pénombre, santé de la cornée et de la peau | Patate douce orange, mangue, papaye, carotte, feuilles vert foncé, huile de palme rouge, foie, œuf (ch. 7, 8, 15) |
+| **Vitamine A** (et bêta-carotène) | Vision dans la pénombre, santé de la cornée et de la peau | Carotte, patate douce orange, potiron, mangue, papaye, feuilles vert foncé, foie, œuf (ch. 7, 8, 15) |
 | **Lutéine, zéaxanthine** | Protection de la macula | Légumes-feuilles vert foncé, maïs jaune, jaune d'œuf |
 | **Vitamine C** | Fabrication du collagène, cicatrisation, antioxydant | Goyave, agrumes, papaye, piment, feuilles vertes |
 | **Vitamine E** | Antioxydant des membranes | Arachides, graines, huiles végétales (ch. 12, 13) |
-| **Zinc** | Cicatrisation, renouvellement de la peau, fonctionnement de la rétine | Poissons, viande, graines de courge, niébé |
+| **Zinc** | Cicatrisation, renouvellement de la peau, fonctionnement de la rétine | Poissons, viande, graines de courge, légumineuses |
 | **Oméga-3** | Membranes des cellules de la rétine et de la peau | Petits poissons gras (ch. 11) |
 | **Protéines, fer** | Croissance des cheveux et des ongles, renouvellement de la peau | Légumineuses, poissons, œufs, viande, feuilles |
 | **Eau** | Hydratation de la peau et des muqueuses | Eau, fruits, soupes |
@@ -56,7 +56,7 @@ Avec l'âge, deux maladies menacent la vue : la **cataracte**, une opacification
 
 > **✕ Idée reçue : « Manger des carottes permet de voir dans le noir. »**
 >
-> Yao n'avait qu'à moitié raison. Les carottes, comme la patate douce orange, la mangue ou les feuilles vertes, sont riches en bêta-carotène, que le corps transforme en vitamine A. Chez un enfant **carencé**, ces aliments corrigent la cécité crépusculaire (●●●). Mais chez une personne qui ne manque de rien, en manger davantage n'améliore pas la vision nocturne au-delà de la normale (✕). Le mythe aurait d'ailleurs été diffusé pendant la Seconde Guerre mondiale pour cacher l'usage du radar par les pilotes britanniques.
+> Noah n'avait qu'à moitié raison. Les carottes, comme la patate douce orange, la mangue ou les feuilles vertes, sont riches en bêta-carotène, que le corps transforme en vitamine A. Chez un enfant **carencé**, ces aliments corrigent la cécité crépusculaire (●●●). Mais chez une personne qui ne manque de rien, en manger davantage n'améliore pas la vision nocturne au-delà de la normale (✕). Le mythe aurait d'ailleurs été diffusé pendant la Seconde Guerre mondiale pour cacher l'usage du radar par les pilotes britanniques.
 
 > **✕ Idée reçue : « Les compléments de collagène effacent les rides. »**
 >
@@ -94,7 +94,7 @@ Si vous êtes **diabétique**, faites examiner le fond de vos yeux **chaque ann�
 
 ### Mon action pour demain
 
-Demain, **préparez une sauce aux feuilles vertes** avec un peu d'huile ou de pâte d'arachide : les graisses aident à absorber le bêta-carotène et la lutéine.
+Demain, **préparez un plat de feuilles vertes** (épinards, chou kale, blettes) avec un peu d'huile : les graisses aident à absorber le bêta-carotène et la lutéine.
 
 ---
 

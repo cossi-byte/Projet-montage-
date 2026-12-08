@@ -3,17 +3,17 @@
 
 ---
 
-*Lomé, un samedi matin, au centre de santé du quartier.*
+*Un samedi matin, au centre de santé du quartier.*
 
-Afi a fini par convaincre sa mère. « On y va ensemble, Mama. Toi pour ta tension, moi pour tout le reste. »
+Nadia a fini par convaincre sa mère. « On y va ensemble, Maman. Toi pour ta tension, moi pour tout le reste. »
 
-Dans la salle d'attente, Mama Ablavi serre son sac contre elle. Elle n'aime pas les hôpitaux : « On y entre en bonne santé et on en ressort avec trois maladies. » Afi sourit, mais elle aussi a le cœur qui bat un peu plus vite.
+Dans la salle d'attente, grand-mère Rose serre son sac contre elle. Elle n'aime pas les hôpitaux : « On y entre en bonne santé et on en ressort avec trois maladies. » Nadia sourit, mais elle aussi a le cœur qui bat un peu plus vite.
 
-L'infirmière prend d'abord la tension de Mama Ablavi : 16/9. « C'est mieux que la dernière fois, Maman, mais ce n'est pas encore assez bas. Vous prenez bien vos comprimés chaque jour ? » Mama Ablavi baisse les yeux. « Quand j'ai mal à la tête. »
+L'infirmière prend d'abord la tension de grand-mère Rose : 16/9. « C'est mieux que la dernière fois, madame, mais ce n'est pas encore assez bas. Vous prenez bien vos comprimés chaque jour ? » Grand-mère Rose baisse les yeux. « Quand j'ai mal à la tête. »
 
-Vient le tour d'Afi. Tension : 13/8,5. Tour de taille : 92 centimètres. Glycémie à jeun : 1,12 g/L. L'infirmière note tout, puis lève la tête. « Votre tension est un peu élevée et votre glycémie aussi. Ce n'est pas encore une maladie, mais c'est un signal. On appelle ça un prédiabète. »
+Vient le tour de Nadia. Tension : 13/8,5. Tour de taille : 92 centimètres. Glycémie à jeun : 1,12 g/L. L'infirmière note tout, puis lève la tête. « Votre tension est un peu élevée et votre glycémie aussi. Ce n'est pas encore une maladie, mais c'est un signal. On appelle ça un prédiabète. »
 
-Afi reste silencieuse. Elle pense à Tata Akossiwa, diabétique depuis cinq ans, qui a commencé exactement comme ça. Elle a quarante ans, elle ne se sent pas malade. Elle mange comme tout le monde.
+Nadia reste silencieuse. Elle pense à tante Sophie, diabétique depuis cinq ans, qui a commencé exactement comme ça. Elle a quarante ans, elle ne se sent pas malade. Elle mange comme tout le monde.
 
 « La bonne nouvelle, poursuit l'infirmière, c'est qu'à ce stade, on peut souvent inverser la tendance. Et ça commence dans votre assiette. »
 

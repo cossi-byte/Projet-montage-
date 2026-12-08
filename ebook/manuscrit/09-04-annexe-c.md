@@ -98,14 +98,14 @@ Notez **tout ce que vous mangez et buvez**, sans rien changer et sans vous juger
 | **8** | Deux fruits entiers | ☐ |
 | **9** | Cuire des légumineuses pour la semaine | ☐ |
 | **10** | Des légumineuses à un repas | ☐ |
-| **11** | Une céréale complète ou traditionnelle | ☐ |
+| **11** | Une céréale complète | ☐ |
 | **12** | Une poignée d'arachides au lieu d'un grignotage | ☐ |
-| **13** | Des feuilles vertes ou du moringa dans un plat | ☐ |
+| **13** | Une poignée de feuilles vertes dans un plat | ☐ |
 | **14** | Bilan de la semaine 2 et 30 minutes de marche | ☐ |
 | **15** | Préparer le mélange aromatique maison | ☐ |
 | **16** | La moitié du cube, et la salière hors de la table | ☐ |
 | **17** | Aucune boisson sucrée de la journée | ☐ |
-| **18** | Un bissap ou un jus de gingembre deux fois moins sucré | ☐ |
+| **18** | Une boisson maison deux fois moins sucrée | ☐ |
 | **19** | Un aliment frit remplacé par une cuisson légère | ☐ |
 | **20** | Lire trois listes d'ingrédients, remplacer un produit ultra-transformé | ☐ |
 | **21** | Bilan de la semaine 3 | ☐ |
@@ -147,7 +147,7 @@ Notez **tout ce que vous mangez et buvez**, sans rien changer et sans vous juger
 | **Samedi** | | | | |
 | **Dimanche** | | | | |
 
-**Pour chaque repas principal, je vérifie** (→ chapitre 44) : ☐ un légume ou une sauce aux légumes · ☐ un féculent, de préférence complet ou traditionnel · ☐ une protéine (légumineuses, poisson, œuf, viande) · ☐ de l'eau comme boisson.
+**Pour chaque repas principal, je vérifie** (→ chapitre 44) : ☐ un légume ou une sauce aux légumes · ☐ un féculent, de préférence complet · ☐ une protéine (légumineuses, poisson, œuf, viande) · ☐ de l'eau comme boisson.
 
 **Mes bases à préparer à l'avance** (sauce tomate, légumineuses, légumes coupés, mélange aromatique) :
 ............................................................................................................................
@@ -167,16 +167,16 @@ Avant de partir, **vérifiez ce qui reste** dans vos placards et votre réfrigé
 
 | Rayon | À acheter | Quantité |
 |------|--------------------|-----|
-| **Légumes et feuilles** | ☐ tomates ☐ oignons ☐ gombo ☐ feuilles (gboma, amarante, crincrin, épinards) ☐ carottes ☐ chou ☐ aubergines ☐ piment ☐ ail ☐ gingembre ☐ ............ | |
-| **Fruits de saison** | ☐ oranges ☐ bananes ☐ mangues ☐ papaye ☐ ananas ☐ pommes ☐ ............ | |
-| **Légumineuses** | ☐ niébé ☐ haricots ☐ lentilles ☐ pois chiches ☐ soja ou tofu ☐ ............ | |
-| **Céréales et féculents** | ☐ maïs ou farine de maïs ☐ mil ☐ fonio ☐ riz ☐ flocons d'avoine ☐ pain complet ☐ igname ☐ patate douce ☐ plantain ☐ gari ☐ ............ | |
-| **Poissons, œufs, viandes** | ☐ petits poissons frais ou séchés ☐ sardines ou maquereau ☐ œufs ☐ poulet ☐ ............ | |
-| **Produits laitiers** | ☐ lait caillé ou yaourt nature ☐ lait ☐ ............ | |
-| **Oléagineux et graines** | ☐ arachides ☐ pâte d'arachide ☐ sésame ☐ graines de courge ☐ ............ | |
-| **Matières grasses** | ☐ huile d'arachide, de soja ou de colza ☐ huile de palme rouge ☐ huile d'olive ☐ ............ | |
+| **Légumes et feuilles** | ☐ tomates ☐ oignons ☐ carottes ☐ chou ☐ épinards ou autres feuilles vertes ☐ courgettes ou aubergines ☐ poivrons ☐ légumes surgelés ☐ ail ☐ gingembre ☐ ............ | |
+| **Fruits de saison** | ☐ pommes ☐ bananes ☐ oranges ☐ fruits de saison ☐ ............ | |
+| **Légumineuses** | ☐ lentilles ☐ pois chiches ☐ haricots ☐ pois cassés ☐ tofu ☐ ............ | |
+| **Céréales et féculents** | ☐ flocons d'avoine ☐ pain complet ☐ riz ☐ pâtes complètes ☐ semoule ou boulgour ☐ farine de maïs ☐ pommes de terre ☐ patates douces ☐ ............ | |
+| **Poissons, œufs, viandes** | ☐ sardines ou maquereau (frais ou en boîte) ☐ poisson blanc ☐ œufs ☐ poulet ☐ ............ | |
+| **Produits laitiers** | ☐ yaourt nature ☐ lait ☐ fromage ☐ ............ | |
+| **Oléagineux et graines** | ☐ arachides ou noix non salées ☐ purée d'arachide ☐ graines (courge, tournesol, lin, sésame) ☐ ............ | |
+| **Matières grasses** | ☐ huile d'olive ☐ huile de colza, de soja ou d'arachide ☐ ............ | |
 | **Aromates et épices** | ☐ sel iodé ☐ poivre ☐ curcuma ☐ herbes ☐ citron ☐ ............ | |
-| **Divers** | ☐ moringa en poudre ☐ fleurs de bissap ☐ ............ | |
+| **Divers** | ☐ conserves de tomates ☐ thé ou infusions ☐ ............ | |
 
 **À éviter dans le panier, ou à réserver aux occasions :** sodas et boissons sucrées, biscuits, chips, charcuteries, plats industriels, sucreries.
 

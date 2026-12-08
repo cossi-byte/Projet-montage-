@@ -1,13 +1,13 @@
 # Chapitre 27 — Les maladies cardiovasculaires
 
-> Les maladies du cœur et des vaisseaux sont la première cause de décès dans le monde : elles emportent au moins 19 millions de personnes chaque année. En Afrique, les AVC frappent souvent plus tôt qu'ailleurs, parfois avant 50 ans. La grande majorité de ces accidents sont liés à des facteurs de risque que l'on peut contrôler.
+> Les maladies du cœur et des vaisseaux sont la première cause de décès dans le monde : elles emportent au moins 19 millions de personnes chaque année. Dans les pays à revenu faible ou intermédiaire, les AVC frappent souvent plus tôt, parfois avant 50 ans. La grande majorité de ces accidents sont liés à des facteurs de risque que l'on peut contrôler.
 
 ## Comprendre les maladies
 
 Le terme de **maladies cardiovasculaires** regroupe plusieurs maladies :
 
 - les **maladies coronariennes**, dont l'**infarctus du myocarde** : une artère qui nourrit le cœur se bouche, et une partie du muscle cardiaque meurt faute d'oxygène ;
-- les **accidents vasculaires cérébraux** (AVC) : une artère du cerveau se bouche (AVC **ischémique**, le plus fréquent) ou se rompt (AVC **hémorragique**, proportionnellement plus fréquent en Afrique subsaharienne, souvent à cause d'une hypertension non contrôlée) ;
+- les **accidents vasculaires cérébraux** (AVC) : une artère du cerveau se bouche (AVC **ischémique**, le plus fréquent) ou se rompt (AVC **hémorragique**, proportionnellement plus fréquent en Afrique subsaharienne et en Asie de l'Est, souvent à cause d'une hypertension non contrôlée) ;
 - l'**insuffisance cardiaque** : le cœur ne pompe plus assez efficacement ;
 - l'**artériopathie des membres inférieurs** : les artères des jambes se rétrécissent.
 
@@ -17,7 +17,7 @@ Le mécanisme central est l'**athérosclérose** (→ chapitre 5). Sous l'effet 
 
 > **🔬 Ce que dit la science : neuf facteurs sur dix sont modifiables ●●●**
 >
-> Deux grandes études internationales, **INTERHEART** pour l'infarctus et **INTERSTROKE** pour l'AVC, ont comparé des milliers de malades à des personnes en bonne santé sur tous les continents, y compris en Afrique. Elles ont montré qu'une dizaine de facteurs de risque modifiables expliquaient environ **90 %** du risque d'infarctus et d'AVC : l'hypertension, le cholestérol, le tabac, le diabète, l'obésité abdominale, une alimentation pauvre en fruits et légumes, l'inactivité physique, l'alcool en excès et le stress. Pour l'AVC, l'**hypertension** était de loin le premier facteur[^c27-1]. Ces facteurs étaient les mêmes dans toutes les régions du monde.
+> Deux grandes études internationales, **INTERHEART** pour l'infarctus et **INTERSTROKE** pour l'AVC, ont comparé des milliers de malades à des personnes en bonne santé sur tous les continents. Elles ont montré qu'une dizaine de facteurs de risque modifiables expliquaient environ **90 %** du risque d'infarctus et d'AVC : l'hypertension, le cholestérol, le tabac, le diabète, l'obésité abdominale, une alimentation pauvre en fruits et légumes, l'inactivité physique, l'alcool en excès et le stress. Pour l'AVC, l'**hypertension** était de loin le premier facteur[^c27-1]. Ces facteurs étaient les mêmes dans toutes les régions du monde.
 
 ## Les facteurs de risque
 
@@ -33,22 +33,22 @@ Le mécanisme central est l'**athérosclérose** (→ chapitre 5). Sous l'effet 
 >
 > En Espagne, l'essai **PREDIMED** a suivi près de 7 500 personnes à haut risque cardiovasculaire pendant environ cinq ans. Deux groupes ont suivi une alimentation méditerranéenne enrichie soit en **huile d'olive vierge extra**, soit en **noix et oléagineux**. Un troisième groupe a reçu des conseils pour réduire les graisses. Le risque d'infarctus, d'AVC ou de décès cardiovasculaire a été réduit d'environ **30 %** dans les deux groupes méditerranéens[^c27-2]. Ce résultat montre qu'un **modèle alimentaire global**, riche en végétaux et en bonnes graisses, protège le cœur.
 
-Le régime méditerranéen n'est pas un menu italien ou grec à recopier. Ce sont des **principes**, que l'on peut appliquer avec les aliments d'Afrique de l'Ouest :
+Le régime méditerranéen n'est pas un menu italien ou grec à recopier. Ce sont des **principes**, que l'on peut appliquer avec les aliments de n'importe quelle cuisine du monde :
 
-| Principe méditerranéen | Équivalents en Afrique de l'Ouest |
+| Principe méditerranéen | Équivalents dans d'autres cuisines du monde |
 |---|---|
-| Beaucoup de légumes et de fruits | Sauces aux feuilles, gombo, tomates, aubergines locales, fruits de saison |
-| Légumineuses fréquentes | Niébé, haricots, pois d'Angole, voandzou, soja |
-| Céréales peu raffinées | Fonio, mil, sorgho, maïs entier, riz étuvé ou complet |
-| Oléagineux chaque jour | Arachides, noix de cajou, sésame, graines de courge |
-| Huile d'olive comme matière grasse principale | Huiles végétales liquides : arachide, soja, tournesol, colza, olive selon le budget (→ chapitre 12) |
-| Poisson plusieurs fois par semaine | Sardines, maquereau, chinchards, petits poissons séchés, poisson fumé |
-| Peu de viande rouge et transformée | Viande et volaille en petites quantités, comme condiment de la sauce |
+| Beaucoup de légumes et de fruits | Légumes sautés au wok, soupes et currys de légumes, salsas, ragoûts aux feuilles et aux gombos, fruits de saison |
+| Légumineuses fréquentes | Dal de lentilles, haricots noirs ou rouges, pois chiches, tofu et edamame, niébé |
+| Céréales peu raffinées | Riz complet ou étuvé, orge, sarrasin, maïs entier, mil, pain de seigle |
+| Oléagineux chaque jour | Arachides, noix de cajou, sésame, graines de courge, noix |
+| Huile d'olive comme matière grasse principale | Huiles végétales liquides : colza, soja, arachide, tournesol, olive selon le budget (→ chapitre 12) |
+| Poisson plusieurs fois par semaine | Sardines, maquereau, hareng, poisson en conserve, petits poissons |
+| Peu de viande rouge et transformée | Viande et volaille en petites quantités, comme condiment du plat |
 | Peu de sucreries | Fruits en dessert |
 
 ### Remplacer les graisses saturées
 
-Remplacer une partie des **graisses saturées** (beurre, graisses de viande, huile de palme et de palmiste raffinées en excès, fritures industrielles) par des **graisses insaturées** (huiles végétales liquides, oléagineux, poissons) fait baisser le LDL-cholestérol et réduit le risque d'événements cardiovasculaires (●●●, → chapitre 12). Remplacer ces graisses par du sucre ou des céréales raffinées, en revanche, n'apporte pas de bénéfice.
+Remplacer une partie des **graisses saturées** (beurre, graisses de viande, huiles de palme, de palmiste et de coco en excès, fritures industrielles) par des **graisses insaturées** (huiles végétales liquides, oléagineux, poissons) fait baisser le LDL-cholestérol et réduit le risque d'événements cardiovasculaires (●●●, → chapitre 12). Remplacer ces graisses par du sucre ou des céréales raffinées, en revanche, n'apporte pas de bénéfice.
 
 ### Éliminer les graisses trans
 
@@ -70,7 +70,7 @@ Les **graisses trans industrielles**, présentes dans les huiles partiellement h
 
 - **Ne pas fumer**, et éviter le tabagisme passif : arrêter le tabac est la mesure la plus efficace pour le cœur, à tout âge.
 - **Contrôler sa tension, sa glycémie et son cholestérol**, et prendre ses traitements chaque jour.
-- **Adopter une alimentation de type méditerranéen** avec les aliments locaux.
+- **Adopter une alimentation de type méditerranéen** avec les aliments de sa propre cuisine.
 - **Bouger** au moins 150 minutes par semaine.
 - **Limiter l'alcool.**
 - **Améliorer l'aération de la cuisine** et, si possible, utiliser des foyers améliorés qui produisent moins de fumée.
@@ -103,7 +103,7 @@ Consultez **rapidement** en cas d'essoufflement inhabituel, de douleur dans la p
 - Les maladies cardiovasculaires (**infarctus, AVC**, insuffisance cardiaque) sont la **première cause de décès** dans le monde.
 - Elles résultent de l'**athérosclérose**, qui progresse en silence pendant des décennies.
 - Environ **90 %** du risque d'infarctus et d'AVC est lié à des facteurs **modifiables**, dont l'**hypertension**, le **tabac**, le **cholestérol**, le **diabète** et l'alimentation.
-- Une alimentation de **type méditerranéen**, adaptable aux aliments d'Afrique de l'Ouest, réduit d'environ **30 %** le risque d'accidents cardiovasculaires chez les personnes à risque.
+- Une alimentation de **type méditerranéen**, adaptable à toutes les cuisines du monde, réduit d'environ **30 %** le risque d'accidents cardiovasculaires chez les personnes à risque.
 - Ce sont les **graisses saturées et trans**, plus que le cholestérol des aliments, qui font monter le LDL. Retenez **VITE** pour reconnaître un AVC.
 
 ### 3 conseils pour passer à l'action

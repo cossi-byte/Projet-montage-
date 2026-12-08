@@ -6,7 +6,7 @@
 
 On parle d'**hypertension artérielle** quand la pression du sang dans les artères reste en permanence trop élevée : **140/90 mmHg** (14/9) ou plus, confirmée lors de plusieurs mesures (→ chapitre 24).
 
-Selon l'OMS, environ **1,3 milliard** d'adultes de 30 à 79 ans sont hypertendus dans le monde. Près de la moitié ne le savent pas, et seulement une personne hypertendue sur cinq a une tension contrôlée[^c26-1]. En Afrique, la proportion de personnes traitées et contrôlées est encore plus faible.
+Selon l'OMS, environ **1,3 milliard** d'adultes de 30 à 79 ans sont hypertendus dans le monde. Près de la moitié ne le savent pas, et seulement une personne hypertendue sur cinq a une tension contrôlée[^c26-1]. Dans les pays à revenu faible, la proportion de personnes traitées et contrôlées est encore plus faible.
 
 Une tension trop élevée abîme les artères, qui se rigidifient et s'obstruent, et fatigue le cœur. Avec les années, elle peut provoquer :
 
@@ -24,7 +24,7 @@ Dans la grande majorité des cas, on ne trouve pas une cause unique : on parle d
 
 > **✕ Idée reçue : « Je sens quand ma tension monte. »**
 >
-> Mama Ablavi prenait ses comprimés « quand elle avait mal à la tête ». C'est une erreur fréquente et dangereuse. La plupart des personnes hypertendues ne ressentent **rien**, même avec une tension très élevée. Les maux de tête ont de nombreuses autres causes. La seule façon de connaître sa tension est de la **mesurer**. Et un traitement contre l'hypertension se prend **tous les jours**, même quand on se sent bien : c'est justement parce qu'il agit qu'on se sent bien.
+> Grand-mère Rose prenait ses comprimés « quand elle avait mal à la tête ». C'est une erreur fréquente et dangereuse. La plupart des personnes hypertendues ne ressentent **rien**, même avec une tension très élevée. Les maux de tête ont de nombreuses autres causes. La seule façon de connaître sa tension est de la **mesurer**. Et un traitement contre l'hypertension se prend **tous les jours**, même quand on se sent bien : c'est justement parce qu'il agit qu'on se sent bien.
 
 ## Les facteurs de risque
 
@@ -47,7 +47,7 @@ Réduire sa consommation de sel fait baisser la tension, en quelques semaines se
 
 ### 2. Augmenter le potassium ●●●
 
-Le **potassium** a l'effet inverse du sodium : il aide les reins à l'éliminer et détend la paroi des vaisseaux. Il se trouve dans les **légumes-feuilles**, les **légumineuses**, la **banane**, l'**avocat**, la **patate douce**, l'**igname**, les **fruits** et les **oléagineux**. Une assiette riche en végétaux en apporte naturellement beaucoup.
+Le **potassium** a l'effet inverse du sodium : il aide les reins à l'éliminer et détend la paroi des vaisseaux. Il se trouve dans les **légumes-feuilles**, les **légumineuses**, la **banane**, l'**avocat**, la **pomme de terre**, la **patate douce**, les **fruits** et les **oléagineux**. Une assiette riche en végétaux en apporte naturellement beaucoup.
 
 ### 3. Adopter une alimentation de type DASH ●●●
 
@@ -55,7 +55,7 @@ Le **potassium** a l'effet inverse du sodium : il aide les reins à l'éliminer 
 >
 > Aux États-Unis, l'essai **DASH** (*Dietary Approaches to Stop Hypertension*) a comparé pendant huit semaines plusieurs alimentations, à poids constant. L'alimentation DASH, riche en fruits, en légumes, en légumineuses, en céréales complètes, en oléagineux et en produits laitiers peu gras, pauvre en viande rouge, en sucreries et en graisses saturées, a fait baisser la tension systolique d'environ **11 mmHg** chez les personnes hypertendues, un effet comparable à celui d'un médicament[^c26-3]. Un second essai a montré que l'association du régime DASH et d'une **réduction du sel** était encore plus efficace. La population de l'essai comprenait une forte proportion de participants afro-américains, chez qui l'effet était particulièrement marqué.
 
-Une alimentation DASH « à l'africaine » ressemble beaucoup à la cuisine traditionnelle d'Afrique de l'Ouest, avec moins de cube et de sel : sauces aux feuilles et au gombo, niébé et haricots, céréales peu raffinées, poisson, arachides, fruits de saison et lait caillé.
+Le modèle DASH n'impose aucune cuisine particulière. Il ressemble beaucoup aux cuisines traditionnelles de nombreuses régions du monde, avec moins de sel et de cube : légumes à volonté, lentilles, pois chiches et haricots, céréales peu raffinées, poisson, oléagineux, fruits de saison et laitages nature.
 
 ### 4. Les substituts de sel : une piste prometteuse, avec des précautions
 
@@ -75,9 +75,9 @@ L'alcool fait monter la tension. Chez les personnes qui boivent régulièrement 
 
 En moyenne, chaque kilo perdu fait baisser la tension systolique d'environ **1 mmHg**[^c26-5]. Une perte de 5 kg peut donc avoir un effet notable.
 
-### 7. Et le bissap, l'ail, le chocolat noir ?
+### 7. Et l'hibiscus, l'ail, le chocolat noir ?
 
-Le **bissap** peu sucré pourrait faire baisser légèrement la tension (●●○, → chapitre 16). L'**ail** et le **cacao** riche en flavanols ont été étudiés avec des résultats modestes et variables (●○○). Ces aliments ont leur place dans une alimentation variée, mais **aucun ne remplace la réduction du sel ni un traitement**.
+L'**infusion d'hibiscus** peu sucrée pourrait faire baisser légèrement la tension (●●○, → chapitre 16). L'**ail** et le **cacao** riche en flavanols ont été étudiés avec des résultats modestes et variables (●○○). Ces aliments ont leur place dans une alimentation variée, mais **aucun ne remplace la réduction du sel ni un traitement**.
 
 ## Les autres habitudes favorables
 

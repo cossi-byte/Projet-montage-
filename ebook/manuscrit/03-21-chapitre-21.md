@@ -18,16 +18,16 @@ Les **articulations** relient les os entre eux. Leurs surfaces sont recouvertes 
 
 | Nutriment | Rôle | Bonnes sources (→ partie 2) |
 |---|---|---|
-| **Calcium** | Minéralisation et solidité des os, contraction musculaire | Petits poissons séchés avec arêtes, sésame, feuilles vertes (amarante, baobab, moringa), lait caillé, yaourt, tofu (ch. 7, 11, 15) |
+| **Calcium** | Minéralisation et solidité des os, contraction musculaire | Lait, yaourt, fromage, sardines et petits poissons avec arêtes, tofu, sésame, amandes, choux et feuilles vertes (ch. 7, 11, 15) |
 | **Vitamine D** | Absorption du calcium, fonctionnement des muscles | Soleil sur la peau, poissons gras, jaune d'œuf |
 | **Protéines** | Trame des os, construction et entretien des muscles | Légumineuses, poissons, œufs, viande, produits laitiers (ch. 9, 11) |
 | **Vitamine K** | Fixation du calcium dans l'os | Légumes-feuilles verts |
 | **Magnésium, potassium** | Équilibre minéral et solidité des os | Légumineuses, oléagineux, céréales complètes, fruits, légumes |
 | **Vitamine C** | Fabrication du collagène des os, du cartilage et des tendons | Goyave, agrumes, papaye, piment, feuilles vertes (ch. 8) |
 
-> **🌍 Ici et ailleurs : la vitamine D et le soleil**
+> **🌍 Dans le monde : la vitamine D et le soleil**
 >
-> Sous les tropiques, quelques minutes d'exposition des bras et du visage au soleil, en dehors des heures les plus chaudes, suffisent généralement à produire de la vitamine D. Les carences existent pourtant en Afrique de l'Ouest, chez les personnes qui restent à l'intérieur, qui sont entièrement couvertes, chez les personnes âgées et chez certains enfants, avec un risque de **rachitisme** quand le calcium manque aussi. En Europe, la situation est différente : d'octobre à mars, le soleil est trop bas pour permettre une production suffisante, et les personnes à la **peau foncée**, qui en produisent moins à exposition égale, sont particulièrement exposées à la carence. Sènan, à Lyon, a tout intérêt à en parler à un médecin, qui pourra lui proposer une supplémentation en hiver.
+> Dans les pays proches de l'équateur, quelques minutes d'exposition des bras et du visage au soleil, en dehors des heures les plus chaudes, suffisent généralement à produire de la vitamine D. Les carences y existent pourtant, chez les personnes qui restent à l'intérieur, qui sont entièrement couvertes, chez les personnes âgées et chez certains enfants, avec un risque de **rachitisme** quand le calcium manque aussi. Dans les pays plus éloignés de l'équateur, la situation est différente : pendant plusieurs mois d'hiver, le soleil est trop bas pour permettre une production suffisante, et les personnes à la **peau foncée**, qui en produisent moins à exposition égale, sont particulièrement exposées à la carence. Samuel, qui étudie dans un pays aux hivers longs et gris, a tout intérêt à en parler à un médecin, qui pourra lui proposer une supplémentation en hiver.
 
 ## Bouger : l'aliment indispensable des os et des muscles
 
@@ -46,7 +46,7 @@ L'OMS recommande aux adultes, en plus de 150 à 300 minutes d'activité modéré
 
 > **✕ Idée reçue : « Le lait est indispensable pour avoir des os solides. »**
 >
-> Le lait et les produits laitiers sont de bonnes sources de calcium, mais ils ne sont **pas indispensables**. De nombreuses populations dans le monde, notamment en Afrique de l'Ouest, consomment peu de lait et trouvent leur calcium ailleurs : dans les **petits poissons séchés écrasés avec leurs arêtes**, le **sésame**, les **feuilles vertes**, le **lait caillé** ou le **tofu**. La solidité des os dépend aussi de la vitamine D, des protéines, de l'activité physique et de l'absence de tabac. Le lait n'est pas non plus nocif pour les os, contrairement à une autre idée reçue : ceux qui le digèrent bien peuvent en consommer.
+> Le lait et les produits laitiers sont de bonnes sources de calcium, mais ils ne sont **pas indispensables**. De nombreuses populations dans le monde, en Asie de l'Est comme en Afrique, consomment peu de lait et trouvent leur calcium ailleurs : dans les **petits poissons mangés avec leurs arêtes**, le **tofu** préparé au calcium, le **sésame**, les **choux et feuilles vertes** ou le **lait fermenté**. La solidité des os dépend aussi de la vitamine D, des protéines, de l'activité physique et de l'absence de tabac. Le lait n'est pas non plus nocif pour les os, contrairement à une autre idée reçue : ceux qui le digèrent bien peuvent en consommer.
 
 > **✕ Idée reçue : « Les douleurs articulaires se soignent avec du collagène ou de la glucosamine. »**
 >
@@ -64,7 +64,7 @@ Si vous êtes une femme ménopausée ou une personne âgée qui a déjà fait un
 
 - L'os est un **tissu vivant** qui se renouvelle sans cesse. Le **capital osseux** se construit jusqu'à 20-30 ans, puis diminue, plus vite chez les femmes après la ménopause.
 - **Calcium, vitamine D, protéines, vitamine K, vitamine C et magnésium** sont les nutriments clés.
-- Le lait n'est pas indispensable : **petits poissons avec arêtes, sésame, feuilles vertes et lait caillé** apportent aussi du calcium.
+- Le lait n'est pas indispensable : **petits poissons avec arêtes, sésame, feuilles vertes et lait fermenté** apportent aussi du calcium.
 - L'**activité physique**, et en particulier le **renforcement musculaire**, est irremplaçable pour les os et les muscles.
 - **Tabac, alcool, excès de sel, sédentarité et maigreur** fragilisent les os ; le **surpoids** use les articulations.
 

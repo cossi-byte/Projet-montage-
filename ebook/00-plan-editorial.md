@@ -4,6 +4,8 @@
 
 Document de travail. Auteure : **Jeanne NOAMESHI**. Statut : **plan validé par l'auteure le 6 décembre 2026**, y compris les chapitres 32 (cancers) et 57 (âges de la vie). Recettes : repères nutritionnels qualitatifs (option retenue par défaut).
 
+> **Mise à jour de décembre 2026 : édition internationale.** À la demande de l'auteure, le livre final a été rendu international : la famille Amoussou (Lomé, Lyon) est devenue la famille Martin, sans lieu précis ; les recettes et les menus s'inspirent des cuisines du monde entier ; aucun prix n'est donné en monnaie ; les données et les ressources sont mondiales. Les mentions de l'Afrique de l'Ouest, du Bénin, du Togo et de l'Europe dans le plan ci-dessous correspondent au projet initial et ne reflètent plus le contenu du livre.
+
 ---
 
 ## 1. Trois titres possibles

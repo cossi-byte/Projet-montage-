@@ -28,7 +28,7 @@
 
 **Cholestérol.** Graisse indispensable au corps, fabriquée en grande partie par le foie. Il circule dans le sang transporté par des particules : le **LDL**, dont l'excès se dépose dans les artères, et le **HDL**, qui aide à l'en retirer (→ chapitres 24 et 27).
 
-**Collation.** Petite prise alimentaire entre les repas. Une collation nourrissante (fruit, arachides, lait caillé, maïs grillé) peut être utile aux enfants, aux adolescents, aux femmes enceintes et aux personnes âgées (→ chapitre 51).
+**Collation.** Petite prise alimentaire entre les repas. Une collation nourrissante (fruit, yaourt nature, poignée de noix ou d'arachides, pain complet) peut être utile aux enfants, aux adolescents, aux femmes enceintes et aux personnes âgées (→ chapitre 51).
 
 **Dénutrition.** État dans lequel les apports alimentaires ne couvrent pas les besoins du corps, ce qui entraîne une perte de poids et de muscle. Elle est fréquente chez les personnes âgées et les malades (→ chapitre 57).
 
@@ -48,11 +48,11 @@
 
 **Facteur de risque.** Caractéristique ou habitude qui augmente la probabilité de développer une maladie : hypertension, tabac, excès de sel, sédentarité, âge, antécédents familiaux. Un facteur de risque n'est pas une certitude de tomber malade (→ chapitre 5).
 
-**Féculents.** Aliments riches en amidon qui fournissent l'essentiel de l'énergie : céréales (maïs, mil, sorgho, fonio, riz, blé), tubercules (igname, manioc, patate douce), plantain et leurs dérivés (pâte, gari, attiéké, pain) (→ chapitre 10).
+**Féculents.** Aliments riches en amidon qui fournissent l'essentiel de l'énergie : céréales (blé, riz, maïs, avoine, orge, mil, sorgho, quinoa), tubercules et racines (pomme de terre, patate douce, manioc, igname), plantain et leurs dérivés (pain, pâtes, semoule, galettes) (→ chapitre 10).
 
 **Fer héminique et non héminique.** Le fer **héminique**, présent dans les viandes, les abats et les poissons, est bien absorbé. Le fer **non héminique**, présent dans les végétaux, est moins bien absorbé, mais son absorption est améliorée par la vitamine C consommée au même repas (→ chapitre 30).
 
-**Fermentation.** Transformation des aliments par des micro-organismes (bactéries, levures). Le lait caillé, l'akassa, le gari, le mawè, le dawadawa (moutarde de néré) et l'afitin sont des aliments fermentés traditionnels (→ chapitre 18).
+**Fermentation.** Transformation des aliments par des micro-organismes (bactéries, levures). Le yaourt, le kéfir, la choucroute, le kimchi, le miso, le tempeh, le pain au levain et de nombreuses préparations de céréales et de manioc fermentés sont des aliments fermentés traditionnels (→ chapitre 18).
 
 **Fibres alimentaires.** Partie des végétaux que nos enzymes ne digèrent pas. Elles nourrissent le microbiote, favorisent le transit, ralentissent l'absorption des sucres et contribuent à la satiété. On les trouve dans les légumes, les fruits, les légumineuses, les céréales complètes et les oléagineux (→ chapitre 14).
 
@@ -78,7 +78,7 @@
 
 **Iode.** Minéral indispensable au fonctionnement de la thyroïde et au développement du cerveau de l'enfant. Le sel iodé est la principale source d'iode dans de nombreux pays (→ chapitres 17 et 57).
 
-**Légumineuses.** Graines de plantes de la famille des fabacées : niébé, haricots, lentilles, pois chiches, pois d'Angole, soja, voandzou. L'arachide en fait botaniquement partie. Riches en protéines, en fibres et en minéraux (→ chapitre 9).
+**Légumineuses.** Graines de plantes de la famille des fabacées : lentilles, pois chiches, haricots, pois cassés, fèves, soja, haricots à œil noir (niébé). L'arachide en fait botaniquement partie. Riches en protéines, en fibres et en minéraux (→ chapitre 9).
 
 **Lipides.** Nom scientifique des matières grasses : huiles, beurres, graisses des viandes, des poissons et des oléagineux. Ils apportent de l'énergie, des acides gras essentiels et des vitamines A, D, E et K (→ chapitres 4 et 12).
 
@@ -90,9 +90,9 @@
 
 **Minéraux.** Éléments indispensables au corps en petites quantités : calcium, fer, zinc, magnésium, potassium, iode, sodium… (→ chapitre 4).
 
-**Nutri-Score.** Logo à cinq lettres et cinq couleurs, de A à E, qui résume la qualité nutritionnelle d'un produit emballé, utilisé dans plusieurs pays européens (→ chapitre 55).
+**Nutri-Score.** Logo à cinq lettres et cinq couleurs, de A à E, qui résume la qualité nutritionnelle d'un produit emballé, utilisé dans plusieurs pays européens. D'autres pays utilisent des logos d'avertissement, des feux tricolores ou des étoiles (→ chapitre 55).
 
-**Oléagineux.** Fruits et graines riches en matières grasses : arachides, noix de cajou, sésame, graines de courge (egusi), noix. Riches en bonnes graisses, en protéines et en minéraux, mais aussi en calories (→ chapitre 13).
+**Oléagineux.** Fruits et graines riches en matières grasses : arachides, amandes, noix, noix de cajou, noisettes, sésame, graines de courge et de tournesol. Riches en bonnes graisses, en protéines et en minéraux, mais aussi en calories (→ chapitre 13).
 
 **Oméga-3.** Famille d'acides gras polyinsaturés essentiels, que le corps ne sait pas fabriquer en quantité suffisante. On les trouve dans les poissons gras (sardine, maquereau, hareng), le soja, les noix et l'huile de colza (→ chapitres 11 et 12).
 

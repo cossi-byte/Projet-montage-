@@ -24,7 +24,7 @@ Infographie : la feuille de route des quatre semaines.
 | **1** | Notez tout ce que vous mangez et buvez aujourd'hui, sans rien changer (journal alimentaire, annexe C). | Chapitre 6 |
 | **2** | Remplissez votre fiche « Mes chiffres santé » : poids, tour de taille, et tension si vous pouvez la faire mesurer. | Chapitre 24 |
 | **3** | Buvez un grand verre d'eau au réveil, et gardez une bouteille d'eau près de vous toute la journée. | Chapitre 3 |
-| **4** | Comptez les morceaux de sucre de vos boissons de la journée, comme Sènan. | Chapitre 35 |
+| **4** | Comptez les morceaux de sucre de vos boissons de la journée, comme Samuel. | Chapitre 35 |
 | **5** | Ajoutez un légume à chaque repas principal. | Chapitre 7 |
 | **6** | Prenez au moins un repas à table, assis, sans écran, en posant vos couverts entre les bouchées. | Chapitre 40 |
 | **7** | **Bilan de la semaine** : relisez votre journal du jour 1. Qu'est-ce qui vous a surpris ? Quelle habitude voulez-vous améliorer en priorité ? | Chapitre 53 |
@@ -37,10 +37,10 @@ Infographie : la feuille de route des quatre semaines.
 |---|---|---|
 | **8** | Mangez au moins deux fruits entiers aujourd'hui, dont un au petit-déjeuner ou au goûter. | Chapitre 8 |
 | **9** | Faites tremper et cuisez une grande quantité de légumineuses pour la semaine. | Recette 47.2 |
-| **10** | Mangez des légumineuses à un repas (riz-haricot, sauce au niébé, lentilles). | Chapitre 9 |
-| **11** | Remplacez une céréale raffinée par une céréale complète ou traditionnelle : fonio, mil, maïs entier, riz complet, pain complet. | Chapitre 10 |
+| **10** | Mangez des légumineuses à un repas (riz et haricots, dal de lentilles, houmous, soupe de pois chiches). | Chapitre 9 |
+| **11** | Remplacez une céréale raffinée par une céréale complète : pain complet, riz complet, flocons d'avoine, boulgour, maïs entier, mil. | Chapitre 10 |
 | **12** | Mangez une petite poignée d'arachides ou d'oléagineux non salés à la place d'un grignotage sucré ou salé. | Chapitre 13 |
-| **13** | Ajoutez une poignée de feuilles vertes ou une cuillère de moringa à une sauce ou une bouillie. | Chapitres 7 et 15 |
+| **13** | Ajoutez une poignée de feuilles vertes (épinards, chou, salade, blettes) à un plat, une soupe ou une omelette. | Chapitres 7 et 15 |
 | **14** | **Bilan de la semaine** : combien de légumes, de fruits et de légumineuses avez-vous mangés cette semaine, par rapport à la première ? Marchez 30 minutes pour fêter ça. | Chapitre 6 |
 
 ## Semaine 3 — Réduire
@@ -52,7 +52,7 @@ Infographie : la feuille de route des quatre semaines.
 | **15** | Préparez le mélange aromatique maison. | Recette 47.3 |
 | **16** | Remplacez la moitié du cube de votre sauce par le mélange aromatique, et retirez la salière de la table. | Chapitre 33 |
 | **17** | Remplacez toutes les boissons sucrées de la journée par de l'eau ou une boisson maison peu sucrée. | Chapitre 35 |
-| **18** | Préparez une carafe de bissap ou de jus de gingembre avec deux fois moins de sucre que d'habitude. | Recettes 51.7 et 51.8 |
+| **18** | Préparez une carafe d'infusion d'hibiscus ou de jus de gingembre avec deux fois moins de sucre que d'habitude. | Recettes 51.7 et 51.8 |
 | **19** | Remplacez un aliment frit par la même chose cuite au four, à la vapeur ou braisée. | Chapitre 37 |
 | **20** | Lisez la liste des ingrédients de trois produits emballés, et remplacez un produit ultra-transformé par une alternative. | Chapitres 36 et 55 |
 | **21** | **Bilan de la semaine** : quels changements ont été les plus faciles ? Lesquels voulez-vous garder ? Si vous buvez de l'alcool, comptez vos verres de la semaine. | Chapitre 39 |

@@ -14,7 +14,7 @@ Chaque recette est présentée de la même façon :
 - **La préparation**, étape par étape.
 - **L'intérêt nutritionnel**, avec les **points forts** du plat, exprimés de façon qualitative : source de protéines, riche en fibres, en fer, en calcium, en vitamine A ou C, en oméga-3, peu salé. Ces repères indiquent ce que le plat apporte de façon notable. Ils ne remplacent pas une analyse nutritionnelle détaillée, et aucun plat ne prévient ou ne soigne une maladie à lui seul.
 - **Une astuce budget**, pour réduire le coût.
-- **Une variante**, pour adapter la recette aux produits disponibles en Afrique ou en Europe.
+- **Une variante**, pour adapter la recette aux produits disponibles selon votre région et votre cuisine.
 
 Les recettes sont numérotées par chapitre : la recette **49.2**, par exemple, est la deuxième recette du chapitre 49.
 
@@ -30,11 +30,11 @@ Inutile de renoncer aux plats que l'on aime. Pour les rendre plus protecteurs, i
 |---|---|---|
 | **1. Moins d'huile** | Mesurer l'huile à la cuillère ; réduire d'un tiers, puis de moitié ; faire revenir les oignons à couvert avec un peu d'eau ; dégraisser la sauce en surface | Moins de calories, moins de graisses saturées (→ chapitres 12 et 37) |
 | **2. Moins de cube et de sel** | Demi-cube, puis un quart ; mélange aromatique maison ; aromates, épices, citron ; saler en fin de cuisson | Protège la tension et les reins (→ chapitres 26 et 33) |
-| **3. Plus de légumes** | Doubler les feuilles, le gombo, les tomates, les aubergines ; ajouter carottes, chou, courgettes ; servir des crudités | Fibres, vitamines, minéraux, satiété (→ chapitre 7) |
-| **4. Des céréales complètes ou mélangées** | Maïs entier, mil, sorgho, fonio, riz étuvé ou complet ; mélanger moitié riz blanc, moitié riz complet ; pain complet | Fibres, minéraux, glycémie plus stable (→ chapitre 10) |
-| **5. Une légumineuse en plus** | Ajouter du niébé, des haricots ou des lentilles dans les sauces, les soupes, le riz ; remplacer une partie de la viande | Protéines, fibres, fer, économies (→ chapitre 9) |
+| **3. Plus de légumes** | Doubler les légumes de la recette ; ajouter carottes, chou, courgettes, épinards ou poivrons ; servir des crudités | Fibres, vitamines, minéraux, satiété (→ chapitre 7) |
+| **4. Des céréales complètes ou mélangées** | Riz étuvé ou complet, pâtes et pain complets, boulgour, orge, maïs entier ; mélanger moitié riz blanc, moitié riz complet | Fibres, minéraux, glycémie plus stable (→ chapitre 10) |
+| **5. Une légumineuse en plus** | Ajouter des lentilles, des pois chiches ou des haricots dans les sauces, les soupes, le riz ; remplacer une partie de la viande | Protéines, fibres, fer, économies (→ chapitre 9) |
 
-Exemple : une sauce arachide traditionnelle, préparée avec 250 g de pâte d'arachide, beaucoup d'huile, trois cubes et du poulet avec la peau, devient, avec ces leviers, une sauce à 120 g de pâte d'arachide, sans huile ajoutée, avec un demi-cube, du poulet sans peau et deux fois plus de légumes (recette 49.4). Le goût reste celui de la sauce arachide.
+Exemple : un poulet sauce arachide traditionnel, préparé avec 250 g de purée d'arachide, beaucoup d'huile, trois cubes et du poulet avec la peau, devient, avec ces leviers, une sauce à 120 g de purée d'arachide, sans huile ajoutée, avec un demi-cube, du poulet sans peau et deux fois plus de légumes (recette 49.4). Le goût reste celui de la sauce arachide.
 
 ---
 
@@ -42,7 +42,7 @@ Exemple : une sauce arachide traditionnelle, préparée avec 250 g de pâte d'ar
 
 *Base universelle · Environ 1 litre (8 portions de sauce) · Préparation 15 min · Cuisson 40 min · Coût : 💰*
 
-Cette sauce est le point de départ de nombreuses recettes : riz-haricot, sauces au poisson, shakshuka, ragoûts, sauces pour les pâtes. Préparée en grande quantité, elle se conserve 3 jours au réfrigérateur ou 2 à 3 mois au congélateur.
+Cette sauce est le point de départ de nombreuses recettes : riz et haricots, sauces au poisson, shakshuka, ragoûts, chili, sauces pour les pâtes ou la pizza maison. Préparée en grande quantité, elle se conserve 3 jours au réfrigérateur ou 2 à 3 mois au congélateur.
 
 **Ingrédients**
 
@@ -66,9 +66,9 @@ Cette sauce est le point de départ de nombreuses recettes : riz-haricot, sauces
 
 **Intérêt nutritionnel.** La cuisson des tomates avec un peu d'huile améliore l'absorption du **lycopène**, un pigment antioxydant (→ chapitre 7). La sauce apporte de la vitamine C et du potassium. **Points forts :** vitamine C, caroténoïdes, peu salé.
 
-**Astuce budget.** Préparez cette sauce en saison sèche, quand les tomates sont abondantes et bon marché, et congelez-la, ou faites-la réduire davantage pour la conserver plus longtemps.
+**Astuce budget.** Préparez cette sauce en pleine saison, quand les tomates sont abondantes et bon marché, et congelez-la, ou faites-la réduire davantage pour la conserver plus longtemps.
 
-**Variante.** En Europe, les tomates en conserve sont souvent plus savoureuses et moins chères que les tomates fraîches hors saison. Ajoutez des poivrons ou des carottes mixés pour plus de douceur.
+**Variante.** Hors saison, les tomates en conserve sont souvent plus savoureuses et moins chères que les tomates fraîches. Selon votre cuisine, parfumez la sauce à l'origan et au basilic, au cumin et à la coriandre, ou au paprika fumé. Ajoutez des poivrons ou des carottes mixés pour plus de douceur.
 
 ## 47.2 — Légumineuses cuites d'avance
 
@@ -76,7 +76,7 @@ Cette sauce est le point de départ de nombreuses recettes : riz-haricot, sauces
 
 **Ingrédients**
 
-- 500 g de légumineuses sèches : niébé, haricots rouges ou blancs, pois chiches (les lentilles ne nécessitent pas de trempage)
+- 500 g de légumineuses sèches : haricots rouges, noirs ou blancs, pois chiches, niébé (les lentilles ne nécessitent pas de trempage)
 - 1 oignon coupé en deux
 - 2 gousses d'ail
 - 1 feuille de laurier
@@ -101,9 +101,9 @@ Cette sauce est le point de départ de nombreuses recettes : riz-haricot, sauces
 
 **Intérêt nutritionnel.** Une portion de légumineuses cuites (environ 150 g) apporte environ 10 à 12 g de protéines, 8 à 10 g de fibres, du fer, du magnésium et des folates (→ chapitre 9). **Points forts :** protéines végétales, fibres, fer, folates.
 
-**Astuce budget.** Une **cocotte-minute** divise le temps de cuisson par deux ou trois et économise le gaz ou le charbon. Cuisez toujours une grande quantité : la dépense d'énergie est presque la même.
+**Astuce budget.** Une **cocotte-minute** divise le temps de cuisson par deux ou trois et économise l'énergie. Cuisez toujours une grande quantité : la dépense d'énergie est presque la même.
 
-**Variante.** En Europe, si vous manquez de temps, les légumineuses en conserve sont une excellente solution : rincez-les pour éliminer une partie du sel.
+**Variante.** Si vous manquez de temps, les légumineuses en conserve sont une excellente solution : rincez-les pour éliminer une partie du sel.
 
 ## 47.3 — Mélange aromatique maison pour remplacer le cube
 
@@ -113,32 +113,32 @@ Ce mélange apporte la saveur « bouillon » et l'umami du cube, avec beaucoup m
 
 **Ingrédients**
 
-- 4 c. à s. de crevettes séchées ou de petits poissons séchés, moulus
-- 3 c. à s. d'oignon séché en poudre (ou 2 oignons émincés et séchés au soleil, puis moulus)
+- 4 c. à s. de champignons séchés moulus (ou de crevettes ou de petits poissons séchés, moulus)
+- 3 c. à s. d'oignon séché en poudre (ou 2 oignons émincés et séchés, puis moulus)
 - 2 c. à s. d'ail en poudre (ou 1 tête d'ail séchée et moulue)
 - 2 c. à s. de gingembre en poudre
-- 1 c. à s. de poivre de Guinée (maniguette) ou de poivre noir moulu
+- 1 c. à s. de poivre noir moulu
 - 1 c. à s. de thym séché
-- 1 c. à s. de feuilles séchées de basilic africain ou de persil
+- 1 c. à s. de persil séché
+- 1 c. à s. de paprika doux ou fumé
 - 1 c. à c. de curcuma
 - 1 c. à c. de piment en poudre (facultatif)
-- 1 c. à s. d'afitin ou de soumbala séché, émietté (facultatif)
 - 1 c. à c. de sel iodé (facultatif)
 
 **Préparation**
 
-1. Si vous utilisez des ingrédients frais (oignon, ail), émincez-les finement et faites-les sécher au soleil, sur une claie propre et couverte d'un tissu fin, pendant 2 à 3 jours, ou au four très doux.
-2. Faites griller les crevettes ou les petits poissons séchés 2 à 3 minutes à la poêle, sans matière grasse, pour développer leur arôme.
+1. Si vous utilisez des ingrédients frais (oignon, ail), émincez-les finement et faites-les sécher au four très doux (ou au soleil, sur une claie propre couverte d'un tissu fin, pendant 2 à 3 jours).
+2. Si vous utilisez des crevettes ou des petits poissons séchés, faites-les griller 2 à 3 minutes à la poêle, sans matière grasse, pour développer leur arôme.
 3. Moulez ou pilez tous les ingrédients en une poudre fine.
 4. Conservez dans un bocal hermétique, à l'abri de la lumière et de l'humidité, pendant 1 à 2 mois.
 
 **Utilisation.** Une **cuillère à soupe** de mélange remplace environ **un cube** dans une marmite familiale. Commencez par remplacer un cube sur deux, puis davantage, selon le goût de la famille (→ chapitre 33).
 
-**Intérêt nutritionnel.** Les crevettes et les petits poissons séchés apportent du goût, mais aussi du **calcium**, des protéines et de l'**iode**. Le mélange contient beaucoup moins de sel qu'un cube. **Points forts :** peu salé, calcium, saveur umami.
+**Intérêt nutritionnel.** Les champignons séchés apportent l'umami ; les crevettes et les petits poissons séchés y ajoutent du **calcium**, des protéines et de l'**iode**. Le mélange contient beaucoup moins de sel qu'un cube. **Points forts :** peu salé, saveur umami.
 
-**Astuce budget.** Achetez les épices en vrac au marché et préparez le mélange en grande quantité. Il revient bien moins cher que les cubes.
+**Astuce budget.** Achetez les épices en vrac, au marché ou dans les épiceries spécialisées, et préparez le mélange en grande quantité. Il revient bien moins cher que les cubes.
 
-**Variante.** En Europe, remplacez les crevettes séchées par des champignons séchés moulus, qui apportent aussi beaucoup d'umami, et ajoutez du paprika, du cumin ou des herbes de Provence. Les personnes allergiques aux crustacés supprimeront les crevettes.
+**Variantes du monde.** *Méditerranée* : origan, romarin, basilic et zeste de citron séché. *Asie* : crevettes séchées, gingembre, cinq-épices ou citronnelle séchée. *Afrique de l'Ouest* : poivre de Guinée, basilic africain et un peu de soumbala. *Amérique latine* : cumin, origan et piment doux. *Inde* : cumin, coriandre, curcuma et fenugrec. Les personnes allergiques aux crustacés supprimeront les crevettes.
 
 ---
 

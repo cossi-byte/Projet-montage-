@@ -18,11 +18,11 @@ Le foie possède une capacité remarquable de **régénération** : il peut reco
 
 ## Les principales menaces pour le foie
 
-**Les hépatites virales.** En Afrique de l'Ouest, l'**hépatite B** est la première cause de maladie grave du foie. Elle se transmet surtout de la mère à l'enfant à la naissance, par le sang et par voie sexuelle. Une part importante des adultes de la région sont porteurs chroniques du virus, souvent sans le savoir[^c20-1]. L'hépatite B augmente fortement le risque de cirrhose et de cancer du foie. Il existe un **vaccin très efficace**, intégré aux programmes de vaccination des nourrissons, et des traitements pour les porteurs chroniques qui en ont besoin. Le dépistage est simple : une prise de sang.
+**Les hépatites virales.** Dans le monde, environ 250 millions de personnes vivent avec une **hépatite B** chronique, surtout en Afrique subsaharienne et dans la région du Pacifique occidental, où elle est la première cause de maladie grave du foie. Elle se transmet surtout de la mère à l'enfant à la naissance, par le sang et par voie sexuelle. La grande majorité des porteurs chroniques ne le savent pas[^c20-1]. L'**hépatite C**, transmise par le sang, peut aujourd'hui être guérie par des traitements de quelques semaines. L'hépatite B augmente fortement le risque de cirrhose et de cancer du foie. Il existe un **vaccin très efficace**, intégré aux programmes de vaccination des nourrissons, et des traitements pour les porteurs chroniques qui en ont besoin. Le dépistage est simple : une prise de sang.
 
 **L'alcool.** Il est transformé par le foie en une substance toxique. Une consommation régulière et excessive provoque d'abord une accumulation de graisse dans le foie, puis une inflammation (hépatite alcoolique) et enfin une cirrhose (→ chapitre 39).
 
-**La stéatose hépatique métabolique** (souvent appelée « maladie du foie gras »). C'est l'accumulation excessive de graisse dans le foie, **sans** consommation importante d'alcool. Elle est étroitement liée au **surpoids abdominal**, au **diabète de type 2** et à une alimentation riche en **sucres ajoutés**, en particulier en **fructose** des boissons sucrées. C'est aujourd'hui la maladie chronique du foie la plus fréquente dans le monde : elle concernerait plus d'un adulte sur trois[^c20-2]. Elle progresse aussi en Afrique avec l'urbanisation. Le plus souvent silencieuse, elle peut évoluer vers l'inflammation, la fibrose et la cirrhose.
+**La stéatose hépatique métabolique** (souvent appelée « maladie du foie gras »). C'est l'accumulation excessive de graisse dans le foie, **sans** consommation importante d'alcool. Elle est étroitement liée au **surpoids abdominal**, au **diabète de type 2** et à une alimentation riche en **sucres ajoutés**, en particulier en **fructose** des boissons sucrées. C'est aujourd'hui la maladie chronique du foie la plus fréquente dans le monde : elle concernerait plus d'un adulte sur trois[^c20-2]. Elle progresse partout avec l'urbanisation et le surpoids. Le plus souvent silencieuse, elle peut évoluer vers l'inflammation, la fibrose et la cirrhose.
 
 **Les aflatoxines.** Ces toxines produites par des moisissures sur les arachides, le maïs et d'autres céréales mal séchées ou mal stockées sont **cancérogènes pour le foie**, surtout chez les personnes porteuses de l'hépatite B (→ chapitre 13).
 
@@ -45,7 +45,7 @@ Le foie possède une capacité remarquable de **régénération** : il peut reco
 
 > **✕ Idée reçue : « Le citron chaud le matin nettoie le foie. »**
 >
-> C'est la question qu'Elom posait à sa mère. Le foie n'a pas besoin d'être « nettoyé » : c'est lui qui nettoie. Le citron chaud est une boisson agréable, qui contribue à l'hydratation et apporte un peu de vitamine C, mais aucune étude ne montre qu'il améliore le fonctionnement du foie (✕). Il en va de même pour les tisanes, les jus ou les cures « détox » vendus à cet effet, dont certains peuvent même être toxiques pour le foie. Ce qui protège vraiment le foie, c'est moins d'alcool, moins de sucre, un poids santé, la vaccination contre l'hépatite B et des aliments bien conservés.
+> C'est la question que Léa posait à sa mère. Le foie n'a pas besoin d'être « nettoyé » : c'est lui qui nettoie. Le citron chaud est une boisson agréable, qui contribue à l'hydratation et apporte un peu de vitamine C, mais aucune étude ne montre qu'il améliore le fonctionnement du foie (✕). Il en va de même pour les tisanes, les jus ou les cures « détox » vendus à cet effet, dont certains peuvent même être toxiques pour le foie. Ce qui protège vraiment le foie, c'est moins d'alcool, moins de sucre, un poids santé, la vaccination contre l'hépatite B et des aliments bien conservés.
 
 ## Quand consulter
 
@@ -65,14 +65,14 @@ Faites-vous **dépister** pour les hépatites B et C si vous ne l'avez jamais é
 
 - Le foie **gère l'énergie**, **fabrique** des protéines et du cholestérol, **produit la bile** et **neutralise** l'alcool, les médicaments et les toxines. C'est lui l'organe de la « détox ».
 - Ses principales menaces sont l'**hépatite B**, l'**alcool**, la **stéatose métabolique** liée au surpoids et aux sucres, et les **aflatoxines**.
-- La **vaccination** et le **dépistage** de l'hépatite B sont essentiels en Afrique de l'Ouest.
+- La **vaccination** et le **dépistage** de l'hépatite B sont essentiels, en particulier dans les régions où elle est fréquente.
 - En cas de foie gras, une **perte de poids** de 5 à 10 % améliore nettement la situation.
 - Le citron chaud et les cures « détox » ne nettoient pas le foie.
 
 ### 3 conseils pour passer à l'action
 
 1. **Vérifiez votre statut pour l'hépatite B** et celui de vos enfants (carnet de vaccination).
-2. **Remplacez les boissons sucrées** par de l'eau, du bissap ou de la citronnelle peu sucrés.
+2. **Remplacez les boissons sucrées** par de l'eau ou des infusions peu sucrées.
 3. **Triez vos arachides** et jetez toutes celles qui sont moisies, ratatinées ou décolorées.
 
 ### Mon action pour demain

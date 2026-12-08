@@ -10,7 +10,7 @@ Rien ne distinguait ces deux personnes à l'œil nu. C'est tout le piège des ma
 
 Les maladies dites « non transmissibles » ne s'attrapent pas comme un rhume ou le paludisme. Ce sont notamment les maladies cardiovasculaires, les cancers, le diabète et les maladies respiratoires chroniques. Elles s'installent lentement, souvent pendant des années, et durent longtemps. Selon l'Organisation mondiale de la Santé (OMS), elles ont causé au moins 43 millions de décès en 2021. Cela représente trois quarts des décès dans le monde, hors pandémie de Covid-19. Parmi ces décès, 18 millions sont survenus avant l'âge de 70 ans, et plus de huit sur dix dans des pays à revenu faible ou intermédiaire[^intro-1].
 
-L'Afrique n'est pas épargnée, loin de là. L'hypertension touche environ un tiers des adultes de 30 à 79 ans dans le monde, soit près de 1,3 milliard de personnes, et près de la moitié l'ignorent[^intro-2]. Au Bénin, une grande enquête nationale menée auprès de près de 7 000 adultes a trouvé une hypertension chez plus d'une personne sur quatre. Plus des trois quarts des personnes concernées ne le savaient pas[^intro-3]. Pour le diabète, la Fédération internationale du diabète estime que près de trois adultes diabétiques sur quatre ne sont pas diagnostiqués en Afrique : c'est la proportion la plus élevée au monde[^intro-4].
+Aucune région du monde n'est épargnée. L'hypertension touche environ un tiers des adultes de 30 à 79 ans dans le monde, soit près de 1,3 milliard de personnes, et près de la moitié l'ignorent[^intro-2]. Parmi les personnes hypertendues, seule une sur cinq environ a une tension bien contrôlée[^intro-3]. Pour le diabète, la Fédération internationale du diabète estime qu'environ quatre adultes diabétiques sur dix dans le monde ne savent pas qu'ils sont malades[^intro-4].
 
 Ces chiffres ne sont pas là pour faire peur. Ils montrent une réalité simple : **attendre les symptômes, c'est souvent attendre trop longtemps.**
 
@@ -40,9 +40,9 @@ Parce que les deux grandes sources d'information sur l'alimentation laissent sou
 
 D'un côté, les messages qui circulent sur les réseaux sociaux et les messageries promettent beaucoup et ne prouvent rien. Telle plante guérirait trois cents maladies, telle cure « détoxifierait » l'organisme. Ces messages sont souvent partagés de bonne foi, mais ils entretiennent la confusion et détournent parfois les malades de traitements efficaces.
 
-De l'autre, les livres de nutrition sérieux sont le plus souvent écrits pour des lecteurs européens ou nord-américains. Ils recommandent du saumon, des myrtilles, du quinoa et de l'huile d'olive. Ce sont d'excellents aliments, mais ils sont chers ou introuvables sur un marché de Cotonou ou de Lomé. Ces livres ne disent pas quoi faire d'une pâte de maïs, d'une sauce gombo, d'un riz-haricot ou d'un plat de feuilles. Ils ne tiennent pas compte d'un budget serré.
+De l'autre, beaucoup de livres de nutrition sérieux sont pensés pour un seul pays et une seule cuisine. Ils mettent en avant des aliments « vedettes » comme le saumon, les myrtilles ou le quinoa. Ce sont d'excellents aliments, mais ils sont chers ou difficiles à trouver dans bien des endroits. Ces livres disent rarement quoi faire d'un plat en sauce, d'un riz aux haricots, d'une soupe familiale ou d'un ragoût de légumes. Et ils tiennent rarement compte d'un budget serré.
 
-*L'Assiette qui protège* veut combler ce manque. Ce livre part des aliments que vous connaissez et que vous trouvez près de chez vous : le gboma, le crincrin, le gombo, la tomate, le niébé, le fonio, le maïs, l'igname, la patate douce, les petits poissons séchés, les arachides, les fruits tropicaux. Il les met en regard des aliments disponibles en Europe et ailleurs dans le monde. Il s'appuie sur les recommandations de l'OMS, de la FAO et des grandes écoles de santé publique, et il indique toujours le niveau de preuve de ce qu'il avance. Enfin, il prend au sérieux la question du prix.
+*L'Assiette qui protège* veut combler ce manque. Ce livre part des aliments simples que l'on trouve sur presque tous les marchés du monde : les légumes et les feuilles vertes, la tomate et l'oignon, les lentilles, les pois chiches et les haricots, les céréales complètes ou traditionnelles, les pommes de terre, la patate douce et les autres tubercules, les petits poissons, les œufs, les arachides et les fruits de saison. Il montre comment les utiliser dans les grandes cuisines du monde, de la Méditerranée à l'Asie, des Amériques à l'Afrique. Il s'appuie sur les recommandations de l'OMS, de la FAO et des grandes écoles de santé publique, et il indique toujours le niveau de preuve de ce qu'il avance. Enfin, il prend au sérieux la question du prix.
 
 ## Ce que vous allez trouver dans ce livre
 
@@ -52,7 +52,7 @@ Le livre suit un parcours en quatre étapes.
 
 **Choisir.** La **partie 2** présente, famille par famille, les aliments à privilégier : ce qu'ils contiennent, à quoi ils servent, comment les préparer et quelles précautions prendre. La **partie 5** traite des aliments et des habitudes à limiter, du sel aux boissons sucrées, et propose des solutions de remplacement simples.
 
-**Cuisiner.** La **partie 6** montre comment bien manger sans se ruiner, en Afrique comme en Europe. La **partie 7** rassemble 37 recettes et deux semaines de menus équilibrés.
+**Cuisiner.** La **partie 6** montre comment bien manger sans se ruiner, où que l'on vive. La **partie 7** rassemble 37 recettes et deux semaines de menus équilibrés.
 
 **Durer.** La **partie 8** vous aide à transformer ces connaissances en habitudes durables. Elle se termine par un programme de 30 jours pour avancer pas à pas.
 
@@ -74,8 +74,8 @@ Bonne lecture, et bon appétit.
 
 [^intro-2]: Organisation mondiale de la Santé, *Global report on hypertension: the race against a silent killer*, Genève, 2023.
 
-[^intro-3]: Houinato D. et al., « Prévalence de l'hypertension artérielle et facteurs de risque associés au Bénin », *Revue d'Épidémiologie et de Santé Publique*, 2012, 60(2) : 95-102. Enquête nationale de type STEPS menée en 2008 auprès de 6 853 adultes de 25 à 64 ans : prévalence de 27,9 %, dont 77,5 % de personnes qui ignoraient leur hypertension.
+[^intro-3]: Organisation mondiale de la Santé, *Global report on hypertension: the race against a silent killer*, Genève, 2023 : à l'échelle mondiale, environ 54 % des adultes hypertendus sont diagnostiqués, 42 % sont traités et 21 % ont une tension contrôlée.
 
-[^intro-4]: International Diabetes Federation, *IDF Diabetes Atlas*, 11ᵉ édition, Bruxelles, 2025. Proportion de diabète non diagnostiqué estimée à environ 73 % chez les adultes de 20 à 79 ans de la région Afrique.
+[^intro-4]: International Diabetes Federation, *IDF Diabetes Atlas*, 11ᵉ édition, Bruxelles, 2025. À l'échelle mondiale, environ quatre adultes diabétiques de 20 à 79 ans sur dix ne seraient pas diagnostiqués.
 
 [^intro-5]: GBD 2017 Diet Collaborators, « Health effects of dietary risks in 195 countries, 1990–2017: a systematic analysis for the Global Burden of Disease Study 2017 », *The Lancet*, 2019, 393 : 1958-1972.

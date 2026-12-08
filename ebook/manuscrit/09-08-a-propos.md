@@ -2,23 +2,19 @@
 
 **Jeanne NOAMESHI**
 
-[À compléter par l'auteure : formation, parcours professionnel, expérience en nutrition, en santé publique ou en éducation à la santé, lien avec le Bénin, le Togo et la diaspora, engagements associatifs.]
-
-*L'Assiette qui protège* est né d'une conviction : chacun, quel que soit son budget ou son pays, peut s'approprier les connaissances scientifiques sur l'alimentation et la santé, à condition qu'elles lui soient présentées simplement, honnêtement et à partir de sa propre cuisine.
+Jeanne NOAMESHI a écrit *L'Assiette qui protège* avec une conviction : chacun, quel que soit son budget, son pays ou sa culture, peut s'approprier les connaissances scientifiques sur l'alimentation et la santé, à condition qu'elles lui soient présentées simplement, honnêtement et à partir de sa propre cuisine.
 
 ## Une démarche pluridisciplinaire
 
 Ce livre a été conçu à la croisée de plusieurs disciplines : la **nutrition humaine**, la **médecine préventive**, la **santé publique**, l'**épidémiologie**, la **diététique**, les **sciences du comportement** et la **pédagogie de la santé**. Chaque affirmation importante s'appuie sur les recommandations d'organismes de référence (OMS, FAO, UNICEF, CIRC) et sur des études publiées dans des revues scientifiques évaluées par des pairs. Le niveau de preuve de chaque affirmation est indiqué grâce au baromètre de la preuve.
 
-Les recettes, les budgets et les menus ont été pensés à partir des marchés, des produits et des habitudes culinaires d'Afrique de l'Ouest, en particulier du Bénin et du Togo, ainsi que des réalités des familles de la diaspora en Europe.
+## Un livre pour toutes les cuisines
+
+Les recettes, les budgets et les menus ont été pensés pour être utiles partout dans le monde : ils s'appuient sur des aliments que l'on trouve sur presque tous les marchés (légumineuses, céréales, légumes, fruits, œufs, poisson) et s'inspirent des cuisines familiales de tous les continents. Les principes restent les mêmes d'un pays à l'autre ; seuls les plats changent. À chacun de les adapter à sa culture, à sa saison et à son budget.
 
 ## Remerciements
 
-[À compléter par l'auteure : relecteurs scientifiques et médicaux, professionnels de santé consultés, familles et cuisinières qui ont partagé leurs recettes, proches.]
-
-## Contact
-
-[À compléter : adresse électronique, site internet, réseaux sociaux.]
+À toutes celles et ceux qui partagent leurs recettes, leurs questions et leurs doutes autour d'une table, et à tous les professionnels de santé qui, chaque jour, accompagnent leurs patients vers une alimentation plus protectrice : merci.
 
 ---
 

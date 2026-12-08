@@ -14,7 +14,7 @@ Les reins ont aussi d'autres rôles :
 - ils **activent la vitamine D**, indispensable à la solidité des os ;
 - ils produisent une hormone, l'**érythropoïétine**, qui stimule la fabrication des globules rouges.
 
-Quand les reins s'abîment, on parle de **maladie rénale chronique**. Elle touche environ une personne sur dix dans le monde[^c19-1] et progresse **en silence** : les symptômes (fatigue, gonflement des jambes, urines moins abondantes) n'apparaissent souvent qu'à un stade avancé. À l'extrême, elle mène à l'**insuffisance rénale terminale**, qui nécessite une dialyse ou une greffe, des traitements coûteux et difficiles d'accès dans de nombreux pays d'Afrique de l'Ouest.
+Quand les reins s'abîment, on parle de **maladie rénale chronique**. Elle touche environ une personne sur dix dans le monde[^c19-1] et progresse **en silence** : les symptômes (fatigue, gonflement des jambes, urines moins abondantes) n'apparaissent souvent qu'à un stade avancé. À l'extrême, elle mène à l'**insuffisance rénale terminale**, qui nécessite une dialyse ou une greffe, des traitements lourds, coûteux et difficiles d'accès dans de nombreux pays.
 
 **Les deux premières causes de maladie rénale chronique sont l'hypertension et le diabète.** Protéger ses reins, c'est donc d'abord contrôler sa tension et sa glycémie (→ chapitres 25 et 26).
 
@@ -46,7 +46,7 @@ Les mesures alimentaires les mieux établies pour les prévenir sont simples (�
 >
 > - **Les anti-inflammatoires** (ibuprofène, diclofénac, etc.) pris régulièrement ou à forte dose, surtout en cas de déshydratation, de diabète ou d'hypertension. Ne les prenez pas en automédication prolongée.
 > - **Certaines préparations à base de plantes**, achetées sans contrôle, qui peuvent contenir des substances toxiques pour les reins, ou être mélangées à des médicaments non déclarés. Parlez toujours à votre médecin de ce que vous prenez.
-> - **Les produits dépigmentants** contenant du mercure ou de fortes doses de corticoïdes, encore utilisés en Afrique de l'Ouest, qui peuvent provoquer des maladies des reins.
+> - **Les produits éclaircissants pour la peau** contenant du mercure ou de fortes doses de corticoïdes, encore vendus dans de nombreux pays malgré les interdictions, qui peuvent provoquer des maladies des reins.
 > - **Les compléments de protéines** à forte dose, sans encadrement.
 > - **La déshydratation**, notamment lors d'efforts physiques intenses par forte chaleur ou de diarrhées.
 

@@ -60,13 +60,22 @@ Les mentions qui figurent sur la face avant des emballages sont souvent les plus
 
 Méfiez-vous aussi des **images** : des fruits frais dessinés sur un paquet de biscuits ou une boisson aromatisée ne garantissent pas la présence de fruits.
 
-## 4. Le Nutri-Score
+## 4. Les logos sur le devant des emballages
 
-Le **Nutri-Score** est un logo à cinq lettres et cinq couleurs, de **A** (vert foncé, meilleure qualité nutritionnelle) à **E** (orange foncé, moins bonne qualité nutritionnelle). Il a été mis au point par des chercheurs français et adopté par plusieurs pays européens, dont la France et la Belgique. Il prend en compte les éléments à favoriser (fibres, protéines, fruits, légumes, légumineuses) et à limiter (calories, sucres, graisses saturées, sel) pour 100 g de produit. Son algorithme a été mis à jour en 2023 et 2024 pour mieux distinguer, par exemple, les céréales complètes et les boissons sucrées.
+De plus en plus de pays imposent ou encouragent un logo simple sur le devant des emballages, pour aider à choisir en un coup d'œil. Les systèmes varient d'un pays à l'autre :
 
-**Ce qu'il permet :** comparer facilement des produits d'une **même catégorie** (deux céréales du petit-déjeuner, deux pizzas, deux yaourts).
+| Système | Où ? | Comment le lire |
+|---|---|---|
+| **Logos d'avertissement** (octogones noirs « riche en sucres », « riche en sel », « riche en graisses saturées », « riche en calories ») | Obligatoires au Chili depuis 2016, puis au Mexique, au Pérou, en Uruguay, en Argentine, en Colombie et dans d'autres pays ; loupe d'avertissement au Brésil | Plus il y a de logos, plus le produit est à limiter. Un produit sans logo n'est pas forcément sain, mais il est moins chargé |
+| **Feux tricolores** (vert, orange, rouge pour le sucre, le sel, les graisses et les graisses saturées) | Royaume-Uni (volontaire) | Choisissez de préférence les produits avec surtout du vert et de l'orange, et peu de rouge |
+| **Nutri-Score** (cinq lettres, de **A** vert foncé à **E** orange foncé) | Plusieurs pays européens, dont la France, la Belgique et l'Espagne (volontaire) | Comparez les produits d'une même catégorie : un A ou un B est préférable à un D ou un E |
+| **Health Star Rating** (de ½ à 5 étoiles) | Australie et Nouvelle-Zélande (volontaire) | Plus il y a d'étoiles, meilleure est la qualité nutritionnelle, au sein d'une même catégorie |
 
-**Ses limites :** il ne tient pas compte du degré de transformation ni des additifs, il n'est pas obligatoire dans la plupart des pays, et il ne dit pas qu'un produit noté A peut être consommé à volonté. Les aliments bruts (légumes, fruits, légumineuses) n'en portent souvent pas, mais ce sont les meilleurs choix.
+Les logos d'avertissement sont ceux que l'OMS et ses bureaux régionaux mettent le plus souvent en avant : simples à comprendre, ils aident à repérer les produits trop sucrés, trop salés ou trop gras. Au Chili, les achats de boissons sucrées ont nettement diminué après leur mise en place, en même temps que d'autres mesures, comme la restriction de la publicité destinée aux enfants (●●○).
+
+**Ce qu'ils permettent :** comparer facilement des produits d'une **même catégorie** (deux céréales du petit-déjeuner, deux pizzas, deux yaourts) et repérer en un instant les produits les plus chargés.
+
+**Leurs limites :** ils ne tiennent pas toujours compte du degré de transformation ni des additifs, ils ne sont pas obligatoires dans la plupart des pays, et un bon score ne signifie pas qu'un produit peut être consommé à volonté. Les aliments bruts (légumes, fruits, légumineuses) n'en portent souvent pas, mais ce sont les meilleurs choix. Là où aucun logo n'existe, la liste des ingrédients et le tableau nutritionnel suffisent.
 
 ## 5. Sans étiquette : au marché
 
@@ -74,8 +83,8 @@ Au marché, la plupart des aliments n'ont pas d'étiquette, et c'est souvent une
 
 - **Privilégiez les aliments entiers** : légumes, fruits, céréales, légumineuses, poissons, œufs.
 - **Vérifiez la fraîcheur** : couleur, odeur, fermeté ; poisson aux yeux brillants et aux ouïes rouges ; céréales et légumineuses sans insectes ni moisissures ; arachides propres, non ratatinées.
-- **Méfiez-vous des produits colorés artificiellement**, comme certains piments en poudre, huiles de palme ou poissons fumés d'une couleur anormalement vive : des colorants interdits ont parfois été retrouvés dans ces produits.
-- **Interrogez les vendeuses** sur l'origine et la préparation des produits : comment ce poisson a-t-il été fumé ? Ce gari est-il bien sec ?
+- **Méfiez-vous des produits colorés artificiellement**, comme certaines épices en poudre (piment, paprika, curcuma), huiles ou poissons fumés d'une couleur anormalement vive : des colorants interdits, voire du plomb, ont parfois été retrouvés dans ces produits.
+- **Interrogez les commerçants** sur l'origine et la préparation des produits : d'où vient ce poisson ? Quand ce pain a-t-il été fait ? Ces fruits sont-ils de saison ?
 - **Pour les produits vendus en vrac sans étiquette** (huiles, farines, sucre), achetez de préférence auprès de vendeurs de confiance.
 
 ---
@@ -86,7 +95,7 @@ Au marché, la plupart des aliments n'ont pas d'étiquette, et c'est souvent une
 - Le sucre se cache sous de nombreux noms : **sirop de glucose-fructose, dextrose, maltodextrine, concentré de jus de fruit**…
 - Comparez toujours les produits **pour 100 g** : sucres **élevés** au-delà de 22,5 g, sel au-delà de **1,5 g**, graisses saturées au-delà de **5 g**. Sel = sodium × 2,5.
 - Les allégations « **naturel** », « **light** », « **sans sucres ajoutés** » ou « **enrichi** » ne garantissent pas un produit sain.
-- Le **Nutri-Score** aide à comparer des produits d'une même catégorie ; les aliments bruts du marché restent les meilleurs choix.
+- Les **logos sur le devant des emballages** (avertissements, feux tricolores, Nutri-Score, étoiles) aident à comparer des produits d'une même catégorie ; les aliments bruts restent les meilleurs choix.
 
 ### 3 conseils pour passer à l'action
 

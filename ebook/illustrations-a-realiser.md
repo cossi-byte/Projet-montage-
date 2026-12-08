@@ -43,4 +43,4 @@ Elles sont produites par `outils/illustrations/generer.py`, à partir des dessin
 
 - Photos des plats des recettes (partie 7).
 - Pictogrammes pour les encadrés (science, idée reçue, en cuisine, petit budget, précautions, ici et ailleurs).
-- Portraits dessinés de la famille Amoussou pour les ouvertures de partie.
+- Portraits dessinés de la famille Martin pour les ouvertures de partie.

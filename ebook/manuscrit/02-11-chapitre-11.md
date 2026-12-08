@@ -1,6 +1,6 @@
 # Chapitre 11 — Poissons, œufs et protéines animales
 
-> Les côtes du golfe de Guinée, les fleuves et les lagunes font du poisson l'une des protéines les plus consommées en Afrique de l'Ouest, frais, fumé ou séché. Les œufs, la volaille, le lait et la viande complètent le tableau. Bien choisies et bien préparées, ces protéines animales apportent des nutriments difficiles à trouver ailleurs.
+> Des côtes d'Asie du Sud-Est à la Méditerranée, de la Scandinavie au golfe de Guinée, le poisson est l'une des protéines les plus consommées dans le monde, frais, en conserve, fumé ou séché. Les œufs, la volaille, le lait et la viande complètent le tableau. Bien choisies et bien préparées, ces protéines animales apportent des nutriments difficiles à trouver ailleurs.
 
 ## 1. Les principaux nutriments
 
@@ -26,7 +26,7 @@ Les protéines construisent et réparent les muscles, les organes et les défens
 >
 > Les grandes études d'observation associent la consommation de poisson, en particulier de poissons gras, une à deux fois par semaine, à un risque plus faible de décès par maladie coronarienne[^c11-1]. Les bénéfices pour le développement du cerveau du fœtus et du jeune enfant, liés au DHA et à l'iode, sont également bien documentés (●●○). Les essais de compléments d'oméga-3 en gélules donnent en revanche des résultats plus mitigés : une fois encore, l'aliment entier semble faire mieux que la molécule isolée.
 
-Dans les régions où les carences en fer, en zinc, en vitamine A et en vitamine B12 sont fréquentes, ce qui est le cas de nombreuses zones d'Afrique de l'Ouest, de petites quantités d'aliments d'origine animale ont un intérêt nutritionnel majeur, en particulier pour les **enfants**, les **adolescentes** et les **femmes enceintes**.
+Dans les régions où les carences en fer, en zinc, en vitamine A et en vitamine B12 sont fréquentes, ce qui est le cas de nombreuses régions d'Afrique, d'Asie du Sud et d'Amérique latine, de petites quantités d'aliments d'origine animale ont un intérêt nutritionnel majeur, en particulier pour les **enfants**, les **adolescentes** et les **femmes enceintes**.
 
 ## 4. Les aliments à privilégier
 
@@ -34,15 +34,15 @@ Dans les régions où les carences en fer, en zinc, en vitamine A et en vitamine
 
 | Poisson | Atouts | Remarque |
 |---|---|---|
-| **Petits poissons séchés** entiers (anchois, sardinelles, etc.) | Protéines concentrées, **calcium** des arêtes, fer, zinc, iode | Excellent rapport qualité-prix ; une poignée parfume et enrichit une sauce |
+| **Petits poissons** entiers, frais, séchés ou en conserve (anchois, sprats, sardinelles, éperlans) | Protéines concentrées, **calcium** des arêtes, fer, zinc, iode | Excellent rapport qualité-prix ; une poignée parfume et enrichit une sauce ou une soupe |
 | **Sardines, sardinelles, maquereau, hareng** | Poissons gras riches en **oméga-3** et en vitamine D | Frais, grillés, fumés ou en conserve ; la sardine en boîte se mange avec ses arêtes |
-| **Tilapia, carpe, capitaine, poisson-chat** | Protéines maigres | Braisés, en sauce, en papillote |
+| **Poissons blancs** (colin, merlu, cabillaud, tilapia, carpe, poisson-chat) | Protéines maigres | Braisés, en sauce, en papillote |
 | **Poissons fumés** | Pratiques et savoureux | À consommer en quantité raisonnable (voir les précautions) |
-| **Crevettes, crabes, escargots de mer** | Protéines, zinc, iode | Selon le budget et la région |
+| **Crevettes, moules, crabes, calmars** | Protéines, zinc, iode | Selon le budget et la région |
 
 > **💰 Petit budget**
 >
-> Les **petits poissons séchés** et les **sardines en conserve** comptent parmi les sources de protéines, de calcium et d'oméga-3 les moins chères. En Europe, une boîte de sardines ou de maquereaux coûte souvent moins cher qu'une portion de viande. Mangés avec leurs arêtes ramollies, ces poissons apportent autant de calcium qu'un verre de lait.
+> Les **petits poissons séchés** et les **sardines en conserve** comptent parmi les sources de protéines, de calcium et d'oméga-3 les moins chères. Dans la plupart des pays, une boîte de sardines ou de maquereaux coûte moins cher qu'une portion de viande. Mangés avec leurs arêtes ramollies, ces poissons apportent autant de calcium qu'un verre de lait.
 
 **Repère :** du poisson **au moins deux fois par semaine**, dont une fois un poisson gras. C'est une recommandation courante dans les guides alimentaires de nombreux pays.
 
@@ -65,11 +65,11 @@ L'œuf est l'un des aliments les plus complets et les moins chers. Il apporte de
 
 ### Le lait et les produits laitiers
 
-Lait, **yaourt nature**, **lait caillé**, **wagashi** (le fromage peul du Bénin) et fromages apportent des protéines, du **calcium**, de l'iode et de la vitamine B12. Le **yaourt** et le lait caillé, fermentés, sont souvent mieux tolérés que le lait.
+Lait, **yaourt nature**, **lait fermenté** (kéfir, lait caillé, lassi), fromage blanc et fromages apportent des protéines, du **calcium**, de l'iode et de la vitamine B12. Le **yaourt** et le lait caillé, fermentés, sont souvent mieux tolérés que le lait.
 
-> **🌍 Ici et ailleurs : l'intolérance au lactose**
+> **🌍 Dans le monde : l'intolérance au lactose**
 >
-> Le lactose est le sucre du lait. Pour le digérer, il faut une enzyme, la **lactase**. Chez la majorité des adultes dans le monde, et notamment dans une grande partie de l'Afrique de l'Ouest, la production de lactase diminue après l'enfance. C'est une situation normale, pas une maladie. Boire un grand verre de lait peut alors provoquer des ballonnements ou des diarrhées. Certaines populations d'éleveurs, comme une partie des Peuls, ont en revanche conservé cette capacité. Le yaourt, le lait caillé et les fromages affinés contiennent beaucoup moins de lactose et sont généralement bien tolérés. Les produits laitiers ne sont pas indispensables : le calcium peut venir des petits poissons, du sésame, des feuilles vertes et du tofu (→ chapitre 21).
+> Le lactose est le sucre du lait. Pour le digérer, il faut une enzyme, la **lactase**. Chez la majorité des adultes dans le monde, en particulier en Asie, en Afrique et en Amérique latine, la production de lactase diminue après l'enfance. C'est une situation normale, pas une maladie. Boire un grand verre de lait peut alors provoquer des ballonnements ou des diarrhées. Certaines populations d'éleveurs, en Europe du Nord, en Afrique de l'Est et de l'Ouest ou au Moyen-Orient, ont en revanche conservé cette capacité. Le yaourt, le lait caillé et les fromages affinés contiennent beaucoup moins de lactose et sont généralement bien tolérés. Les produits laitiers ne sont pas indispensables : le calcium peut venir des petits poissons, du sésame, des feuilles vertes et du tofu (→ chapitre 21).
 
 Attention aux **produits laitiers sucrés** (yaourts aromatisés, dèguè très sucré, boissons lactées) : ils contiennent souvent beaucoup de sucres ajoutés. Préférez les versions nature, à sucrer légèrement vous-même ou à agrémenter de fruits.
 
@@ -83,7 +83,7 @@ Attention aux **produits laitiers sucrés** (yaourts aromatisés, dèguè très 
 
 > **🍳 En cuisine : le fumage amélioré**
 >
-> Le fumage traditionnel du poisson au-dessus d'un feu ouvert expose le poisson à beaucoup de fumée, qui dépose à sa surface des **hydrocarbures aromatiques polycycliques** (HAP), dont certains sont cancérogènes. Des fours améliorés, comme le four **FTT-Thiaroye** promu par la FAO en Afrique de l'Ouest, séparent le feu du poisson et filtrent la fumée. Ils réduisent fortement la teneur en HAP tout en améliorant la conservation et les conditions de travail des transformatrices[^c11-3]. Si vous achetez du poisson fumé, privilégiez si possible ces circuits, et retirez la peau la plus noircie.
+> Dans de nombreux pays, le fumage artisanal du poisson ou de la viande au-dessus d'un feu ouvert expose les aliments à beaucoup de fumée, qui dépose à sa surface des **hydrocarbures aromatiques polycycliques** (HAP), dont certains sont cancérogènes. Des fours améliorés, comme le four **FTT-Thiaroye** mis au point avec la FAO et diffusé dans plusieurs pays, séparent le feu du poisson et filtrent la fumée. Ils réduisent fortement la teneur en HAP tout en améliorant la conservation et les conditions de travail des transformatrices[^c11-3]. Si vous achetez du poisson fumé, privilégiez si possible ces circuits, et retirez la peau la plus noircie.
 
 ## 6. Précautions
 

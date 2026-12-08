@@ -22,22 +22,17 @@
 
 Première édition numérique.
 
-ISBN : [à compléter]
-Dépôt légal : [à compléter]
-
 Toute reproduction, représentation, diffusion ou adaptation de cet ouvrage, en tout ou en partie, par quelque procédé que ce soit (photocopie, numérisation, partage de fichier, publication en ligne, transfert par messagerie), est interdite sans l'autorisation écrite préalable de l'auteure. Cette interdiction s'applique notamment à la revente et au partage gratuit du fichier numérique. Seules sont autorisées les courtes citations à des fins d'analyse, de critique ou d'enseignement, à condition d'en indiquer clairement la source (titre de l'ouvrage et nom de l'auteure).
 
 Les fiches pratiques des annexes peuvent être imprimées par l'acheteur pour son usage personnel et familial.
 
 Les noms de marques éventuellement cités appartiennent à leurs propriétaires respectifs. Leur mention ne constitue ni une recommandation ni un partenariat.
 
-Les personnages de la famille Amoussou sont fictifs. Toute ressemblance avec des personnes existantes serait fortuite.
+Les personnages de la famille Martin sont fictifs. Toute ressemblance avec des personnes existantes serait fortuite.
 
-Les informations de cet ouvrage reflètent l'état des connaissances scientifiques à la date de sa rédaction (décembre 2026). Les prix mentionnés sont indicatifs et datés ; ils varient selon les pays, les saisons et les marchés.
+Les informations de cet ouvrage reflètent l'état des connaissances scientifiques à la date de sa rédaction (décembre 2026). Aucun prix n'est indiqué en monnaie : les coûts sont présentés en ordres de grandeur relatifs, car ils varient selon les pays, les saisons et les marchés.
 
-Illustrations et mise en page : [à compléter]
-
-Contact : [à compléter]
+Illustrations, infographies et mise en page originales réalisées pour cet ouvrage.
 
 ---
 

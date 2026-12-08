@@ -9,7 +9,7 @@ Le sucre n'est pas un poison. Mais consommé en excès, il pose plusieurs probl�
 - **les caries dentaires** : c'est l'effet le mieux démontré. Les bactéries de la bouche transforment le sucre en acides qui attaquent l'émail des dents. Les caries restent la maladie la plus répandue dans le monde (●●●) ;
 - **la prise de poids** : les aliments et surtout les boissons riches en sucres ajoutés apportent beaucoup de calories, peu de nutriments, et rassasient peu (●●●) ;
 - **le diabète de type 2**, les **maladies cardiovasculaires** et la **stéatose du foie**, en particulier quand le sucre est consommé sous forme de boissons (●●○ à ●●●, → chapitres 20, 25 et 27) ;
-- **le déplacement d'aliments nutritifs** : un enfant qui prend des biscuits et un soda au goûter mange moins de fruits, d'arachides ou de lait caillé.
+- **le déplacement d'aliments nutritifs** : un enfant qui prend des biscuits et un soda au goûter mange moins de fruits, d'arachides ou de lait fermenté.
 
 ## Le repère officiel : les « sucres libres »
 
@@ -45,7 +45,7 @@ Pour les enfants de moins de deux ans, l'OMS recommande de **ne pas donner** d'a
 
 *Valeurs moyennes indicatives, qui varient selon les marques : vérifiez les étiquettes.*
 
-D'autres sources fréquentes en Afrique de l'Ouest : le **thé et le café très sucrés**, ou préparés avec du lait concentré sucré ; les **bouillies** du matin largement sucrées ; les **beignets**, **gâteaux** et **chin-chin** ; les **boissons maltées** ; les **jus et sirops** vendus dans la rue ; les **bonbons** vendus à l'unité devant les écoles.
+D'autres sources fréquentes, selon les pays : le **thé et le café très sucrés**, ou préparés avec du lait concentré sucré ; les **boissons chaudes aromatisées** des cafés ; les **bouillies et porridges** du matin largement sucrés ; les **viennoiseries**, **beignets**, **gâteaux** et **pâtisseries** ; les **boissons maltées** ; les **jus et sirops** vendus dans la rue ; les **bonbons** vendus à l'unité devant les écoles.
 
 Sur les étiquettes, le sucre se cache sous de nombreux noms : **sirop de glucose**, **sirop de glucose-fructose**, **dextrose**, **saccharose**, **maltose**, **maltodextrine**, **fructose**, **sucre inverti**, **concentré de jus de fruit**, **miel**, **mélasse** (→ chapitre 55).
 
@@ -68,7 +68,7 @@ En pratique, une boisson « zéro » vaut mieux qu'un soda sucré pour une perso
 - **Réduire progressivement le sucre** dans le thé, le café et la bouillie : passer de trois cuillères à deux, puis à une, sur quelques semaines. Comme pour le sel, le goût s'adapte (●●○).
 - **Sucrer avec des fruits** : banane écrasée dans la bouillie, mangue dans le yaourt nature, dattes mixées dans un dessert.
 - **Utiliser des épices** qui donnent une impression de douceur : cannelle, vanille, muscade, gingembre.
-- **Choisir le yaourt nature** ou le lait caillé non sucré, et ajouter soi-même un fruit ou une petite cuillère de sucre.
+- **Choisir le yaourt nature** ou le lait fermenté non sucré, et ajouter soi-même un fruit ou une petite cuillère de sucre.
 - **Remplacer les biscuits et les gâteaux** du goûter par des fruits, des arachides grillées ou des biscuits maison peu sucrés (→ chapitre 51).
 - **Garder les sucreries pour les occasions**, et les savourer pleinement.
 - **Ne pas récompenser les enfants avec des bonbons**, pour ne pas associer le sucre à la récompense et au réconfort.
@@ -90,12 +90,12 @@ En pratique, une boisson « zéro » vaut mieux qu'un soda sucré pour une perso
 ### 3 conseils pour passer à l'action
 
 1. **Réduisez d'une cuillère** le sucre de votre thé, de votre café ou de votre bouillie cette semaine.
-2. **Remplacez le yaourt sucré par un yaourt nature** ou du lait caillé, avec un fruit coupé.
+2. **Remplacez le yaourt sucré par un yaourt nature** ou du lait fermenté, avec un fruit coupé.
 3. **Préparez des goûters sans sucre ajouté** pour les enfants : fruit, arachides grillées, maïs grillé.
 
 ### Mon action pour demain
 
-Demain, **comptez les morceaux de sucre de votre journée**, comme Sènan, en lisant les étiquettes et en notant les cuillères ajoutées.
+Demain, **comptez les morceaux de sucre de votre journée**, comme Samuel, en lisant les étiquettes et en notant les cuillères ajoutées.
 
 ---
 
